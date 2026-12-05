@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Farhan | SQA Engineer – Manual, Automation & AI/Chatbot Testing</title>
+<meta name="description" content="Farhan – SQA Engineer specializing in manual testing, Playwright & Cypress automation, AI/chatbot testing and cross-browser web & mobile QA. Available for remote work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b1020; --panel:#121933; --panel2:#182043; --text:#e8ecf8; --muted:#9aa4c7;
+    --accent:#2ea44f; --accent2:#4f8cff; --line:#26305a;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  nav{position:sticky;top:0;z-index:10;background:rgba(11,16,32,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+  .logo{font-weight:800;font-size:1.15rem}
+  .logo span{color:var(--accent)}
+  nav ul{display:flex;gap:26px;list-style:none;font-size:.92rem;color:var(--muted)}
+  nav ul a:hover{color:var(--text)}
+  header{padding:110px 0 90px;position:relative;overflow:hidden}
+  header::before{content:"";position:absolute;inset:-40% -10% auto auto;width:620px;height:620px;background:radial-gradient(circle,rgba(79,140,255,.22),transparent 65%);pointer-events:none}
+  .tag{display:inline-flex;align-items:center;gap:8px;font-size:.82rem;color:var(--accent);background:rgba(46,164,79,.12);border:1px solid rgba(46,164,79,.35);padding:6px 14px;border-radius:999px;margin-bottom:24px}
+  .tag i{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--accent)}
+  h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.08;font-weight:800;letter-spacing:-.02em}
+  h1 em{font-style:normal;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{font-size:1.15rem;color:var(--muted);max-width:640px;margin:22px 0 34px}
+  .btns{display:flex;gap:14px;flex-wrap:wrap}
+  .btn{padding:13px 24px;border-radius:10px;font-weight:600;font-size:.95rem;transition:.2s}
+  .btn.primary{background:var(--accent);color:#fff}
+  .btn.primary:hover{background:#2c974b;transform:translateY(-2px)}
+  .btn.ghost{border:1px solid var(--line);background:var(--panel)}
+  .btn.ghost:hover{border-color:var(--accent2)}
+  section{padding:80px 0;border-top:1px solid var(--line)}
+  .eyebrow{font-family:"JetBrains Mono",monospace;font-size:.82rem;color:var(--accent2);margin-bottom:10px}
+  h2{font-size:2rem;font-weight:800;margin-bottom:36px;letter-spacing:-.01em}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px;transition:.2s}
+  .card:hover{border-color:var(--accent2);transform:translateY(-3px)}
+  .card .ico{font-size:1.6rem;margin-bottom:14px}
+  .card h3{font-size:1.08rem;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:.94rem}
+  .about{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:start}
+  .about p{color:var(--muted);margin-bottom:16px;font-size:1.02rem}
+  .facts{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .facts div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:.93rem}
+  .facts div:last-child{border:0}
+  .facts span{color:var(--muted)}
+  .toolgroup{margin-bottom:26px}
+  .toolgroup h4{font-size:.85rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:12px}
+  .chips{display:flex;flex-wrap:wrap;gap:10px}
+  .chip{background:var(--panel2);border:1px solid var(--line);padding:8px 14px;border-radius:8px;font-size:.9rem}
+  .chip.hl{border-color:rgba(46,164,79,.5);color:#7ee2a0}
+  pre{background:#070b17;border:1px solid var(--line);border-radius:14px;padding:26px;font-family:"JetBrains Mono",monospace;font-size:.9rem;overflow-x:auto;color:#c9d3f5}
+  pre b{color:var(--accent);font-weight:500}
+  .bugwrap{display:grid;grid-template-columns:1fr 1.2fr;gap:36px;align-items:center}
+  .bugwrap p{color:var(--muted)}
+  .contact{text-align:center}
+  .contact p{color:var(--muted);max-width:560px;margin:0 auto 30px}
+  .contact .btns{justify-content:center}
+  footer{padding:30px 0;text-align:center;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+  @media(max-width:760px){
+    nav ul{display:none}
+    .about,.bugwrap{grid-template-columns:1fr}
+    header{padding:70px 0 60px}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#" class="logo">QA<span>Farhan</span></a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#tools">Tools</a></li>
+      <li><a href="#bugs">Bug Reports</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <div class="tag"><i></i> Available for remote work</div>
+    <h1>Hi, I'm Farhan.<br>I find bugs <em>before your users do.</em></h1>
+    <p class="lead">SQA Engineer specializing in manual testing, Playwright &amp; Cypress automation, AI/chatbot testing and cross-browser QA for web and mobile apps.</p>
+    <div class="btns">
+      <a class="btn primary" href="https://wa.me/923052820035" target="_blank" rel="noopener">Hire me on WhatsApp</a>
+      <a class="btn ghost" href="https://github.com/QAFarhan" target="_blank" rel="noopener">View GitHub</a>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <div class="eyebrow">// about me</div>
+    <h2>Quality is not an act, it's a habit.</h2>
+    <div class="about">
+      <div>
+        <p>I'm a Software Quality Assurance Engineer who helps teams ship stable, user-friendly products. I test thoroughly, document issues clearly, and work closely with developers until every bug is fixed.</p>
+        <p>From functional and regression testing to automated end-to-end suites and AI chatbot validation, I make sure your product works the way your users expect — on every browser and every device.</p>
+        <p>I'm open to long-term collaboration on software development projects with teams worldwide.</p>
+      </div>
+      <div class="facts">
+        <div><span>Role</span>SQA Engineer</div>
+        <div><span>Focus</span>Web, Mobile &amp; AI QA</div>
+        <div><span>Automation</span>Playwright, Cypress</div>
+        <div><span>Work</span>Remote, worldwide</div>
+        <div><span>Languages</span>English, Urdu</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="eyebrow">// what I do</div>
+    <h2>Services</h2>
+    <div class="grid">
+      <div class="card"><div class="ico">🧪</div><h3>Manual Testing</h3><p>Functional, regression, smoke, sanity, exploratory and UI/UX testing.</p></div>
+      <div class="card"><div class="ico">🎭</div><h3>Automation Testing</h3><p>End-to-end UI test automation with Playwright and Cypress.</p></div>
+      <div class="card"><div class="ico">🤖</div><h3>AI / Chatbot Testing</h3><p>Prompt and response validation, hallucination checks, conversation flows and edge cases.</p></div>
+      <div class="card"><div class="ico">🌐</div><h3>Cross-Browser &amp; Device</h3><p>Chrome, Safari, Firefox and Edge on Windows, macOS, iOS and Android.</p></div>
+      <div class="card"><div class="ico">📋</div><h3>Test Management</h3><p>Test plans, test cases and test runs in TestRail; tasks tracked in Jira, Asana, Monday.com and Notion.</p></div>
+      <div class="card"><div class="ico">🐞</div><h3>Bug Reporting</h3><p>Clear, reproducible reports in Jira and DoneDone with steps, actual vs expected results and screenshots.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="tools">
+  <div class="wrap">
+    <div class="eyebrow">// toolkit</div>
+    <h2>Tools &amp; Platforms</h2>
+    <div class="toolgroup"><h4>Automation</h4><div class="chips"><span class="chip hl">Playwright</span><span class="chip hl">Cypress</span></div></div>
+    <div class="toolgroup"><h4>Management &amp; Debugging</h4><div class="chips"><span class="chip">TestRail</span><span class="chip">Jira</span><span class="chip">Notion</span><span class="chip">Asana</span><span class="chip">Monday.com</span><span class="chip">DoneDone</span><span class="chip">Trello</span><span class="chip">Google Sheets</span><span class="chip">Chrome DevTools</span><span class="chip">GitHub</span></div></div>
+    <div class="toolgroup"><h4>Platforms</h4><div class="chips"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">iOS</span><span class="chip">Android</span></div></div>
+  </div>
+</section>
+
+<section id="bugs">
+  <div class="wrap bugwrap">
+    <div>
+      <div class="eyebrow">// how I report bugs</div>
+      <h2>Clear. Reproducible. Actionable.</h2>
+      <p>Every bug I report gives developers exactly what they need to reproduce and fix it fast — no back-and-forth.</p>
+    </div>
+<pre><b>Title:</b>      Short, clear summary of the issue
+<b>Steps:</b>      1. Go to...  2. Click...  3. Observe...
+<b>Actual:</b>     What actually happens
+<b>Expected:</b>   What should happen
+<b>Browsers:</b>   Chrome 120 (Windows), Safari (iOS 17)
+<b>Screenshot:</b> Attached</pre>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="eyebrow">// let's work together</div>
+    <h2>Need a reliable QA engineer?</h2>
+    <p>Send me a message about your project and let's make sure it ships bug-free.</p>
+    <div class="btns">
+      <a class="btn primary" href="https://wa.me/923052820035" target="_blank" rel="noopener">Message on WhatsApp</a>
+      <a class="btn ghost" href="https://github.com/QAFarhan" target="_blank" rel="noopener">GitHub Profile</a>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Farhan · SQA Engineer</footer>
+
+</body>
+</html>
