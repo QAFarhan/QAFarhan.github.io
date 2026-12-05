@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Farhan | SQA Engineer – Manual, Automation & AI/Chatbot Testing</title>
-<meta name="description" content="Farhan – SQA Engineer specializing in manual testing, Playwright & Cypress automation, AI/chatbot testing and cross-browser web & mobile QA. Available for remote work.">
+<title>Farhan Ahmed Khoso | Senior QA Engineer – Manual, Automation & AI/Chatbot Testing</title>
+<meta name="description" content="Farhan Ahmed Khoso – Senior QA Engineer with 11+ years in manual testing, Playwright & Cypress automation, AI/chatbot testing and cross-browser web & mobile QA. Available for remote work.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -64,7 +64,32 @@
   .contact p{color:var(--muted);max-width:560px;margin:0 auto 30px}
   .contact .btns{justify-content:center}
   footer{padding:30px 0;text-align:center;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:48px;max-width:820px}
+  .stats div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+  .stats b{display:block;font-size:1.6rem;font-weight:800}
+  .stats span{color:var(--muted);font-size:.85rem}
+  .timeline{border-left:2px solid var(--line);margin-left:6px}
+  .job{position:relative;padding:0 0 30px 28px}
+  .job::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(46,164,79,.2)}
+  .job .when{font-family:"JetBrains Mono",monospace;font-size:.8rem;color:var(--accent2)}
+  .job h3{font-size:1.1rem;margin:4px 0}
+  .job .co{color:var(--text);font-weight:500;font-size:.95rem}
+  .job p{color:var(--muted);font-size:.94rem;margin-top:6px;max-width:760px}
+  .ptag{display:inline-block;font-size:.72rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--accent2);background:rgba(79,140,255,.12);border-radius:6px;padding:3px 8px;margin-bottom:12px}
+  .card .src{margin-top:12px;font-size:.8rem;color:#6f7aa3}
+  .reviews{columns:3 300px;column-gap:20px}
+  .review{break-inside:avoid;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px;margin-bottom:20px}
+  .review .stars{color:#f5b400;letter-spacing:2px;font-size:.95rem;margin-bottom:10px}
+  .review blockquote{color:var(--text);font-size:.96rem;margin-bottom:16px}
+  .review .who{font-weight:600;font-size:.92rem}
+  .review .meta{color:var(--muted);font-size:.82rem}
+  .badge{display:inline-block;font-size:.72rem;font-weight:600;padding:2px 8px;border-radius:6px;margin-top:8px}
+  .b-li{background:rgba(10,102,194,.2);color:#6fb1ff}.b-up{background:rgba(20,168,0,.18);color:#7ee27a}.b-fl{background:rgba(41,178,254,.18);color:#7fd3ff}
+  .plinks{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:18px}
+  .plinks a{border:1px solid var(--line);background:var(--panel);padding:10px 18px;border-radius:10px;font-size:.9rem;font-weight:500}
+  .plinks a:hover{border-color:var(--accent2)}
   @media(max-width:760px){
+    .stats{grid-template-columns:repeat(2,1fr)}
     nav ul{display:none}
     .about,.bugwrap{grid-template-columns:1fr}
     header{padding:70px 0 60px}
@@ -79,8 +104,9 @@
     <ul>
       <li><a href="#about">About</a></li>
       <li><a href="#services">Services</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#reviews">Reviews</a></li>
       <li><a href="#tools">Tools</a></li>
-      <li><a href="#bugs">Bug Reports</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
@@ -89,11 +115,17 @@
 <header>
   <div class="wrap">
     <div class="tag"><i></i> Available for remote work</div>
-    <h1>Hi, I'm Farhan.<br>I find bugs <em>before your users do.</em></h1>
-    <p class="lead">SQA Engineer specializing in manual testing, Playwright &amp; Cypress automation, AI/chatbot testing and cross-browser QA for web and mobile apps.</p>
+    <h1>Hi, I'm Farhan Ahmed Khoso.<br>I find bugs <em>before your users do.</em></h1>
+    <p class="lead">Senior QA Engineer with 11+ years and 300+ projects, specializing in manual testing, Playwright &amp; Cypress automation, AI/chatbot testing and cross-browser QA for web and mobile apps.</p>
     <div class="btns">
       <a class="btn primary" href="https://wa.me/923052820035" target="_blank" rel="noopener">Hire me on WhatsApp</a>
-      <a class="btn ghost" href="https://github.com/QAFarhan" target="_blank" rel="noopener">View GitHub</a>
+      <a class="btn ghost" href="#reviews">Read client reviews</a>
+    </div>
+    <div class="stats">
+      <div><b>11+</b><span>Years in QA</span></div>
+      <div><b>300+</b><span>Projects tested</span></div>
+      <div><b>5.0 ★</b><span>Upwork &amp; Freelancer rating</span></div>
+      <div><b>100%</b><span>On time &amp; on budget</span></div>
     </div>
   </div>
 </header>
@@ -109,7 +141,8 @@
         <p>I'm open to long-term collaboration on software development projects with teams worldwide.</p>
       </div>
       <div class="facts">
-        <div><span>Role</span>SQA Engineer</div>
+        <div><span>Role</span>Senior QA Engineer</div>
+        <div><span>Experience</span>11+ years</div>
         <div><span>Focus</span>Web, Mobile &amp; AI QA</div>
         <div><span>Automation</span>Playwright, Cypress</div>
         <div><span>Work</span>Remote, worldwide</div>
@@ -130,6 +163,39 @@
       <div class="card"><div class="ico">🌐</div><h3>Cross-Browser &amp; Device</h3><p>Chrome, Safari, Firefox and Edge on Windows, macOS, iOS and Android.</p></div>
       <div class="card"><div class="ico">📋</div><h3>Test Management</h3><p>Test plans, test cases and test runs in TestRail; tasks tracked in Jira, Asana, Monday.com and Notion.</p></div>
       <div class="card"><div class="ico">🐞</div><h3>Bug Reporting</h3><p>Clear, reproducible reports in Jira and DoneDone with steps, actual vs expected results and screenshots.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="eyebrow">// experience</div>
+    <h2>Where I've worked</h2>
+    <div class="timeline">
+      <div class="job"><div class="when">Nov 2024 – Nov 2026 · Remote</div><h3>Senior QA Engineer</h3><div class="co">Events in Minutes · San Francisco, USA</div><p>Owned manual QA for an event marketplace web platform: smoke and regression testing on dev and staging for every build, verifying tickets, maintaining the regression suite, building test automation and logging developer-ready bug reports through to release sign-off.</p></div>
+      <div class="job"><div class="when">Mar 2023 – Aug 2025 · Remote</div><h3>QA Engineer</h3><div class="co">Markloops Creative Agency · Shopify &amp; WordPress experts</div><p>Manual testing of e-commerce and content websites for functionality, responsiveness and cross-browser compatibility. Verified cart, checkout and plugin features, and worked with developers and PMs on bug-free client launches.</p></div>
+      <div class="job"><div class="when">Feb 2015 – Feb 2023</div><h3>QA Projects Manager &amp; QA Engineer</h3><div class="co">Absolute Testers · Sukkur, Pakistan</div><p>Grew from QA Engineer to leading the QA team: planned test scope and timelines, reviewed bug reports before they reached developers, gave release sign-off, and built test strategies and regression suites for web and mobile apps across SaaS, Fintech and e-commerce.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="eyebrow">// selected projects</div>
+    <h2>Projects I've tested</h2>
+    <div class="grid">
+      <div class="card"><span class="ptag">Web platform</span><h3>Events in Minutes</h3><p>Event planning marketplace connecting hosts with vendors. Two years of regression, smoke and automated testing on every release.</p><div class="src">LinkedIn · 2024–2026</div></div>
+      <div class="card"><span class="ptag">WordPress</span><h3>WordPress Elementor QA</h3><p>Acted as QA lead for a development team, testing Elementor-built websites for functionality and usability.</p><div class="src">Freelancer.com · 5.0 ★</div></div>
+      <div class="card"><span class="ptag">Web app</span><h3>Web CRM Manual QA</h3><p>Manual functional testing of a web-based CRM, covering workflows, forms and data handling.</p><div class="src">Freelancer.com · 5.0 ★</div></div>
+      <div class="card"><span class="ptag">Design QA</span><h3>Website vs Figma Alignment</h3><p>Long-term QA checking that a live website matched its Figma designs pixel by pixel.</p><div class="src">Upwork · 5.0 ★</div></div>
+      <div class="card"><span class="ptag">Web app</span><h3>Web App Functional Testing</h3><p>Functional testing with bug tracking in Jira for a web application, delivered fast and with high quality.</p><div class="src">Upwork · 5.0 ★</div></div>
+      <div class="card"><span class="ptag">iOS · Android</span><h3>FreeGuides Mobile Apps</h3><p>Functional and usability testing of the FreeGuides travel guide apps on iOS and Android.</p><div class="src">LinkedIn · Freelancer.com</div></div>
+      <div class="card"><span class="ptag">Web · Android</span><h3>fnMotivation</h3><p>Tested the fnMotivation website and its Android app for functionality and cross-device behaviour.</p><div class="src">Freelancer.com portfolio</div></div>
+      <div class="card"><span class="ptag">ERP</span><h3>Service ERP</h3><p>Website testing for a service-management ERP system.</p><div class="src">Freelancer.com portfolio</div></div>
+      <div class="card"><span class="ptag">Metaverse · Web3</span><h3>MetaGaia</h3><p>Testing of an unreleased metaverse and NFT platform before launch.</p><div class="src">LinkedIn · Upwork · 5.0 ★</div></div>
+      <div class="card"><span class="ptag">iOS · AI</span><h3>AI Instant Photographer</h3><p>Beta testing of an AI photo app on real iPhones.</p><div class="src">Upwork</div></div>
+      <div class="card"><span class="ptag">Website</span><h3>School Website Usability</h3><p>Usability, functionality and cross-browser testing of a school website.</p><div class="src">Freelancer.com · 5.0 ★</div></div>
+      <div class="card"><span class="ptag">Web · E-commerce</span><h3>techiate, Bourbonupc &amp; Assist</h3><p>Functional and cross-browser testing of web apps and websites before launch.</p><div class="src">Freelancer.com · LinkedIn</div></div>
     </div>
   </div>
 </section>
@@ -160,6 +226,27 @@
   </div>
 </section>
 
+<section id="reviews">
+  <div class="wrap">
+    <div class="eyebrow">// what clients say</div>
+    <h2>Reviews &amp; recommendations</h2>
+    <div class="reviews">
+      <div class="review"><div class="stars">★★★★★</div><blockquote>"I managed Farhan directly at Events in Minutes, where he led QA across our web platform. He is thorough and methodical. He catches edge cases that others miss and writes bug reports that make the fix obvious… Farhan was a real safety net for our releases."</blockquote><div class="who">Kevin Edraki</div><div class="meta">CTO, Events in Minutes</div><span class="badge b-li">LinkedIn</span></div>
+      <div class="review"><div class="stars">★★★★★</div><blockquote>"Farhan did an exceptional job acting as the QA lead for our development team. He moves incredibly fast while maintaining a high level of detail, catching issues that others might miss… I would highly recommend him to any team needing a sharp, reliable QA specialist."</blockquote><div class="who">Francis</div><div class="meta">WordPress Elementor QA Testing</div><span class="badge b-fl">Freelancer.com</span></div>
+      <div class="review"><div class="stars">★★★★★</div><blockquote>"Farhan was the QA engineer for our event marketplace for about two years… He wrote thorough test cases and built up test automation for our releases. He helped us catch problems before our customers ran into them."</blockquote><div class="who">Hojr George Pisheh, Ph.D.</div><div class="meta">Co-Founder &amp; CEO, Events in Minutes</div><span class="badge b-li">LinkedIn</span></div>
+      <div class="review"><div class="stars">★★★★★</div><blockquote>"Very good results obtained from this contract. Very fast, efficient and quality work. Learned new stuff from working with this freelancer. Recommended."</blockquote><div class="who">Upwork client</div><div class="meta">Web App Functional Testing</div><span class="badge b-up">Upwork</span></div>
+      <div class="review"><div class="stars">★★★★★</div><blockquote>"One of the sharpest eyes for design I've seen in a QA engineer… from subtle spacing and alignment issues to deeper UX problems that could frustrate users down the line."</blockquote><div class="who">Meer Sagor</div><div class="meta">Full-Stack Software Engineer</div><span class="badge b-li">LinkedIn</span></div>
+      <div class="review"><div class="stars">★★★★★</div><blockquote>"Farhan Ahmed is extremely knowledgeable and professional. I strongly recommend everyone to hire him for quality work."</blockquote><div class="who">Manoj</div><div class="meta">Web CRM Manual QA Testing</div><span class="badge b-fl">Freelancer.com</span></div>
+      <div class="review"><div class="stars">★★★★★</div><blockquote>"Farhan is a highly skilled Senior SQA and a great teammate… detail-oriented, reliable, and consistently ensures high product quality through thorough testing and clear communication."</blockquote><div class="who">Jewel Mahmud</div><div class="meta">Senior Software Engineer</div><span class="badge b-li">LinkedIn</span></div>
+      <div class="review"><div class="stars">★★★★★</div><blockquote>"Outstanding service! Good communication and excellent work."</blockquote><div class="who">Upwork client</div><div class="meta">Website Testing</div><span class="badge b-up">Upwork</span></div>
+      <div class="review"><div class="stars">★★★★★</div><blockquote>"Farhan is highly detail-oriented and has a strong eye for quality, ensuring that every project met the highest standards before delivery… always approachable and ready to help whenever needed."</blockquote><div class="who">Muhammad Arbab Qadeer</div><div class="meta">Shopify Expert, Markloops</div><span class="badge b-li">LinkedIn</span></div>
+      <div class="review"><div class="stars">★★★★★</div><blockquote>"This freelancer was able to take direction and follow through. Thank you so much for your help!"</blockquote><div class="who">Felicia</div><div class="meta">School Website Usability Testing</div><span class="badge b-fl">Freelancer.com</span></div>
+      <div class="review"><div class="stars">★★★★★</div><blockquote>"Farhan was very competent and I would recommend."</blockquote><div class="who">Upwork client</div><div class="meta">QA &amp; Figma alignment</div><span class="badge b-up">Upwork</span></div>
+      <div class="review"><div class="stars">★★★★★</div><blockquote>"Good work. Will hire him again."</blockquote><div class="who">Anil</div><div class="meta">Web App Testing</div><span class="badge b-fl">Freelancer.com</span></div>
+    </div>
+  </div>
+</section>
+
 <section id="contact" class="contact">
   <div class="wrap">
     <div class="eyebrow">// let's work together</div>
@@ -167,12 +254,18 @@
     <p>Send me a message about your project and let's make sure it ships bug-free.</p>
     <div class="btns">
       <a class="btn primary" href="https://wa.me/923052820035" target="_blank" rel="noopener">Message on WhatsApp</a>
-      <a class="btn ghost" href="https://github.com/QAFarhan" target="_blank" rel="noopener">GitHub Profile</a>
+    </div>
+    <div class="plinks">
+      <a href="https://www.linkedin.com/in/farhan-ahmed-khoso" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.upwork.com/freelancers/farhanahmedkhoso" target="_blank" rel="noopener">Upwork</a>
+      <a href="https://www.freelancer.com/u/farhanahmedkhoso" target="_blank" rel="noopener">Freelancer.com</a>
+      <a href="https://www.fiverr.com/farhanahmedkh" target="_blank" rel="noopener">Fiverr</a>
+      <a href="https://github.com/QAFarhan" target="_blank" rel="noopener">GitHub</a>
     </div>
   </div>
 </section>
 
-<footer>© 2026 Farhan · SQA Engineer</footer>
+<footer>© 2026 Farhan Ahmed Khoso · Senior QA Engineer</footer>
 
 </body>
 </html>
