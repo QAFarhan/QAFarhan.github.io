@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://qafarhan.github.io/sitemap.xml
