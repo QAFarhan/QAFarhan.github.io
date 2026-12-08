@@ -7,7 +7,7 @@
 <meta name="description" content="Senior QA Engineer with 11+ years and 300+ projects. Manual, Playwright & Cypress automation, AI chatbot and cross-browser testing. 5.0★ rated. Hire remote.">
 <meta name="author" content="Farhan Ahmed Khoso">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#f3f1ea">
+<meta name="theme-color" content="#f6efe6">
 <link rel="canonical" href="https://qafarhan.github.io/">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -30,7 +30,7 @@
 <meta name="twitter:image" content="https://avatars.githubusercontent.com/QAFarhan?s=460">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"Person","@id":"https://qafarhan.github.io/#person","name":"Farhan Ahmed Khoso","alternateName":"QAFarhan","jobTitle":"Senior QA Engineer","description":"Senior QA Engineer with 11+ years and 300+ projects. Manual, Playwright & Cypress automation, AI chatbot and cross-browser testing.","url":"https://qafarhan.github.io/","image":"https://avatars.githubusercontent.com/QAFarhan?s=460","address":{"@type":"PostalAddress","addressLocality":"Sukkur","addressRegion":"Sindh","addressCountry":"PK"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Shah Abdul Latif University"},"knowsLanguage":["English","Urdu"],"knowsAbout":["Software Quality Assurance","Manual Testing","Test Automation","Playwright","Cypress","AI Chatbot Testing","Mobile App Testing","Cross-Browser Testing","Regression Testing","TestRail","Jira"],"sameAs":["https://www.linkedin.com/in/farhan-ahmed-khoso","https://www.upwork.com/freelancers/farhanahmedkhoso","https://www.freelancer.com/u/farhanahmedkhoso","https://www.fiverr.com/farhanahmedkh","https://github.com/QAFarhan"]},
+{"@type":"Person","@id":"https://qafarhan.github.io/#person","name":"Farhan Ahmed Khoso","alternateName":"QAFarhan","jobTitle":"Senior QA Engineer","description":"Senior QA Engineer with 11+ years and 300+ projects. Manual, Playwright & Cypress automation, AI chatbot and cross-browser testing.","url":"https://qafarhan.github.io/","image":"https://avatars.githubusercontent.com/QAFarhan?s=460","address":{"@type":"PostalAddress","addressLocality":"Sukkur","addressRegion":"Sindh","addressCountry":"PK"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Shah Abdul Latif University"},"knowsLanguage":["English","Urdu"],"knowsAbout":["Software Quality Assurance","Manual Testing","Test Automation","Playwright","Cypress","AI Chatbot Testing","Mobile App Testing","Cross-Browser Testing","Regression Testing","TestRail","Jira","Shopify","WordPress"],"sameAs":["https://www.linkedin.com/in/farhan-ahmed-khoso","https://www.upwork.com/freelancers/farhanahmedkhoso","https://www.freelancer.com/u/farhanahmedkhoso","https://www.fiverr.com/farhanahmedkh","https://github.com/QAFarhan"]},
 {"@type":"WebSite","@id":"https://qafarhan.github.io/#website","url":"https://qafarhan.github.io/","name":"Farhan Ahmed Khoso – QA Engineer Portfolio","inLanguage":"en","publisher":{"@id":"https://qafarhan.github.io/#person"}},
 {"@type":"ProfilePage","@id":"https://qafarhan.github.io/#profile","url":"https://qafarhan.github.io/","name":"Farhan Ahmed Khoso – Senior QA Engineer & Software Tester","mainEntity":{"@id":"https://qafarhan.github.io/#person"},"isPartOf":{"@id":"https://qafarhan.github.io/#website"}}
 ]}
@@ -38,339 +38,445 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://avatars.githubusercontent.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Caveat:wght@600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js')</script>
 <style>
 :root{
-  --bg:#f3f1ea; --ink:#121212; --muted:#7a7870; --line:rgba(18,18,18,.09); --card:#ebe8df;
-  --lime:#d6ff3c; --blue:#2f6bff; --blue2:#9fc0ff;
-  --pad:clamp(16px,3vw,40px); --mono:"JetBrains Mono",ui-monospace,monospace;
+  --bg:#f6efe6; --bg2:#ece1d4; --card:#fffaf3; --ink:#2a2420; --soft:#6f655c; --line:rgba(42,36,32,.1);
+  --orange:#ff8a00; --orange2:#ffb340; --navy:#1f3a7a; --deep:#0b2a6b; --deep2:#06194a; --cyan:#59c8ff;
+  --r:28px; --w:min(1120px,92vw); --mono:"Space Mono",ui-monospace,monospace;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:Archivo,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.45;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{font-family:Outfit,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
-::selection{background:var(--lime)}
-
-/* grid guides */
-.guides{position:fixed;inset:0;pointer-events:none;z-index:0;display:grid;grid-template-columns:repeat(4,1fr);margin:0 var(--pad)}
-.guides i{border-left:1px solid var(--line)}
-.guides i:last-child{border-right:1px solid var(--line)}
-main,header.top,footer{position:relative;z-index:1}
-
-/* mono labels */
-.mono{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase}
-.muted{color:var(--muted)}
-.tag{display:inline-block;background:var(--lime);color:var(--ink);font-family:var(--mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;padding:3px 6px}
+.wrap{width:var(--w);margin:0 auto}
+::selection{background:var(--orange);color:#fff}
 
 /* top bar */
-header.top{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:16px var(--pad);mix-blend-mode:difference;color:#fff}
-header.top nav{display:flex;gap:clamp(14px,3vw,48px)}
-header.top a:hover{text-decoration:underline}
-#clock{font-variant-numeric:tabular-nums}
-
-/* loader */
-.loader{position:fixed;inset:0;z-index:100;background:var(--ink);color:var(--bg);display:flex;align-items:flex-end;justify-content:space-between;padding:var(--pad);transition:transform .8s cubic-bezier(.7,0,.2,1)}
-.loader b{font-size:clamp(80px,18vw,240px);font-weight:900;font-stretch:125%;line-height:.8;font-variant-numeric:tabular-nums}
-.loader.done{transform:translateY(-100%)}
-html:not(.js) .loader{display:none}
+.top{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:18px clamp(14px,2.5vw,32px);pointer-events:none}
+.top>*{pointer-events:auto}
+.logo{width:46px;height:46px;border-radius:14px;background:var(--ink);color:var(--orange);display:grid;place-items:center;font-weight:800;font-size:17px;letter-spacing:-.02em;box-shadow:0 6px 16px rgba(0,0,0,.12)}
+.pill{display:flex;gap:4px;background:rgba(236,225,212,.92);backdrop-filter:blur(10px);padding:5px;border-radius:999px;box-shadow:0 4px 18px rgba(0,0,0,.06)}
+.pill a{padding:8px 18px;border-radius:999px;font-weight:600;font-size:14px;letter-spacing:.04em;text-transform:uppercase;transition:background .25s,color .25s}
+.pill a.on,.pill a:hover{background:var(--orange);color:#fff}
+.cta{background:var(--orange);color:#fff;font-weight:700;padding:13px 24px;border-radius:999px;font-size:14px;letter-spacing:.04em;text-transform:uppercase;box-shadow:0 8px 20px rgba(255,138,0,.35);transition:transform .2s}
+.cta:hover{transform:translateY(-2px)}
 
 /* hero */
-.hero{min-height:100svh;padding:110px var(--pad) 40px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden}
-.bubble{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);width:min(980px,120vw);pointer-events:none;z-index:0}
-.bubble svg{width:100%;height:auto;overflow:visible}
-.bubble .float{animation:float 6s ease-in-out infinite}
-@keyframes float{50%{transform:translateY(-14px) rotate(-1.5deg)}}
-.hero h1{position:relative;z-index:1;font-size:clamp(44px,9.4vw,152px);font-weight:900;font-stretch:118%;line-height:.88;letter-spacing:-.02em;text-transform:uppercase}
-.hero h1 .ln{display:block;overflow:hidden}
-.hero h1 .ln span{display:inline-block}
-.js .hero h1 .ln span{transform:translateY(105%);transition:transform 1s cubic-bezier(.2,.8,.2,1)}
-.ready .hero h1 .ln span{transform:none}
-.ready .hero h1 .ln:nth-child(2) span{transition-delay:.08s}
-.ready .hero h1 .ln:nth-child(3) span{transition-delay:.16s}
-.hero-meta{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:flex-end;margin-top:28px;gap:16px;flex-wrap:wrap}
-.hero-meta .avail{display:flex;align-items:center;gap:8px}
-.dot{width:8px;height:8px;border-radius:50%;background:#1fbf4c;box-shadow:0 0 0 4px rgba(31,191,76,.18);animation:pulse 2s infinite}
-@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(31,191,76,0)}}
+.hero{min-height:100svh;display:grid;grid-template-columns:1fr 1.15fr;align-items:center;gap:20px;width:var(--w);margin:0 auto;padding:110px 0 60px;position:relative}
+.hero h1{font-size:clamp(52px,7.4vw,108px);font-weight:800;line-height:.95;letter-spacing:-.03em}
+.label{display:inline-block;background:var(--navy);color:#fff;font-weight:800;text-transform:uppercase;letter-spacing:.04em;padding:6px 14px;transform:rotate(-4deg);box-shadow:0 4px 0 rgba(0,0,0,.12);font-size:clamp(16px,1.8vw,24px)}
+.hero .label{margin:14px 0 0 clamp(40px,8vw,130px)}
+.hero p{font-size:clamp(17px,1.5vw,20px);color:var(--soft);max-width:480px;margin-top:30px}
+.hero .btns{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;font-weight:700;transition:transform .2s,box-shadow .2s}
+.btn.o{background:var(--orange);color:#fff;box-shadow:0 8px 20px rgba(255,138,0,.3)}
+.btn.g{background:var(--card);border:1.5px solid var(--line)}
+.btn:hover{transform:translateY(-2px)}
+.avail{display:inline-flex;align-items:center;gap:8px;background:var(--card);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:500;margin-bottom:22px;box-shadow:0 2px 10px rgba(0,0,0,.04)}
+.dot{width:9px;height:9px;border-radius:50%;background:#22c55e;animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(34,197,94,.5)}70%{box-shadow:0 0 0 9px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+.scene{width:100%;max-width:640px;justify-self:end}
+.scene svg{width:100%;height:auto;overflow:visible}
+.fl1{animation:fl 4s ease-in-out infinite}.fl2{animation:fl 5s ease-in-out infinite .6s}.fl3{animation:fl 4.6s ease-in-out infinite 1.2s}
+@keyframes fl{50%{transform:translateY(-10px)}}
+.scan{animation:scan 3s ease-in-out infinite}
+@keyframes scan{0%,100%{transform:translate(0,0)}50%{transform:translate(-40px,14px)}}
+.mouse{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:4px;opacity:.75}
+.mouse i{width:22px;height:34px;border:2.5px solid var(--ink);border-radius:12px;position:relative}
+.mouse i::after{content:"";position:absolute;left:50%;top:6px;width:3px;height:7px;background:var(--ink);border-radius:2px;transform:translateX(-50%);animation:wheel 1.6s infinite}
+@keyframes wheel{to{transform:translate(-50%,9px);opacity:0}}
 
-/* intro */
-.intro{display:grid;grid-template-columns:1fr 3fr;padding:80px var(--pad);gap:0}
-.portrait{position:relative;margin-right:var(--pad)}
-.portrait .ph{aspect-ratio:4/5;overflow:hidden;background:#ddd}
-.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;transform:scale(1.32);transform-origin:50% 28%;filter:grayscale(.15) contrast(1.05)}
-.sig{position:absolute;left:-6px;top:-34px;font-family:Caveat,cursive;font-size:clamp(44px,5vw,72px);color:var(--lime);transform:rotate(-12deg);-webkit-text-stroke:1px #8fb800;text-shadow:0 2px 0 rgba(0,0,0,.08);pointer-events:none}
-.portrait .cap{display:flex;justify-content:space-between;margin-top:10px}
-.statement{padding-left:var(--pad)}
-.statement p{font-size:clamp(24px,3vw,44px);line-height:1.12;letter-spacing:-.01em;font-weight:500}
-.statement p + p{margin-top:.6em;color:var(--muted)}
-.statement u{text-decoration:none;color:var(--ink);background:linear-gradient(var(--ink),var(--ink)) 0 100%/100% 2px no-repeat;transition:background-size .3s}
-.statement u:hover{background:linear-gradient(var(--lime),var(--lime)) 0 100%/100% 100% no-repeat}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:56px;border-top:1px solid var(--ink)}
-.stats div{padding:14px 14px 0 0}
-.stats b{display:block;font-size:clamp(32px,4vw,60px);font-weight:900;font-stretch:115%;line-height:1}
+/* about — navy panel */
+.panel{background:radial-gradient(120% 90% at 50% 100%,#1660c9 0%,var(--deep) 45%,var(--deep2) 100%);color:#e8f3ff;border-radius:var(--r);margin:0 clamp(8px,1.4vw,18px);padding:110px 0 120px;position:relative;overflow:hidden}
+.panel::before{content:"";position:absolute;left:-20%;right:-20%;bottom:-10%;height:70%;background-image:linear-gradient(rgba(89,200,255,.22) 1px,transparent 1px),linear-gradient(90deg,rgba(89,200,255,.22) 1px,transparent 1px);background-size:64px 64px;transform:perspective(600px) rotateX(62deg);transform-origin:50% 100%;-webkit-mask:linear-gradient(transparent,#000 60%);mask:linear-gradient(transparent,#000 60%)}
+.about{position:relative;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:clamp(18px,3vw,48px)}
+.holo{position:relative;width:clamp(220px,26vw,320px);margin:0 auto}
+.holo .ph{aspect-ratio:1;border-radius:50%;overflow:hidden;border:3px solid rgba(89,200,255,.8);box-shadow:0 0 0 10px rgba(89,200,255,.12),0 0 60px rgba(89,200,255,.45);background:#cfe6ff}
+.holo img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;transform:scale(1.3);transform-origin:50% 30%}
+.base{width:118%;margin:-6px -9% 0;height:56px;border-radius:50%;background:radial-gradient(closest-side,rgba(89,200,255,.55),rgba(89,200,255,.08) 70%,transparent);border:2px solid rgba(89,200,255,.6);position:relative}
+.base span{position:absolute;left:50%;bottom:-18px;transform:translateX(-50%);font-family:var(--mono);font-weight:700;font-size:22px;background:#0a2457;padding:0 10px;color:#bfe6ff}
+.hcard{border:1.5px solid rgba(89,200,255,.55);background:rgba(10,40,100,.55);backdrop-filter:blur(6px);border-radius:14px;padding:16px 18px;font-family:var(--mono);font-size:14px;line-height:1.6;position:relative}
+.hcard h3{font-family:var(--mono);font-size:22px;color:#fff}
+.hcard b{color:#fff}
+.hcard + .hcard{margin-top:18px}
+.col-l .hcard::after,.col-r .hcard::after{content:"";position:absolute;top:50%;width:clamp(14px,2.4vw,40px);height:1.5px;background:rgba(89,200,255,.7)}
+.col-l .hcard::after{right:calc(-1 * clamp(14px,2.4vw,40px))}
+.col-r .hcard::after{left:calc(-1 * clamp(14px,2.4vw,40px))}
+.hcard ul{list-style:none}
+.hcard li::before{content:"✓ ";color:var(--cyan)}
+.panel .label{background:var(--orange)}
+.panel-head{text-align:center;margin-bottom:60px;position:relative}
+.panel-head h2{font-size:clamp(38px,5vw,68px);font-weight:800;color:#fff;letter-spacing:-.02em;line-height:1}
 
 /* sections */
-section.blk{padding:90px var(--pad);border-top:1px solid var(--line)}
-.sh{display:grid;grid-template-columns:1fr 3fr;align-items:end;margin-bottom:44px}
-.sh h2{font-size:clamp(36px,6.4vw,104px);font-weight:900;font-stretch:118%;line-height:.9;letter-spacing:-.02em;text-transform:uppercase;padding-left:var(--pad)}
+section.s{padding:110px 0}
+.sh{margin-bottom:46px}
+.sh .label{font-size:14px;padding:4px 10px;margin-bottom:4px}
+.sh h2{font-size:clamp(40px,5.6vw,76px);font-weight:800;letter-spacing:-.025em;line-height:1}
+.sh p{color:var(--soft);font-size:18px;max-width:640px;margin-top:14px}
 
-/* services list */
-.rows{border-top:1px solid var(--ink)}
-.row{display:grid;grid-template-columns:1fr 1.6fr 1.4fr;gap:var(--pad);padding:22px 0;border-bottom:1px solid var(--line);align-items:baseline;transition:background .25s,padding .25s}
-.row:hover{background:var(--lime);padding-left:12px}
-.row h3{font-size:clamp(20px,2.2vw,32px);font-weight:700;font-stretch:110%;letter-spacing:-.01em}
-.row p{color:#3c3b37;font-size:16px}
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.sc{background:var(--card);border-radius:22px;padding:26px;transition:transform .25s,box-shadow .25s}
+.sc:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.07)}
+.sc .ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:26px;margin-bottom:16px}
+.sc h3{font-size:21px;font-weight:700;margin-bottom:6px}
+.sc p{color:var(--soft);font-size:15.5px}
 
 /* startups */
-.startup{background:var(--lime);margin:0 var(--pad);padding:clamp(28px,5vw,64px);display:grid;grid-template-columns:1.3fr 1fr;gap:40px;position:relative;z-index:1}
-.startup h2{font-size:clamp(34px,5.4vw,84px);font-weight:900;font-stretch:118%;line-height:.92;text-transform:uppercase;letter-spacing:-.02em}
-.startup p{font-size:18px;margin-top:20px;max-width:560px}
-.startup ul{list-style:none;border-top:1px solid var(--ink)}
-.startup li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid rgba(0,0,0,.18);font-size:15px}
-.btn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:var(--bg);padding:14px 22px;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-top:28px;transition:gap .25s}
-.btn:hover{gap:18px}
+.start{background:var(--orange);color:#fff;border-radius:var(--r);padding:clamp(30px,5vw,64px);display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+.start h2{font-size:clamp(34px,4.6vw,62px);font-weight:800;line-height:1;letter-spacing:-.02em}
+.start p{font-size:18px;margin-top:16px;opacity:.95}
+.start .label{background:var(--navy);font-size:14px;margin-bottom:12px}
+.start ul{list-style:none;background:rgba(255,255,255,.16);border-radius:20px;padding:10px 22px}
+.start li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.25);font-size:15.5px}
+.start li:last-child{border:0}
+.start li b{font-weight:700}
+.btn.w{background:#fff;color:var(--ink);margin-top:24px}
 
-/* experience table */
-.xp{border-top:1px solid var(--ink)}
-.xp article{display:grid;grid-template-columns:1fr 1.6fr 1.4fr;gap:var(--pad);padding:26px 0;border-bottom:1px solid var(--line)}
-.xp h3{font-size:clamp(20px,2vw,28px);font-weight:700;font-stretch:110%;line-height:1.1}
-.xp .co{margin-top:6px}
-.xp p{color:#3c3b37;font-size:15.5px}
+/* experience */
+.tl{position:relative;padding-left:34px}
+.tl::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:3px;background:var(--bg2);border-radius:3px}
+.job{position:relative;background:var(--card);border-radius:22px;padding:24px 26px;margin-bottom:16px}
+.job::before{content:"";position:absolute;left:-32px;top:28px;width:17px;height:17px;border-radius:50%;background:var(--orange);border:4px solid var(--bg)}
+.job .when{font-family:var(--mono);font-size:13px;color:var(--navy);font-weight:700}
+.job h3{font-size:22px;font-weight:700;margin-top:4px}
+.job .co{color:var(--soft);font-weight:500}
+.job p{color:var(--soft);margin-top:8px;font-size:15.5px}
+
+/* built */
+.builds{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.bc{background:var(--card);border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
+.bc .art{height:150px;display:flex;align-items:flex-end;justify-content:space-between;padding:18px 20px;position:relative}
+.bc .art b{font-size:28px;font-weight:800;line-height:1;letter-spacing:-.02em}
+.bc .art em{font-style:normal;font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.06em;background:rgba(255,255,255,.85);color:var(--ink);padding:4px 8px;border-radius:999px;position:absolute;top:16px;left:18px}
+.bc .body{padding:20px;display:flex;flex-direction:column;flex:1}
+.bc .body p{color:var(--soft);font-size:15px;flex:1}
+.pw{display:flex;justify-content:space-between;align-items:center;margin-top:16px;background:var(--bg);border-radius:14px;padding:10px 14px;font-size:14px;color:var(--soft)}
+.pw code{font-family:var(--mono);font-size:14px;font-weight:700;color:var(--ink);background:#ffe2bd;padding:2px 8px;border-radius:8px;user-select:all}
+.bc .btn{margin-top:12px;justify-content:center;width:100%}
+.a1{background:linear-gradient(135deg,#7a1f2b,#c24b3a);color:#fff}
+.a2{background:linear-gradient(135deg,#ff5f6d,#ffc371);color:#fff}
+.a3{background:linear-gradient(135deg,#6b2d5c,#c98bb9);color:#fff}
+.a4{background:linear-gradient(135deg,#0ea5e9,#67e8f9);color:#fff}
+.a5{background:linear-gradient(135deg,#334155,#64748b);color:#fff}
 
 /* projects */
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:56px var(--pad)}
-.proj .tile{position:relative;aspect-ratio:16/10;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:24px}
-.proj .tile span{font-size:clamp(28px,3.6vw,56px);font-weight:900;font-stretch:120%;line-height:.9;text-transform:uppercase;text-align:center;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
-.proj:hover .tile span{transform:scale(1.06) rotate(-2deg)}
-.proj .tile .tag{position:absolute;top:10px;right:10px;font-size:10px;font-weight:500;font-stretch:100%;line-height:1.4;text-align:left;transform:none!important;z-index:1}
-.proj .tile::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(0,0,0,.22) 1px,transparent 1.4px);background-size:7px 7px;-webkit-mask:radial-gradient(circle at 70% 30%,transparent 30%,#000 75%);mask:radial-gradient(circle at 70% 30%,transparent 30%,#000 75%);opacity:.5}
-.proj .meta{display:flex;justify-content:space-between;margin-top:10px;gap:10px}
-.proj p{margin-top:6px;color:#3c3b37;font-size:15px;max-width:520px}
-.t1{background:#ff4f1f;color:#fff}.t2{background:#121212;color:var(--lime)}.t3{background:#cfe0ff;color:#1747c2}
-.t4{background:#efe7d4;color:#121212}.t5{background:#2f6bff;color:#fff}.t6{background:#d9d6ff;color:#3b2bb8}
-.t7{background:#ffd84a;color:#121212}.t8{background:#1c3d2e;color:#bff5cf}.t9{background:#111;color:#fff}
-.t10{background:#ffe1ec;color:#c2185b}.t11{background:#e3f3e6;color:#16803c}.t12{background:#c9c5bb;color:#121212}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.pj .tile{border-radius:22px;aspect-ratio:16/9;display:grid;place-items:center;position:relative;overflow:hidden;transition:transform .3s}
+.pj:hover .tile{transform:scale(1.015)}
+.pj .tile b{font-size:clamp(30px,3.4vw,48px);font-weight:800;text-align:center;line-height:1;letter-spacing:-.02em}
+.pj .tile .star{position:absolute;top:14px;right:14px;background:#fff;color:var(--ink);font-weight:700;font-size:13px;padding:5px 10px;border-radius:999px}
+.pj .tile .go{position:absolute;right:16px;bottom:16px;width:44px;height:44px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-size:20px;opacity:0;transform:scale(.7);transition:.25s}
+.pj:hover .tile .go{opacity:1;transform:none}
+.pj h3{font-size:21px;font-weight:700;margin-top:12px}
+.pj p{color:var(--soft);font-size:15px}
+.t1{background:linear-gradient(135deg,#ff7a18,#ffb347);color:#fff}.t2{background:#1f3a7a;color:#ffd27a}.t3{background:linear-gradient(135deg,#a1c4fd,#c2e9fb);color:#1f3a7a}
+.t4{background:linear-gradient(135deg,#fbc2eb,#a6c1ee);color:#3b2a6b}.t5{background:linear-gradient(135deg,#43cea2,#185a9d);color:#fff}.t6{background:linear-gradient(135deg,#ffe259,#ffa751);color:#3a2a00}
+.t7{background:linear-gradient(135deg,#0f2027,#2c5364);color:#9ff}.t8{background:linear-gradient(135deg,#e0c3fc,#8ec5fc);color:#2a1f6b}
+.newp .tile{border:2.5px dashed rgba(42,36,32,.25);background:transparent;font-size:54px;font-weight:300;color:var(--soft)}
 
-/* builds */
-.builds{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--pad)}
-.bcard{border-top:1px solid var(--ink);padding-top:16px;display:flex;flex-direction:column}
-.bcard .bt{display:flex;justify-content:space-between;gap:10px}
-.bcard h3{font-size:clamp(26px,2.6vw,40px);font-weight:900;font-stretch:118%;line-height:.95;text-transform:uppercase;margin:18px 0 10px;letter-spacing:-.01em}
-.bcard p{color:#3c3b37;font-size:15.5px;flex:1}
-.pw{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:18px;background:var(--card);padding:10px 12px}
-.pw code{font-family:var(--mono);font-size:14px;background:var(--lime);padding:2px 6px;text-transform:none;letter-spacing:.02em;user-select:all}
-.bcard .btn{margin-top:12px;justify-content:space-between}
-.bcard .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
-.bnote{margin-top:28px}
 /* tools */
-.tools{display:grid;grid-template-columns:1fr 3fr;row-gap:28px}
-.tools .chips{display:flex;flex-wrap:wrap;gap:8px;padding-left:var(--pad)}
-.chip{border:1px solid var(--ink);padding:7px 12px;font-size:15px;border-radius:999px;transition:background .2s}
-.chip:hover,.chip.hl{background:var(--lime)}
+.tools{display:grid;gap:20px}
+.tg{background:var(--card);border-radius:22px;padding:22px 24px}
+.tg h3{font-family:var(--mono);font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--soft);margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--bg);border-radius:999px;padding:8px 16px;font-weight:600;font-size:15px}
+.chip.hl{background:var(--orange);color:#fff}
 
-/* bug report */
-.bug{display:grid;grid-template-columns:1fr 3fr}
-.bug pre{margin-left:var(--pad);background:var(--ink);color:#e9e7df;font-family:var(--mono);font-size:clamp(12px,1.25vw,15px);line-height:1.8;padding:clamp(20px,3vw,40px);overflow-x:auto}
-.bug pre b{color:var(--lime);font-weight:500}
+/* bug */
+.bug{display:grid;grid-template-columns:1fr 1.4fr;gap:30px;align-items:center}
+.bug pre{background:var(--deep);color:#d9ecff;border-radius:22px;padding:30px;font-family:var(--mono);font-size:14.5px;line-height:1.85;overflow-x:auto;box-shadow:0 18px 40px rgba(11,42,107,.25)}
+.bug pre b{color:var(--orange2)}
 
 /* reviews */
-.reviews{columns:3 300px;column-gap:var(--pad)}
-.review{break-inside:avoid;border-top:1px solid var(--ink);padding:18px 0 34px}
-.review blockquote{font-size:19px;line-height:1.35;letter-spacing:-.005em;margin:12px 0 16px}
-.review .who{font-weight:700}
-.review .stars{color:#121212;letter-spacing:2px}
+.reviews{columns:3 300px;column-gap:18px}
+.rv-c{break-inside:avoid;background:var(--card);border-radius:22px;padding:24px;margin-bottom:18px}
+.rv-c .top2{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px}
+.stars{color:var(--orange);letter-spacing:2px;font-size:15px}
+.src{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.06em;background:var(--bg);padding:4px 9px;border-radius:999px;color:var(--soft)}
+.src.li{background:#dbe7ff;color:var(--navy)}
+.rv-c blockquote{font-size:17px;margin:14px 0;line-height:1.45}
+.rv-c .who{font-weight:700}
+.rv-c .meta{color:var(--soft);font-size:14px}
 
 /* contact */
-.contact{padding:110px var(--pad) 60px;border-top:1px solid var(--line)}
-.contact .big{display:block;font-size:clamp(56px,14vw,240px);font-weight:900;font-stretch:125%;line-height:.82;letter-spacing:-.03em;text-transform:uppercase;transition:color .3s}
-.contact .big em{font-style:normal;display:inline-block;transition:transform .4s}
-.contact a.big:hover{color:var(--blue)}
-.contact a.big:hover em{transform:translate(12px,-12px)}
-.links{display:grid;grid-template-columns:repeat(4,1fr);margin-top:60px;border-top:1px solid var(--ink)}
-.links a{padding:14px 0;display:flex;justify-content:space-between;padding-right:var(--pad);border-bottom:1px solid var(--line)}
-.links a:hover{background:var(--lime)}
-
-footer{display:flex;justify-content:space-between;padding:18px var(--pad);border-top:1px solid var(--line);flex-wrap:wrap;gap:10px}
+.contact{background:var(--bg2);border-radius:var(--r);margin:0 clamp(8px,1.4vw,18px);padding:100px 0 0;overflow:hidden}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:end}
+.contact h2{font-size:clamp(48px,6.6vw,96px);font-weight:800;line-height:.98;letter-spacing:-.03em}
+.contact h2 a{display:inline-grid;place-items:center;width:.72em;height:.72em;border-radius:50%;background:var(--orange);color:#fff;font-size:.6em;vertical-align:middle;transition:transform .25s}
+.contact h2 a:hover{transform:rotate(-20deg) scale(1.06)}
+.contact p{color:var(--soft);font-size:18px;margin-top:16px;max-width:460px}
+.soc{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 90px}
+.soc a{display:inline-flex;align-items:center;gap:8px;background:var(--card);border-radius:999px;padding:10px 16px;font-weight:600;font-size:15px;transition:background .2s,color .2s}
+.soc a:hover{background:var(--ink);color:#fff}
+.soc svg{width:18px;height:18px}
+.desk2 svg{width:100%;height:auto;display:block}
+footer{text-align:center;padding:30px 0 40px;color:var(--soft);font-size:14px}
+footer .up{display:inline-grid;place-items:center;width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);font-size:20px;margin-bottom:14px}
+#clock{font-family:var(--mono)}
 
 /* reveal */
-.js .rv{opacity:0;transform:translateY(40px);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}
+.js .rv{opacity:0;transform:translateY(34px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}
 .js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
 
-@media (prefers-reduced-motion:reduce){
-  *{animation:none!important;transition:none!important}
-  .loader{display:none}
-  .js .rv,.js .hero h1 .ln span{opacity:1;transform:none}
+@media(max-width:980px){
+  .hero{grid-template-columns:1fr;padding-top:100px;text-align:left}
+  .scene{justify-self:center;max-width:520px;order:2}
+  .about{grid-template-columns:1fr}
+  .col-l .hcard::after,.col-r .hcard::after{display:none}
+  .holo{order:-1;margin-bottom:30px}
+  .svc,.builds{grid-template-columns:1fr 1fr}
+  .start,.bug,.contact .wrap{grid-template-columns:1fr}
 }
-@media(max-width:900px){
-  .guides{grid-template-columns:repeat(2,1fr)}
-  .intro,.sh,.tools,.bug{grid-template-columns:1fr}
-  .sh h2,.statement,.tools .chips{padding-left:0}
-  .sh .mono{margin-bottom:10px}
-  .portrait{max-width:300px;margin:40px 0 40px}
-  .stats{grid-template-columns:repeat(2,1fr)}
-  .row,.xp article{grid-template-columns:1fr}
-  .row{gap:6px}.xp article{gap:8px}
-  .startup{grid-template-columns:1fr}
-  .grid,.builds{grid-template-columns:1fr}
-  .bug pre{margin:16px 0 0}
-  .links{grid-template-columns:repeat(2,1fr)}
-  header.top nav a.opt{display:none}
+@media(max-width:680px){
+  .pill{display:none}
+  .svc,.builds,.grid{grid-template-columns:1fr}
+  .mouse{display:none}
 }
 </style>
 </head>
 <body>
-<div class="loader" aria-hidden="true"><span class="mono">Farhan Ahmed Khoso — QA Portfolio</span><b id="count">0</b></div>
-<div class="guides" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 
-<header class="top mono">
-  <a href="#top">Farhan Ahmed Khoso</a>
-  <nav aria-label="Main navigation">
-    <a class="opt" href="#services">Services</a>
-    <a class="opt" href="#startups">Startups</a>
+<header class="top">
+  <a class="logo" href="#top" aria-label="Back to top">QA</a>
+  <nav class="pill" aria-label="Main navigation">
+    <a href="#about">About</a>
     <a href="#built">Built</a>
-    <a href="#work">Work</a>
-    <a href="#reviews">Reviews</a>
+    <a href="#work">Projects</a>
     <a href="#contact">Contact</a>
   </nav>
+  <a class="cta" href="https://wa.me/923052820035" target="_blank" rel="noopener">Get in touch</a>
 </header>
 
 <main id="top">
 <section class="hero">
-  <div class="bubble" aria-hidden="true">
-    <svg viewBox="0 0 1000 460">
+  <div>
+    <span class="avail"><i class="dot"></i> Available for remote work &amp; startups</span>
+    <h1>Farhan<br>Ahmed Khoso</h1>
+    <span class="label">Senior QA Engineer</span>
+    <p>I find the bugs before your users do. 11+ years testing web, mobile and AI products, plus Shopify and WordPress builds, for teams worldwide.</p>
+    <div class="btns">
+      <a class="btn o" href="https://wa.me/923052820035" target="_blank" rel="noopener">Hire me on WhatsApp →</a>
+      <a class="btn g" href="#reviews">Read client reviews</a>
+    </div>
+  </div>
+  <div class="scene" aria-hidden="true">
+    <svg viewBox="0 0 640 560">
       <defs>
-        <linearGradient id="gl" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stop-color="#cfe0ff"/><stop offset=".45" stop-color="#5b8dff"/><stop offset=".75" stop-color="#2353e8"/><stop offset="1" stop-color="#9fc0ff"/>
-        </linearGradient>
-        <linearGradient id="hi" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/>
-        </linearGradient>
-        <pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="2.4" fill="#2f6bff"/></pattern>
-        <radialGradient id="fade" cx=".5" cy=".5" r=".5"><stop offset=".35" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
-        <mask id="m"><rect width="1000" height="460" fill="url(#fade)"/></mask>
-        <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+        <linearGradient id="dk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ece6de"/></linearGradient>
+        <linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2d3142"/><stop offset="1" stop-color="#1b1e2b"/></linearGradient>
+        <linearGradient id="lens" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cfe9ff" stop-opacity=".9"/><stop offset="1" stop-color="#7cc4ff" stop-opacity=".35"/></linearGradient>
+        <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#6b4a2a" flood-opacity=".18"/></filter>
       </defs>
-      <ellipse cx="500" cy="230" rx="430" ry="210" fill="#bcd2ff" opacity=".55" filter="url(#blur)"/>
-      <rect width="1000" height="460" fill="url(#dots)" mask="url(#m)" opacity=".55"/>
-      <g class="float" font-family="Archivo, sans-serif" font-weight="900" font-size="360" text-anchor="middle" style="font-stretch:125%">
-        <text x="510" y="348" fill="#1a3fb8" opacity=".35">QA</text>
-        <text x="500" y="336" fill="url(#gl)" stroke="#fff" stroke-opacity=".6" stroke-width="3">QA</text>
-        <text x="500" y="336" fill="url(#hi)">QA</text>
+      <!-- rug -->
+      <g transform="translate(320 455)">
+        <path d="M0-80 L260 0 L0 80 L-260 0Z" fill="#f2a33a"/>
+        <path d="M0-60 L196 0 L0 60 L-196 0Z" fill="#f7c35a"/>
+        <path d="M0-40 L130 0 L0 40 L-130 0Z" fill="#fbe08a"/>
       </g>
+      <!-- board -->
+      <g filter="url(#sh)">
+        <rect x="360" y="40" width="230" height="150" rx="16" fill="#e9d3b0"/>
+        <rect x="372" y="52" width="206" height="126" rx="10" fill="#a98f78"/>
+        <g class="fl3">
+          <rect x="390" y="66" width="74" height="66" rx="6" fill="#fff" transform="rotate(-6 427 99)"/>
+          <text x="402" y="106" font-family="Space Mono,monospace" font-size="16" font-weight="700" fill="#16a34a" transform="rotate(-6 427 99)">PASS</text>
+          <circle cx="425" cy="70" r="8" fill="#ff8a00"/>
+          <rect x="486" y="80" width="74" height="70" rx="6" fill="#fff" transform="rotate(5 523 115)"/>
+          <text x="500" y="122" font-family="Space Mono,monospace" font-size="16" font-weight="700" fill="#dc2626" transform="rotate(5 523 115)">BUG</text>
+          <circle cx="522" cy="84" r="8" fill="#1f3a7a"/>
+        </g>
+      </g>
+      <!-- shelf -->
+      <g filter="url(#sh)">
+        <rect x="80" y="118" width="170" height="16" rx="6" fill="#e3c89c"/>
+        <rect x="96" y="66" width="16" height="52" rx="3" fill="#8aa4c8"/>
+        <rect x="114" y="60" width="18" height="58" rx="3" fill="#ff8a00"/>
+        <rect x="134" y="70" width="14" height="48" rx="3" fill="#1f3a7a"/>
+        <path d="M196 118 h34 l-4 -26 h-26z" fill="#fff"/>
+        <path d="M213 92 c-14 -18 -10 -32 0 -40 c10 8 14 22 0 40z" fill="#6cc04a"/>
+      </g>
+      <!-- desk -->
+      <g filter="url(#sh)">
+        <path d="M70 300 L330 230 L590 300 L330 370Z" fill="url(#dk)"/>
+        <path d="M70 300 L70 314 L330 384 L330 370Z" fill="#ddd3c6"/>
+        <path d="M590 300 L590 314 L330 384 L330 370Z" fill="#cfc4b6"/>
+        <rect x="110" y="312" width="12" height="120" rx="5" fill="#d8b98b"/>
+        <rect x="320" y="380" width="12" height="104" rx="5" fill="#d8b98b"/>
+        <rect x="548" y="312" width="12" height="120" rx="5" fill="#d8b98b"/>
+      </g>
+      <!-- monitor -->
+      <g filter="url(#sh)">
+        <rect x="300" y="246" width="16" height="40" fill="#3a3f52"/>
+        <ellipse cx="308" cy="290" rx="40" ry="10" fill="#3a3f52"/>
+        <rect x="190" y="118" width="236" height="148" rx="14" fill="#4a4f66"/>
+        <rect x="200" y="128" width="216" height="128" rx="8" fill="url(#scr)"/>
+        <text x="214" y="150" font-family="Space Mono,monospace" font-size="11" fill="#8fa3c8">test-run.log</text>
+        <g font-family="Space Mono,monospace" font-size="11">
+          <circle cx="218" cy="170" r="5" fill="#22c55e"/><rect x="230" y="166" width="120" height="7" rx="3" fill="#5b6b8f"/>
+          <circle cx="218" cy="188" r="5" fill="#22c55e"/><rect x="230" y="184" width="150" height="7" rx="3" fill="#5b6b8f"/>
+          <circle cx="218" cy="206" r="5" fill="#ef4444"/><rect x="230" y="202" width="100" height="7" rx="3" fill="#f59e0b"/>
+          <circle cx="218" cy="224" r="5" fill="#22c55e"/><rect x="230" y="220" width="134" height="7" rx="3" fill="#5b6b8f"/>
+          <text x="214" y="246" fill="#ffb340" font-weight="700">48 passed · 1 bug</text>
+        </g>
+      </g>
+      <!-- phone -->
+      <g class="fl2" filter="url(#sh)">
+        <rect x="462" y="214" width="58" height="104" rx="12" fill="#1f2233"/>
+        <rect x="467" y="222" width="48" height="86" rx="7" fill="#ffefd9"/>
+        <rect x="473" y="232" width="36" height="22" rx="4" fill="#ff8a00"/>
+        <rect x="473" y="260" width="30" height="5" rx="2" fill="#c9b8a3"/>
+        <rect x="473" y="270" width="24" height="5" rx="2" fill="#c9b8a3"/>
+        <circle cx="491" cy="292" r="8" fill="#22c55e"/><path d="M487 292 l3 3 l5 -6" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/>
+      </g>
+      <!-- keyboard + mug -->
+      <path d="M236 318 L320 296 L388 314 L304 336Z" fill="#e6e0d8" stroke="#d6cec3"/>
+      <g filter="url(#sh)"><rect x="140" y="270" width="36" height="40" rx="8" fill="#1f3a7a"/><path d="M176 280 c14 0 14 18 0 18" stroke="#1f3a7a" stroke-width="6" fill="none"/><text x="147" y="296" font-family="Outfit,sans-serif" font-size="13" font-weight="800" fill="#fff">QA</text></g>
+      <!-- magnifier with bug -->
+      <g class="fl1">
+        <g class="scan">
+          <g transform="translate(470 360)" filter="url(#sh)">
+            <circle r="46" fill="url(#lens)" stroke="#2a2420" stroke-width="9"/>
+            <rect x="30" y="30" width="16" height="56" rx="7" transform="rotate(-45 38 58)" fill="#ff8a00"/>
+            <g transform="translate(-4 -2)">
+              <ellipse rx="12" ry="15" fill="#2a2420"/><circle cy="-15" r="7" fill="#2a2420"/>
+              <path d="M-12 -4 l-10 -6 M12 -4 l10 -6 M-12 6 l-11 4 M12 6 l11 4" stroke="#2a2420" stroke-width="3" stroke-linecap="round"/>
+              <path d="M-3 -21 l-5 -8 M3 -21 l5 -8" stroke="#2a2420" stroke-width="2.5" stroke-linecap="round"/>
+            </g>
+          </g>
+        </g>
+      </g>
+      <!-- plant -->
+      <g filter="url(#sh)">
+        <path d="M560 470 h60 l-8 70 h-44z" fill="#f4efe8"/>
+        <path d="M566 470 c-30 -40 -20 -90 10 -110 c4 40 6 70 -10 110z" fill="#6cc04a"/>
+        <path d="M586 470 c10 -60 40 -90 54 -96 c-4 50 -20 80 -54 96z" fill="#86d35f"/>
+        <path d="M590 470 c-10 -40 -4 -70 14 -84 c8 30 4 60 -14 84z" fill="#5aad3c"/>
+      </g>
+      <!-- floating badges -->
+      <g class="fl3"><rect x="40" y="200" width="104" height="38" rx="19" fill="#fff" filter="url(#sh)"/><circle cx="62" cy="219" r="10" fill="#22c55e"/><path d="M57 219 l4 4 l7 -8" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/><text x="78" y="224" font-family="Outfit,sans-serif" font-size="15" font-weight="700" fill="#2a2420">Tested</text></g>
+      <g class="fl1"><rect x="18" y="380" width="118" height="38" rx="19" fill="#1f3a7a" filter="url(#sh)"/><text x="34" y="405" font-family="Outfit,sans-serif" font-size="15" font-weight="700" fill="#fff">★ 5.0 rated</text></g>
     </svg>
   </div>
-  <h1><span class="ln"><span>I find bugs</span></span><span class="ln"><span>before your</span></span><span class="ln"><span>users do.</span></span></h1>
-  <div class="hero-meta mono">
-    <span class="avail"><i class="dot"></i> Available for remote work &amp; startup projects</span>
-    <span class="muted">Senior QA Engineer — Sukkur, PK — Working worldwide</span>
-    <span>Scroll ↓</span>
-  </div>
+  <div class="mouse mono" aria-hidden="true"><i></i></div>
 </section>
 
-<section class="intro" id="about">
-  <div class="portrait rv">
-    <div class="ph"><img src="https://avatars.githubusercontent.com/QAFarhan?s=460" alt="Farhan Ahmed Khoso, Senior QA Engineer and software tester" width="460" height="575" fetchpriority="high"></div>
-    <span class="sig" aria-hidden="true">Farhan</span>
-    <div class="cap mono"><span>Farhan Ahmed Khoso</span><span class="muted">QA · 11+ yrs</span></div>
-  </div>
-  <div class="statement">
-    <p class="rv">I'm a Senior QA Engineer who helps teams ship stable web, mobile and AI products, testing every release the way real users will.</p>
-    <p class="rv">Most recently I owned QA at <u>Events in Minutes</u>, before that at <u>Markloops</u> and <u>Absolute Testers</u>, and I've helped startups go from stealth mode to live launch.</p>
-    <div class="stats rv">
-      <div><b>11+</b><span class="mono muted">Years in QA</span></div>
-      <div><b>300+</b><span class="mono muted">Projects tested</span></div>
-      <div><b>5.0★</b><span class="mono muted">Upwork &amp; Freelancer</span></div>
-      <div><b>100%</b><span class="mono muted">On time &amp; budget</span></div>
+<section class="panel" id="about">
+  <div class="wrap">
+    <div class="panel-head rv"><span class="label">About me</span><h2 style="margin-top:12px">Quality is a habit</h2></div>
+    <div class="about">
+      <div class="col-l">
+        <div class="hcard rv"><h3>Farhan</h3>📍 Sukkur, Pakistan · Remote worldwide</div>
+        <div class="hcard rv">Senior QA Engineer who helps teams ship stable web, mobile and AI products, testing every release the way real users will.</div>
+      </div>
+      <div class="holo rv">
+        <div class="ph"><img src="https://avatars.githubusercontent.com/QAFarhan?s=460" alt="Farhan Ahmed Khoso, Senior QA Engineer and software tester" width="460" height="460" fetchpriority="high"></div>
+        <div class="base"><span>11+ YRS</span></div>
+      </div>
+      <div class="col-r">
+        <div class="hcard rv"><ul><li><b>300+</b> projects tested</li><li><b>5.0★</b> on Upwork &amp; Freelancer</li><li><b>100%</b> on time &amp; on budget</li><li>English · Urdu</li></ul></div>
+        <div class="hcard rv">Most recently QA at <b>Events in Minutes</b>, before that <b>Markloops</b> and <b>Absolute Testers</b>. Startups from stealth to launch.</div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="blk" id="services">
-  <div class="sh"><span class="mono">(01) — What I do</span><h2 class="rv">Software Testing &amp; QA Services</h2></div>
-  <div class="rows">
-    <div class="row rv"><span class="mono muted">01</span><h3>Manual Testing</h3><p>Functional, regression, smoke, sanity, exploratory and UI/UX testing.</p></div>
-    <div class="row rv"><span class="mono muted">02</span><h3>Automation Testing</h3><p>End-to-end UI test automation with Playwright and Cypress.</p></div>
-    <div class="row rv"><span class="mono muted">03</span><h3>AI / Chatbot Testing</h3><p>Prompt and response validation, hallucination checks, conversation flows and edge cases.</p></div>
-    <div class="row rv"><span class="mono muted">04</span><h3>Cross-Browser &amp; Device</h3><p>Chrome, Safari, Firefox and Edge on Windows, macOS, iOS and Android.</p></div>
-    <div class="row rv"><span class="mono muted">05</span><h3>Test Management</h3><p>Test plans, cases and runs in TestRail; tasks tracked in Jira, Asana, Monday.com and Notion.</p></div>
-    <div class="row rv"><span class="mono muted">07</span><h3>Store &amp; Website Builds</h3><p>Shopify stores and WordPress websites built, branded and tested before launch, plus desktop application work.</p></div>
-    <div class="row rv"><span class="mono muted">06</span><h3>Bug Reporting</h3><p>Clear, reproducible reports in Jira and DoneDone with steps, actual vs expected results and screenshots.</p></div>
-  </div>
-</section>
-
-<section class="blk" id="startups" style="border-top:0;padding-top:0">
-  <div class="startup rv">
-    <div>
-      <span class="mono">(02) — For startups</span>
-      <h2 style="margin-top:14px">QA from stealth mode to launch</h2>
-      <p>I've worked with startups from stealth mode all the way to live websites and apps, so I know how fast things move and how tight budgets are. <strong>I'm open to helping more startups</strong>, whether you're building your MVP, preparing a beta or about to go live.</p>
-      <a class="btn" href="https://wa.me/923052820035" target="_blank" rel="noopener">Talk about your startup <span>→</span></a>
+<section class="s" id="services">
+  <div class="wrap">
+    <div class="sh rv"><span class="label">What I do</span><h2>Software Testing &amp; QA Services</h2></div>
+    <div class="svc">
+      <div class="sc rv"><div class="ic" style="background:#ffe2bd">🧪</div><h3>Manual Testing</h3><p>Functional, regression, smoke, sanity, exploratory and UI/UX testing.</p></div>
+      <div class="sc rv"><div class="ic" style="background:#dbe7ff">🎭</div><h3>Automation Testing</h3><p>End-to-end UI test automation with Playwright and Cypress.</p></div>
+      <div class="sc rv"><div class="ic" style="background:#e5dcff">🤖</div><h3>AI / Chatbot Testing</h3><p>Prompt and response validation, hallucination checks, conversation flows and edge cases.</p></div>
+      <div class="sc rv"><div class="ic" style="background:#d6f5e3">🌐</div><h3>Cross-Browser &amp; Device</h3><p>Chrome, Safari, Firefox and Edge on Windows, macOS, iOS and Android.</p></div>
+      <div class="sc rv"><div class="ic" style="background:#fff1b8">📋</div><h3>Test Management &amp; Bugs</h3><p>Test plans and runs in TestRail; clear bug reports in Jira and DoneDone; tasks in Asana, Monday.com and Notion.</p></div>
+      <div class="sc rv"><div class="ic" style="background:#ffd6de">🛍️</div><h3>Store &amp; Website Builds</h3><p>Shopify stores and WordPress websites built, branded and tested before launch, plus desktop application work.</p></div>
     </div>
-    <ul class="mono" style="font-size:12px">
-      <li><span>MVP &amp; beta</span><span>Functional &amp; exploratory</span></li>
-      <li><span>Pre-launch</span><span>Cross-browser &amp; real devices</span></li>
-      <li><span>QA setup</span><span>Test cases &amp; regression lists</span></li>
-      <li><span>After launch</span><span>Release testing as you grow</span></li>
-      <li><span>Confidentiality</span><span>Happy to sign an NDA</span></li>
-    </ul>
   </div>
 </section>
 
-<section class="blk" id="experience">
-  <div class="sh"><span class="mono">(03) — Experience</span><h2 class="rv">QA Engineer Experience</h2></div>
-  <div class="xp">
-    <article class="rv"><span class="mono">Freelance · Remote</span><div><h3>Shopify &amp; WordPress Developer</h3><div class="co mono muted">Client stores, websites &amp; a desktop app</div></div><p>Building Shopify stores and WordPress websites for clients, from theme setup and branding to products, pages, menus and Pakistani cash-on-delivery checkout, then testing every flow before launch. Also delivered a desktop application.</p></article>
-    <article class="rv"><span class="mono">Freelance · Remote</span><div><h3>QA Partner for Startups</h3><div class="co mono muted">Early-stage startups · Stealth → launch</div></div><p>Tested first builds and MVPs, set up test cases and regression checklists from scratch, ran cross-browser and real-device checks before launch, and stayed on as products went live and grew.</p></article>
-    <article class="rv"><span class="mono">Nov 2024 — Nov 2026</span><div><h3>Senior QA Engineer</h3><div class="co mono muted">Events in Minutes · San Francisco · Remote</div></div><p>Owned QA for an event marketplace: smoke and regression testing on every build, maintaining the regression suite, building test automation and developer-ready bug reports through to release sign-off.</p></article>
-    <article class="rv"><span class="mono">Mar 2023 — Aug 2025</span><div><h3>QA Engineer</h3><div class="co mono muted">Markloops · Shopify &amp; WordPress agency · Remote</div></div><p>Manual testing of e-commerce and content websites for functionality, responsiveness and cross-browser compatibility. Verified cart, checkout and plugin features for bug-free client launches.</p></article>
-    <article class="rv"><span class="mono">Feb 2015 — Feb 2023</span><div><h3>QA Projects Manager &amp; QA Engineer</h3><div class="co mono muted">Absolute Testers · Sukkur, PK</div></div><p>Grew from QA Engineer to leading the QA team: planned test scope, reviewed bug reports, gave release sign-off and built test strategies for web and mobile apps across SaaS, Fintech and e-commerce.</p></article>
+<section id="startups" style="padding-bottom:20px">
+  <div class="wrap">
+    <div class="start rv">
+      <div>
+        <span class="label">For startups</span>
+        <h2>QA from stealth mode to launch</h2>
+        <p>I've worked with startups from stealth mode all the way to live websites and apps, so I know how fast things move and how tight budgets are. <b>I'm open to helping more startups</b>, whether you're building your MVP, preparing a beta or about to go live.</p>
+        <a class="btn w" href="https://wa.me/923052820035" target="_blank" rel="noopener">Talk about your startup →</a>
+      </div>
+      <ul>
+        <li><b>MVP &amp; beta</b><span>Functional &amp; exploratory</span></li>
+        <li><b>Pre-launch</b><span>Cross-browser &amp; real devices</span></li>
+        <li><b>QA setup</b><span>Test cases &amp; regression lists</span></li>
+        <li><b>After launch</b><span>Release testing as you grow</span></li>
+        <li><b>Confidentiality</b><span>Happy to sign an NDA</span></li>
+      </ul>
+    </div>
   </div>
 </section>
 
-<section class="blk" id="built">
-  <div class="sh"><span class="mono">(04) — Built by me</span><h2 class="rv">Stores &amp; Websites I've Built</h2></div>
-  <p class="mono muted" style="max-width:720px;margin-bottom:40px;line-height:1.7">Beyond testing, I build and launch Shopify stores and WordPress websites. The stores below are in private preview: click View store, then enter the password shown.</p>
-  <div class="builds">
-    <article class="bcard rv"><div class="bt mono"><span>Shopify</span><span class="muted">Menswear · PK</span></div><h3>AL Rehman Collection</h3><p>Menswear store for tracksuits, dress shirts, waistcoats, joggers and t-shirts, with cash on delivery, a free-delivery progress bar, product add-ons, trust badges and Pakistani payment logos.</p><div class="pw mono"><span>Password</span><code>Qwerty@123</code></div><a class="btn" href="https://rhmm-gy9ra6-5c.myshopify.com/" target="_blank" rel="noopener nofollow">View store <span>↗</span></a></article>
-    <article class="bcard rv"><div class="bt mono"><span>Shopify</span><span class="muted">Phone cases · PK</span></div><h3>CaseCouture</h3><p>Phone case store for the latest iPhone and Samsung Galaxy models: shop by phone model, slim, rugged and fashion ranges, cash on delivery and 7-day replacement.</p><div class="pw mono"><span>Password</span><code>emohta</code></div><a class="btn" href="https://74xt-n7nenn-45.myshopify.com/" target="_blank" rel="noopener nofollow">View store <span>↗</span></a></article>
-    <article class="bcard rv"><div class="bt mono"><span>Shopify</span><span class="muted">Women's wear · PK</span></div><h3>Eshaal Collections</h3><p>Women's suits store with its own branding, pages and menus, categories that fill automatically by tag, and products imported from supplier catalogs with pricing rules.</p><div class="pw mono"><span>Password</span><code>ohngia</code></div><a class="btn" href="https://mueq-hrz66f-0c.myshopify.com/" target="_blank" rel="noopener nofollow">View store <span>↗</span></a></article>
-    <article class="bcard rv"><div class="bt mono"><span>WordPress</span><span class="muted">Website</span></div><h3>AQUA MACH</h3><p>WordPress website built and tested end to end. It's password-protected; message me for the preview link.</p><div class="pw mono"><span>Password</span><code>Cooler@123</code></div><a class="btn ghost" href="https://wa.me/923052820035" target="_blank" rel="noopener">Request preview link <span>→</span></a></article>
-    <article class="bcard rv"><div class="bt mono"><span>Desktop</span><span class="muted">Application</span></div><h3>Desktop App</h3><p>A desktop application delivered for a client. Details and a demo are available on request.</p><a class="btn ghost" href="https://wa.me/923052820035" target="_blank" rel="noopener">Ask for a demo <span>→</span></a></article>
+<section class="s" id="experience">
+  <div class="wrap">
+    <div class="sh rv"><span class="label">Experience</span><h2>QA Engineer Experience</h2></div>
+    <div class="tl">
+      <article class="job rv"><span class="when">Freelance · Remote</span><h3>Shopify &amp; WordPress Developer</h3><div class="co">Client stores, websites &amp; a desktop app</div><p>Building Shopify stores and WordPress websites for clients, from theme setup and branding to products, pages, menus and cash-on-delivery checkout, then testing every flow before launch. Also delivered a desktop application.</p></article>
+      <article class="job rv"><span class="when">Freelance · Remote</span><h3>QA Partner for Startups</h3><div class="co">Early-stage startups · Stealth → launch</div><p>Tested first builds and MVPs, set up test cases and regression checklists from scratch, ran cross-browser and real-device checks before launch, and stayed on as products went live and grew.</p></article>
+      <article class="job rv"><span class="when">Nov 2024 — Nov 2026</span><h3>Senior QA Engineer</h3><div class="co">Events in Minutes · San Francisco · Remote</div><p>Owned QA for an event marketplace: smoke and regression testing on every build, maintaining the regression suite, building test automation and developer-ready bug reports through to release sign-off.</p></article>
+      <article class="job rv"><span class="when">Mar 2023 — Aug 2025</span><h3>QA Engineer</h3><div class="co">Markloops · Shopify &amp; WordPress agency · Remote</div><p>Manual testing of e-commerce and content websites for functionality, responsiveness and cross-browser compatibility. Verified cart, checkout and plugin features for bug-free client launches.</p></article>
+      <article class="job rv"><span class="when">Feb 2015 — Feb 2023</span><h3>QA Projects Manager &amp; QA Engineer</h3><div class="co">Absolute Testers · Sukkur, PK</div><p>Grew from QA Engineer to leading the QA team: planned test scope, reviewed bug reports, gave release sign-off and built test strategies for web and mobile apps across SaaS, Fintech and e-commerce.</p></article>
+    </div>
   </div>
 </section>
 
-<section class="blk" id="work">
-  <div class="sh"><span class="mono">(05) — Selected work</span><h2 class="rv">QA Projects I've Tested</h2></div>
-  <div class="grid" id="projects">
-    <div class="proj rv"><div class="tile t1"><span>Events in<br>Minutes</span></div><div class="meta mono"><span>Events in Minutes — Web platform</span><span class="muted">2024–2026</span></div><p>Event planning marketplace connecting hosts with vendors. Two years of regression, smoke and automated testing on every release.</p></div>
-    <div class="proj rv"><div class="tile t2"><span class="tag">5.0 ★</span><span>Elementor<br>QA Lead</span></div><div class="meta mono"><span>WordPress Elementor QA</span><span class="muted">Freelancer.com</span></div><p>Acted as QA lead for a development team, testing Elementor-built websites for functionality and usability.</p></div>
-    <div class="proj rv"><div class="tile t3"><span class="tag">5.0 ★</span><span>Web<br>CRM</span></div><div class="meta mono"><span>Web CRM Manual QA</span><span class="muted">Freelancer.com</span></div><p>Manual functional testing of a web-based CRM, covering workflows, forms and data handling.</p></div>
-    <div class="proj rv"><div class="tile t4"><span class="tag">5.0 ★</span><span>Figma ↔<br>Website</span></div><div class="meta mono"><span>Design QA alignment</span><span class="muted">Upwork</span></div><p>Long-term QA checking that a live website matched its Figma designs pixel by pixel.</p></div>
-    <div class="proj rv"><div class="tile t5"><span class="tag">5.0 ★</span><span>Web App<br>Functional</span></div><div class="meta mono"><span>Web app functional testing</span><span class="muted">Upwork</span></div><p>Functional testing with bug tracking in Jira for a web application, delivered fast and with high quality.</p></div>
-    <div class="proj rv"><div class="tile t6"><span>Free<br>Guides</span></div><div class="meta mono"><span>FreeGuides — iOS · Android</span><span class="muted">LinkedIn · Freelancer</span></div><p>Functional and usability testing of the FreeGuides travel guide apps on iOS and Android.</p></div>
-    <div class="proj rv"><div class="tile t7"><span>fn<br>Motivation</span></div><div class="meta mono"><span>fnMotivation — Web · Android</span><span class="muted">Freelancer.com</span></div><p>Tested the fnMotivation website and its Android app for functionality and cross-device behaviour.</p></div>
-    <div class="proj rv"><div class="tile t8"><span>Service<br>ERP</span></div><div class="meta mono"><span>Service ERP — Web</span><span class="muted">Freelancer.com</span></div><p>Website testing for a service-management ERP system.</p></div>
-    <div class="proj rv"><div class="tile t9"><span class="tag">5.0 ★</span><span>Meta<br>Gaia</span></div><div class="meta mono"><span>MetaGaia — Metaverse · Web3</span><span class="muted">LinkedIn · Upwork</span></div><p>Testing of an unreleased metaverse and NFT platform before launch.</p></div>
-    <div class="proj rv"><div class="tile t10"><span>AI Instant<br>Photographer</span></div><div class="meta mono"><span>AI photo app — iOS beta</span><span class="muted">Upwork</span></div><p>Beta testing of an AI photo app on real iPhones.</p></div>
-    <div class="proj rv"><div class="tile t11"><span class="tag">5.0 ★</span><span>School<br>Website</span></div><div class="meta mono"><span>Usability &amp; functionality</span><span class="muted">Freelancer.com</span></div><p>Usability, functionality and cross-browser testing of a school website.</p></div>
-    <div class="proj rv"><div class="tile t12"><span>techiate ·<br>Bourbonupc</span></div><div class="meta mono"><span>Web apps &amp; websites</span><span class="muted">Freelancer · LinkedIn</span></div><p>Functional and cross-browser testing of techiate, Bourbonupc and Assist before launch.</p></div>
+<section class="s" id="built" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sh rv"><span class="label">Built by me</span><h2>Stores &amp; Websites I've Built</h2><p>Beyond testing, I build and launch Shopify stores and WordPress websites. The stores are in private preview: click View store, then enter the password shown.</p></div>
+    <div class="builds">
+      <article class="bc rv"><div class="art a1"><em>Shopify · Menswear</em><b>AL Rehman<br>Collection</b></div><div class="body"><p>Menswear store for tracksuits, dress shirts, waistcoats, joggers and t-shirts, with cash on delivery, a free-delivery progress bar, product add-ons, trust badges and Pakistani payment logos.</p><div class="pw"><span>Password</span><code>Qwerty@123</code></div><a class="btn o" href="https://rhmm-gy9ra6-5c.myshopify.com/" target="_blank" rel="noopener nofollow">View store ↗</a></div></article>
+      <article class="bc rv"><div class="art a2"><em>Shopify · Phone cases</em><b>CaseCouture</b></div><div class="body"><p>Phone case store for the latest iPhone and Samsung Galaxy models: shop by phone model, slim, rugged and fashion ranges, cash on delivery and 7-day replacement.</p><div class="pw"><span>Password</span><code>emohta</code></div><a class="btn o" href="https://74xt-n7nenn-45.myshopify.com/" target="_blank" rel="noopener nofollow">View store ↗</a></div></article>
+      <article class="bc rv"><div class="art a3"><em>Shopify · Women's wear</em><b>Eshaal<br>Collections</b></div><div class="body"><p>Women's suits store with its own branding, pages and menus, categories that fill automatically by tag, and products imported from supplier catalogs with pricing rules.</p><div class="pw"><span>Password</span><code>ohngia</code></div><a class="btn o" href="https://mueq-hrz66f-0c.myshopify.com/" target="_blank" rel="noopener nofollow">View store ↗</a></div></article>
+      <article class="bc rv"><div class="art a4"><em>WordPress · Website</em><b>AQUA MACH</b></div><div class="body"><p>WordPress website built and tested end to end. It's password-protected; message me for the preview link.</p><div class="pw"><span>Password</span><code>Cooler@123</code></div><a class="btn g" href="https://wa.me/923052820035" target="_blank" rel="noopener">Request preview link →</a></div></article>
+      <article class="bc rv"><div class="art a5"><em>Desktop · Application</em><b>Desktop App</b></div><div class="body"><p>A desktop application delivered for a client. Details and a demo are available on request.</p><a class="btn g" href="https://wa.me/923052820035" target="_blank" rel="noopener">Ask for a demo →</a></div></article>
+    </div>
   </div>
 </section>
 
-<section class="blk" id="tools">
-  <div class="sh"><span class="mono">(06) — Toolkit</span><h2 class="rv">QA Tools &amp; Platforms</h2></div>
-  <div class="tools">
-    <span class="mono">Automation</span><div class="chips"><span class="chip hl">Playwright</span><span class="chip hl">Cypress</span></div>
-    <span class="mono">Management &amp; Debugging</span><div class="chips"><span class="chip">TestRail</span><span class="chip">Jira</span><span class="chip">Notion</span><span class="chip">Asana</span><span class="chip">Monday.com</span><span class="chip">DoneDone</span><span class="chip">Trello</span><span class="chip">Google Sheets</span><span class="chip">Chrome DevTools</span><span class="chip">GitHub</span></div>
-    <span class="mono">Platforms</span><div class="chips"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">iOS</span><span class="chip">Android</span></div>
+<section class="s" id="work" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sh rv"><span class="label">Selected</span><h2>QA Projects I've Tested</h2></div>
+    <div class="grid">
+      <div class="pj rv"><div class="tile t1"><b>Events in<br>Minutes</b><span class="go">→</span></div><h3>Events in Minutes</h3><p>Event marketplace · two years of regression, smoke and automated testing</p></div>
+      <div class="pj rv"><div class="tile t2"><span class="star">★ 5.0</span><b>Elementor<br>QA Lead</b><span class="go">→</span></div><h3>WordPress Elementor QA</h3><p>QA lead for a dev team · Freelancer.com</p></div>
+      <div class="pj rv"><div class="tile t3"><span class="star">★ 5.0</span><b>Web CRM</b><span class="go">→</span></div><h3>Web CRM Manual QA</h3><p>Workflows, forms and data handling · Freelancer.com</p></div>
+      <div class="pj rv"><div class="tile t4"><span class="star">★ 5.0</span><b>Figma ↔<br>Website</b><span class="go">→</span></div><h3>Design QA Alignment</h3><p>Live site vs Figma, pixel by pixel · Upwork</p></div>
+      <div class="pj rv"><div class="tile t5"><b>FreeGuides</b><span class="go">→</span></div><h3>FreeGuides iOS &amp; Android</h3><p>Travel guide apps · functional &amp; usability testing</p></div>
+      <div class="pj rv"><div class="tile t6"><b>fnMotivation</b><span class="go">→</span></div><h3>fnMotivation Web &amp; Android</h3><p>Website and Android app · cross-device testing</p></div>
+      <div class="pj rv"><div class="tile t7"><span class="star">★ 5.0</span><b>MetaGaia</b><span class="go">→</span></div><h3>MetaGaia</h3><p>Unreleased metaverse &amp; NFT platform · Upwork</p></div>
+      <div class="pj rv"><div class="tile t8"><b>Service ERP ·<br>School site</b><span class="go">→</span></div><h3>ERP, school site &amp; more</h3><p>Service ERP, school website, techiate, Bourbonupc, Assist and an AI photo app</p></div>
+      <a class="pj newp rv" href="https://wa.me/923052820035" target="_blank" rel="noopener"><div class="tile">+</div><h3>Your project next</h3><p>Send me your app or store link</p></a>
+    </div>
   </div>
 </section>
 
-<section class="blk" id="bugs">
-  <div class="sh"><span class="mono">(07) — How I report bugs</span><h2 class="rv">Clear. Reproducible. Actionable.</h2></div>
-  <div class="bug">
-    <p class="mono muted" style="line-height:1.7;padding-right:var(--pad)">Every report gives developers exactly what they need to reproduce and fix it fast. No back-and-forth.</p>
+<section class="s" id="tools" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sh rv"><span class="label">Toolkit</span><h2>QA Tools &amp; Platforms</h2></div>
+    <div class="tools">
+      <div class="tg rv"><h3>Automation</h3><div class="chips"><span class="chip hl">Playwright</span><span class="chip hl">Cypress</span></div></div>
+      <div class="tg rv"><h3>Management &amp; Debugging</h3><div class="chips"><span class="chip">TestRail</span><span class="chip">Jira</span><span class="chip">Notion</span><span class="chip">Asana</span><span class="chip">Monday.com</span><span class="chip">DoneDone</span><span class="chip">Trello</span><span class="chip">Google Sheets</span><span class="chip">Chrome DevTools</span><span class="chip">GitHub</span></div></div>
+      <div class="tg rv"><h3>Platforms &amp; builders</h3><div class="chips"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">iOS</span><span class="chip">Android</span><span class="chip">Shopify</span><span class="chip">WordPress</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="bugs" style="padding-top:20px">
+  <div class="wrap bug">
+    <div class="sh rv" style="margin:0"><span class="label">How I report bugs</span><h2>Clear. Reproducible. Actionable.</h2><p>Every report gives developers exactly what they need to reproduce and fix it fast. No back-and-forth.</p></div>
 <pre class="rv"><b>Title:</b>      Short, clear summary of the issue
 <b>Steps:</b>      1. Go to...  2. Click...  3. Observe...
 <b>Actual:</b>     What actually happens
@@ -380,63 +486,78 @@ footer{display:flex;justify-content:space-between;padding:18px var(--pad);border
   </div>
 </section>
 
-<section class="blk" id="reviews">
-  <div class="sh"><span class="mono">(08) — Kind words</span><h2 class="rv">Client Reviews &amp; Recommendations</h2></div>
-  <div class="reviews">
-    <div class="review rv"><span class="tag">LinkedIn recommendation</span><blockquote>"I managed Farhan directly at Events in Minutes, where he led QA across our web platform. He is thorough and methodical. He catches edge cases that others miss and writes bug reports that make the fix obvious… Farhan was a real safety net for our releases."</blockquote><div class="who">Kevin Edraki</div><div class="mono muted">CTO, Events in Minutes</div></div>
-    <div class="review rv"><span class="stars">★★★★★</span> <span class="mono muted">Freelancer.com</span><blockquote>"Farhan did an exceptional job acting as the QA lead for our development team. He moves incredibly fast while maintaining a high level of detail, catching issues that others might miss… I would highly recommend him to any team needing a sharp, reliable QA specialist."</blockquote><div class="who">Francis</div><div class="mono muted">WordPress Elementor QA Testing</div></div>
-    <div class="review rv"><span class="tag">LinkedIn recommendation</span><blockquote>"Farhan was the QA engineer for our event marketplace for about two years… He wrote thorough test cases and built up test automation for our releases. He helped us catch problems before our customers ran into them."</blockquote><div class="who">Hojr George Pisheh, Ph.D.</div><div class="mono muted">Co-Founder &amp; CEO, Events in Minutes</div></div>
-    <div class="review rv"><span class="stars">★★★★★</span> <span class="mono muted">Upwork</span><blockquote>"Very good results obtained from this contract. Very fast, efficient and quality work. Learned new stuff from working with this freelancer. Recommended."</blockquote><div class="who">Upwork client</div><div class="mono muted">Web App Functional Testing</div></div>
-    <div class="review rv"><span class="tag">LinkedIn recommendation</span><blockquote>"One of the sharpest eyes for design I've seen in a QA engineer… from subtle spacing and alignment issues to deeper UX problems that could frustrate users down the line."</blockquote><div class="who">Meer Sagor</div><div class="mono muted">Full-Stack Software Engineer</div></div>
-    <div class="review rv"><span class="stars">★★★★★</span> <span class="mono muted">Freelancer.com</span><blockquote>"Farhan Ahmed is extremely knowledgeable and professional. I strongly recommend everyone to hire him for quality work."</blockquote><div class="who">Manoj</div><div class="mono muted">Web CRM Manual QA Testing</div></div>
-    <div class="review rv"><span class="tag">LinkedIn recommendation</span><blockquote>"Farhan is a highly skilled Senior SQA and a great teammate… detail-oriented, reliable, and consistently ensures high product quality through thorough testing and clear communication."</blockquote><div class="who">Jewel Mahmud</div><div class="mono muted">Senior Software Engineer</div></div>
-    <div class="review rv"><span class="stars">★★★★★</span> <span class="mono muted">Upwork</span><blockquote>"Outstanding service! Good communication and excellent work."</blockquote><div class="who">Upwork client</div><div class="mono muted">Website Testing</div></div>
-    <div class="review rv"><span class="tag">LinkedIn recommendation</span><blockquote>"Farhan is highly detail-oriented and has a strong eye for quality, ensuring that every project met the highest standards before delivery… always approachable and ready to help whenever needed."</blockquote><div class="who">Muhammad Arbab Qadeer</div><div class="mono muted">Shopify Expert, Markloops</div></div>
-    <div class="review rv"><span class="stars">★★★★★</span> <span class="mono muted">Freelancer.com</span><blockquote>"This freelancer was able to take direction and follow through. Thank you so much for your help!"</blockquote><div class="who">Felicia</div><div class="mono muted">School Website Usability Testing</div></div>
-    <div class="review rv"><span class="stars">★★★★★</span> <span class="mono muted">Upwork</span><blockquote>"Farhan was very competent and I would recommend."</blockquote><div class="who">Upwork client</div><div class="mono muted">QA &amp; Figma alignment</div></div>
-    <div class="review rv"><span class="stars">★★★★★</span> <span class="mono muted">Freelancer.com</span><blockquote>"Good work. Will hire him again."</blockquote><div class="who">Anil</div><div class="mono muted">Web App Testing</div></div>
+<section class="s" id="reviews" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sh rv"><span class="label">Kind words</span><h2>Client Reviews &amp; Recommendations</h2></div>
+    <div class="reviews">
+      <div class="rv-c rv"><div class="top2"><span class="src li">LinkedIn recommendation</span></div><blockquote>"I managed Farhan directly at Events in Minutes, where he led QA across our web platform. He is thorough and methodical. He catches edge cases that others miss and writes bug reports that make the fix obvious… Farhan was a real safety net for our releases."</blockquote><div class="who">Kevin Edraki</div><div class="meta">CTO, Events in Minutes</div></div>
+      <div class="rv-c rv"><div class="top2"><span class="stars">★★★★★</span><span class="src">Freelancer.com</span></div><blockquote>"Farhan did an exceptional job acting as the QA lead for our development team. He moves incredibly fast while maintaining a high level of detail, catching issues that others might miss… I would highly recommend him to any team needing a sharp, reliable QA specialist."</blockquote><div class="who">Francis</div><div class="meta">WordPress Elementor QA Testing</div></div>
+      <div class="rv-c rv"><div class="top2"><span class="src li">LinkedIn recommendation</span></div><blockquote>"Farhan was the QA engineer for our event marketplace for about two years… He wrote thorough test cases and built up test automation for our releases. He helped us catch problems before our customers ran into them."</blockquote><div class="who">Hojr George Pisheh, Ph.D.</div><div class="meta">Co-Founder &amp; CEO, Events in Minutes</div></div>
+      <div class="rv-c rv"><div class="top2"><span class="stars">★★★★★</span><span class="src">Upwork</span></div><blockquote>"Very good results obtained from this contract. Very fast, efficient and quality work. Learned new stuff from working with this freelancer. Recommended."</blockquote><div class="who">Upwork client</div><div class="meta">Web App Functional Testing</div></div>
+      <div class="rv-c rv"><div class="top2"><span class="src li">LinkedIn recommendation</span></div><blockquote>"One of the sharpest eyes for design I've seen in a QA engineer… from subtle spacing and alignment issues to deeper UX problems that could frustrate users down the line."</blockquote><div class="who">Meer Sagor</div><div class="meta">Full-Stack Software Engineer</div></div>
+      <div class="rv-c rv"><div class="top2"><span class="stars">★★★★★</span><span class="src">Freelancer.com</span></div><blockquote>"Farhan Ahmed is extremely knowledgeable and professional. I strongly recommend everyone to hire him for quality work."</blockquote><div class="who">Manoj</div><div class="meta">Web CRM Manual QA Testing</div></div>
+      <div class="rv-c rv"><div class="top2"><span class="src li">LinkedIn recommendation</span></div><blockquote>"Farhan is a highly skilled Senior SQA and a great teammate… detail-oriented, reliable, and consistently ensures high product quality through thorough testing and clear communication."</blockquote><div class="who">Jewel Mahmud</div><div class="meta">Senior Software Engineer</div></div>
+      <div class="rv-c rv"><div class="top2"><span class="stars">★★★★★</span><span class="src">Upwork</span></div><blockquote>"Outstanding service! Good communication and excellent work."</blockquote><div class="who">Upwork client</div><div class="meta">Website Testing</div></div>
+      <div class="rv-c rv"><div class="top2"><span class="src li">LinkedIn recommendation</span></div><blockquote>"Farhan is highly detail-oriented and has a strong eye for quality, ensuring that every project met the highest standards before delivery… always approachable and ready to help whenever needed."</blockquote><div class="who">Muhammad Arbab Qadeer</div><div class="meta">Shopify Expert, Markloops</div></div>
+      <div class="rv-c rv"><div class="top2"><span class="stars">★★★★★</span><span class="src">Freelancer.com</span></div><blockquote>"This freelancer was able to take direction and follow through. Thank you so much for your help!"</blockquote><div class="who">Felicia</div><div class="meta">School Website Usability Testing</div></div>
+      <div class="rv-c rv"><div class="top2"><span class="stars">★★★★★</span><span class="src">Upwork</span></div><blockquote>"Farhan was very competent and I would recommend."</blockquote><div class="who">Upwork client</div><div class="meta">QA &amp; Figma alignment</div></div>
+      <div class="rv-c rv"><div class="top2"><span class="stars">★★★★★</span><span class="src">Freelancer.com</span></div><blockquote>"Good work. Will hire him again."</blockquote><div class="who">Anil</div><div class="meta">Web App Testing</div></div>
+    </div>
   </div>
 </section>
 
 <section class="contact" id="contact">
-  <span class="mono">(09) — Hire a reliable QA engineer</span>
-  <a class="big rv" href="https://wa.me/923052820035" target="_blank" rel="noopener" style="margin-top:20px">Let's<br>talk <em>↗</em></a>
-  <p class="mono muted" style="margin-top:24px">Send me your app or store link and launch date. I'll reply with a short test plan.</p>
-  <div class="links mono">
-    <a href="https://www.linkedin.com/in/farhan-ahmed-khoso" target="_blank" rel="noopener">LinkedIn <span>↗</span></a>
-    <a href="https://www.upwork.com/freelancers/farhanahmedkhoso" target="_blank" rel="noopener">Upwork <span>↗</span></a>
-    <a href="https://www.freelancer.com/u/farhanahmedkhoso" target="_blank" rel="noopener">Freelancer.com <span>↗</span></a>
-    <a href="https://www.fiverr.com/farhanahmedkh" target="_blank" rel="noopener">Fiverr <span>↗</span></a>
-    <a href="https://github.com/QAFarhan" target="_blank" rel="noopener">GitHub <span>↗</span></a>
-    <a href="https://wa.me/923052820035" target="_blank" rel="noopener">WhatsApp <span>↗</span></a>
+  <div class="wrap">
+    <div class="rv">
+      <h2>Let's work<br>together! <a href="https://wa.me/923052820035" target="_blank" rel="noopener" aria-label="Message me on WhatsApp">→</a></h2>
+      <p>Send me your app or store link and your launch date. I'll reply with a short test plan.</p>
+      <div class="soc">
+        <a href="https://wa.me/923052820035" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg>WhatsApp</a>
+        <a href="https://www.linkedin.com/in/farhan-ahmed-khoso" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM10 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21h-4z"/></svg>LinkedIn</a>
+        <a href="https://github.com/QAFarhan" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>GitHub</a>
+        <a href="https://www.upwork.com/freelancers/farhanahmedkhoso" target="_blank" rel="noopener">Upwork ↗</a>
+        <a href="https://www.freelancer.com/u/farhanahmedkhoso" target="_blank" rel="noopener">Freelancer.com ↗</a>
+        <a href="https://www.fiverr.com/farhanahmedkh" target="_blank" rel="noopener">Fiverr ↗</a>
+      </div>
+    </div>
+    <div class="desk2" aria-hidden="true">
+      <svg viewBox="0 0 520 330">
+        <defs><filter id="sh2" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#6b4a2a" flood-opacity=".18"/></filter></defs>
+        <ellipse cx="260" cy="318" rx="250" ry="22" fill="#e0d2c2"/>
+        <g filter="url(#sh2)">
+          <rect x="70" y="190" width="150" height="120" rx="10" fill="#d9b98c"/><rect x="70" y="232" width="150" height="14" fill="#c9a676"/><rect x="128" y="190" width="34" height="56" fill="#efe4d3"/>
+          <rect x="250" y="130" width="190" height="180" rx="12" fill="#e2c495"/><rect x="250" y="190" width="190" height="16" fill="#d0ae7c"/><rect x="326" y="130" width="38" height="76" fill="#f3e9da"/>
+          <rect x="300" y="236" width="52" height="30" rx="4" fill="#fff"/><rect x="306" y="242" width="28" height="4" fill="#c9b8a3"/><rect x="306" y="250" width="20" height="4" fill="#c9b8a3"/>
+        </g>
+        <g class="fl2" filter="url(#sh2)"><rect x="120" y="96" width="110" height="74" rx="8" fill="#fff"/><path d="M120 104 l55 36 l55 -36" stroke="#e2d5c4" stroke-width="3" fill="none"/><circle cx="222" cy="100" r="14" fill="#ff8a00"/><text x="216" y="105" font-family="Outfit,sans-serif" font-size="15" font-weight="800" fill="#fff">1</text></g>
+        <g class="fl1"><rect x="330" y="40" width="130" height="44" rx="22" fill="#1f3a7a" filter="url(#sh2)"/><text x="350" y="68" font-family="Outfit,sans-serif" font-size="16" font-weight="700" fill="#fff">Ready to test ✓</text></g>
+        <path d="M40 300 l40 -10 l24 14 l-40 10z" fill="#fff" opacity=".9"/><path d="M450 296 l36 -8 l20 12 l-36 8z" fill="#fff" opacity=".9"/>
+      </svg>
+    </div>
   </div>
 </section>
 </main>
 
-<footer class="mono">
-  <span>© 2026 Farhan Ahmed Khoso</span>
-  <span>Sukkur, PK — <span id="clock">--:--:--</span> PKT</span>
-  <a href="#top">Back to top ↑</a>
+<footer>
+  <a class="up" href="#top" aria-label="Back to top">↑</a>
+  <div>Sukkur, PK — <span id="clock">--:--</span> PKT</div>
+  <div>© 2026 Farhan Ahmed Khoso · Senior QA Engineer</div>
 </footer>
 
 <script>
 (function(){
-  var html=document.documentElement, reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var loader=document.querySelector('.loader'), count=document.getElementById('count');
-  function ready(){ if(loader) loader.classList.add('done'); html.classList.add('ready'); }
-  if(reduce||!loader){ ready(); }
-  else{
-    var n=0, t=setInterval(function(){ n=Math.min(100,n+Math.ceil(Math.random()*9)); count.textContent=n; if(n>=100){clearInterval(t); setTimeout(ready,150);} },28);
-    setTimeout(ready,2500);
-  }
   var els=document.querySelectorAll('.rv');
   if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){ if(e.isIntersecting){e.target.classList.add('in'); io.unobserve(e.target);} });},{rootMargin:'0px 0px -8% 0px'});
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
     els.forEach(function(el){io.observe(el)});
+    var links=document.querySelectorAll('.pill a');
+    var map={}; links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a;});
+    var spy=new IntersectionObserver(function(es){es.forEach(function(e){ if(e.isIntersecting&&map[e.target.id]){links.forEach(function(a){a.classList.remove('on')}); map[e.target.id].classList.add('on');} });},{rootMargin:'-45% 0px -50% 0px'});
+    ['about','built','work','contact'].forEach(function(id){var s=document.getElementById(id); if(s) spy.observe(s);});
   } else { els.forEach(function(el){el.classList.add('in')}); }
   var c=document.getElementById('clock');
-  function tick(){ try{ c.textContent=new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Karachi',hour12:false}); }catch(e){} }
-  tick(); setInterval(tick,1000);
+  function tick(){try{c.textContent=new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Karachi',hour:'2-digit',minute:'2-digit'});}catch(e){}}
+  tick(); setInterval(tick,30000);
 })();
 </script>
 </body>
