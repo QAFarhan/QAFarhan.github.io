@@ -246,7 +246,6 @@ footer .up{display:inline-grid;place-items:center;width:46px;height:46px;border-
   <a class="logo" href="#top" aria-label="Back to top">QA</a>
   <nav class="pill" aria-label="Main navigation">
     <a href="#about">About</a>
-    <a href="#built">Built</a>
     <a href="#work">Projects</a>
     <a href="#contact">Contact</a>
   </nav>
@@ -432,19 +431,6 @@ footer .up{display:inline-grid;place-items:center;width:46px;height:46px;border-
   </div>
 </section>
 
-<section class="s" id="built" style="padding-top:20px">
-  <div class="wrap">
-    <div class="sh rv"><span class="label">Built by me</span><h2>Stores &amp; Websites I've Built</h2><p>Beyond testing, I build and launch Shopify stores and WordPress websites. The stores are in private preview: click View store, then enter the password shown.</p></div>
-    <div class="builds">
-      <article class="bc rv"><div class="art a1"><em>Shopify · Menswear</em><b>AL Rehman<br>Collection</b></div><div class="body"><p>Menswear store for tracksuits, dress shirts, waistcoats, joggers and t-shirts, with cash on delivery, a free-delivery progress bar, product add-ons, trust badges and Pakistani payment logos.</p><div class="pw"><span>Password</span><code>Qwerty@123</code></div><a class="btn o" href="https://rhmm-gy9ra6-5c.myshopify.com/" target="_blank" rel="noopener nofollow">View store ↗</a></div></article>
-      <article class="bc rv"><div class="art a2"><em>Shopify · Phone cases</em><b>CaseCouture</b></div><div class="body"><p>Phone case store for the latest iPhone and Samsung Galaxy models: shop by phone model, slim, rugged and fashion ranges, cash on delivery and 7-day replacement.</p><div class="pw"><span>Password</span><code>emohta</code></div><a class="btn o" href="https://74xt-n7nenn-45.myshopify.com/" target="_blank" rel="noopener nofollow">View store ↗</a></div></article>
-      <article class="bc rv"><div class="art a3"><em>Shopify · Women's wear</em><b>Eshaal<br>Collections</b></div><div class="body"><p>Women's suits store with its own branding, pages and menus, categories that fill automatically by tag, and products imported from supplier catalogs with pricing rules.</p><div class="pw"><span>Password</span><code>ohngia</code></div><a class="btn o" href="https://mueq-hrz66f-0c.myshopify.com/" target="_blank" rel="noopener nofollow">View store ↗</a></div></article>
-      <article class="bc rv"><div class="art a4"><em>WordPress · Website</em><b>AQUA MACH</b></div><div class="body"><p>WordPress website built and tested end to end. It's password-protected; message me for the preview link.</p><div class="pw"><span>Password</span><code>Cooler@123</code></div><a class="btn g" href="https://wa.me/923052820035" target="_blank" rel="noopener">Request preview link →</a></div></article>
-      <article class="bc rv"><div class="art a5"><em>Desktop · Application</em><b>Desktop App</b></div><div class="body"><p>A desktop application delivered for a client. Details and a demo are available on request.</p><a class="btn g" href="https://wa.me/923052820035" target="_blank" rel="noopener">Ask for a demo →</a></div></article>
-    </div>
-  </div>
-</section>
-
 <section class="s" id="work" style="padding-top:20px">
   <div class="wrap">
     <div class="sh rv"><span class="label">Selected</span><h2>QA Projects I've Tested</h2></div>
@@ -552,7 +538,7 @@ footer .up{display:inline-grid;place-items:center;width:46px;height:46px;border-
     var links=document.querySelectorAll('.pill a');
     var map={}; links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a;});
     var spy=new IntersectionObserver(function(es){es.forEach(function(e){ if(e.isIntersecting&&map[e.target.id]){links.forEach(function(a){a.classList.remove('on')}); map[e.target.id].classList.add('on');} });},{rootMargin:'-45% 0px -50% 0px'});
-    ['about','built','work','contact'].forEach(function(id){var s=document.getElementById(id); if(s) spy.observe(s);});
+    ['about','work','contact'].forEach(function(id){var s=document.getElementById(id); if(s) spy.observe(s);});
   } else { els.forEach(function(el){el.classList.add('in')}); }
   var c=document.getElementById('clock');
   function tick(){try{c.textContent=new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Karachi',hour:'2-digit',minute:'2-digit'});}catch(e){}}
