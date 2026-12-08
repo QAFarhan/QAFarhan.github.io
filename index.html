@@ -152,6 +152,17 @@ section.blk{padding:90px var(--pad);border-top:1px solid var(--line)}
 .t7{background:#ffd84a;color:#121212}.t8{background:#1c3d2e;color:#bff5cf}.t9{background:#111;color:#fff}
 .t10{background:#ffe1ec;color:#c2185b}.t11{background:#e3f3e6;color:#16803c}.t12{background:#c9c5bb;color:#121212}
 
+/* builds */
+.builds{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--pad)}
+.bcard{border-top:1px solid var(--ink);padding-top:16px;display:flex;flex-direction:column}
+.bcard .bt{display:flex;justify-content:space-between;gap:10px}
+.bcard h3{font-size:clamp(26px,2.6vw,40px);font-weight:900;font-stretch:118%;line-height:.95;text-transform:uppercase;margin:18px 0 10px;letter-spacing:-.01em}
+.bcard p{color:#3c3b37;font-size:15.5px;flex:1}
+.pw{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:18px;background:var(--card);padding:10px 12px}
+.pw code{font-family:var(--mono);font-size:13px;background:var(--lime);padding:2px 6px}
+.bcard .btn{margin-top:12px;justify-content:space-between}
+.bcard .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.bnote{margin-top:28px}
 /* tools */
 .tools{display:grid;grid-template-columns:1fr 3fr;row-gap:28px}
 .tools .chips{display:flex;flex-wrap:wrap;gap:8px;padding-left:var(--pad)}
@@ -201,7 +212,7 @@ footer{display:flex;justify-content:space-between;padding:18px var(--pad);border
   .row,.xp article{grid-template-columns:1fr}
   .row{gap:6px}.xp article{gap:8px}
   .startup{grid-template-columns:1fr}
-  .grid{grid-template-columns:1fr}
+  .grid,.builds{grid-template-columns:1fr}
   .bug pre{margin:16px 0 0}
   .links{grid-template-columns:repeat(2,1fr)}
   header.top nav a.opt{display:none}
@@ -217,6 +228,7 @@ footer{display:flex;justify-content:space-between;padding:18px var(--pad);border
   <nav aria-label="Main navigation">
     <a class="opt" href="#services">Services</a>
     <a class="opt" href="#startups">Startups</a>
+    <a href="#built">Built</a>
     <a href="#work">Work</a>
     <a href="#reviews">Reviews</a>
     <a href="#contact">Contact</a>
@@ -282,6 +294,7 @@ footer{display:flex;justify-content:space-between;padding:18px var(--pad);border
     <div class="row rv"><span class="mono muted">03</span><h3>AI / Chatbot Testing</h3><p>Prompt and response validation, hallucination checks, conversation flows and edge cases.</p></div>
     <div class="row rv"><span class="mono muted">04</span><h3>Cross-Browser &amp; Device</h3><p>Chrome, Safari, Firefox and Edge on Windows, macOS, iOS and Android.</p></div>
     <div class="row rv"><span class="mono muted">05</span><h3>Test Management</h3><p>Test plans, cases and runs in TestRail; tasks tracked in Jira, Asana, Monday.com and Notion.</p></div>
+    <div class="row rv"><span class="mono muted">07</span><h3>Store &amp; Website Builds</h3><p>Shopify stores and WordPress websites built, branded and tested before launch, plus desktop application work.</p></div>
     <div class="row rv"><span class="mono muted">06</span><h3>Bug Reporting</h3><p>Clear, reproducible reports in Jira and DoneDone with steps, actual vs expected results and screenshots.</p></div>
   </div>
 </section>
@@ -307,6 +320,7 @@ footer{display:flex;justify-content:space-between;padding:18px var(--pad);border
 <section class="blk" id="experience">
   <div class="sh"><span class="mono">(03) — Experience</span><h2 class="rv">QA Engineer Experience</h2></div>
   <div class="xp">
+    <article class="rv"><span class="mono">Freelance · Remote</span><div><h3>Shopify &amp; WordPress Developer</h3><div class="co mono muted">Client stores, websites &amp; a desktop app</div></div><p>Building Shopify stores and WordPress websites for clients, from theme setup and branding to products, pages, menus and Pakistani cash-on-delivery checkout, then testing every flow before launch. Also delivered a desktop application.</p></article>
     <article class="rv"><span class="mono">Freelance · Remote</span><div><h3>QA Partner for Startups</h3><div class="co mono muted">Early-stage startups · Stealth → launch</div></div><p>Tested first builds and MVPs, set up test cases and regression checklists from scratch, ran cross-browser and real-device checks before launch, and stayed on as products went live and grew.</p></article>
     <article class="rv"><span class="mono">Nov 2024 — Nov 2026</span><div><h3>Senior QA Engineer</h3><div class="co mono muted">Events in Minutes · San Francisco · Remote</div></div><p>Owned QA for an event marketplace: smoke and regression testing on every build, maintaining the regression suite, building test automation and developer-ready bug reports through to release sign-off.</p></article>
     <article class="rv"><span class="mono">Mar 2023 — Aug 2025</span><div><h3>QA Engineer</h3><div class="co mono muted">Markloops · Shopify &amp; WordPress agency · Remote</div></div><p>Manual testing of e-commerce and content websites for functionality, responsiveness and cross-browser compatibility. Verified cart, checkout and plugin features for bug-free client launches.</p></article>
@@ -314,8 +328,20 @@ footer{display:flex;justify-content:space-between;padding:18px var(--pad);border
   </div>
 </section>
 
+<section class="blk" id="built">
+  <div class="sh"><span class="mono">(04) — Built by me</span><h2 class="rv">Stores &amp; Websites I've Built</h2></div>
+  <p class="mono muted" style="max-width:720px;margin-bottom:40px;line-height:1.7">Beyond testing, I build and launch Shopify stores and WordPress websites. The stores below are in private preview: click View store, then enter the password shown.</p>
+  <div class="builds">
+    <article class="bcard rv"><div class="bt mono"><span>Shopify</span><span class="muted">Menswear · PK</span></div><h3>AL Rehman Collection</h3><p>Menswear store for tracksuits, dress shirts, waistcoats, joggers and t-shirts, with cash on delivery, a free-delivery progress bar, product add-ons, trust badges and Pakistani payment logos.</p><div class="pw mono"><span>Password</span><code>Qwerty@123</code></div><a class="btn" href="https://rhmm-gy9ra6-5c.myshopify.com/" target="_blank" rel="noopener nofollow">View store <span>↗</span></a></article>
+    <article class="bcard rv"><div class="bt mono"><span>Shopify</span><span class="muted">Phone cases · PK</span></div><h3>CaseCouture</h3><p>Phone case store for the latest iPhone and Samsung Galaxy models: shop by phone model, slim, rugged and fashion ranges, cash on delivery and 7-day replacement.</p><div class="pw mono"><span>Password</span><code>emohta</code></div><a class="btn" href="https://74xt-n7nenn-45.myshopify.com/" target="_blank" rel="noopener nofollow">View store <span>↗</span></a></article>
+    <article class="bcard rv"><div class="bt mono"><span>Shopify</span><span class="muted">Women's wear · PK</span></div><h3>Eshaal Collections</h3><p>Women's suits store with its own branding, pages and menus, categories that fill automatically by tag, and products imported from supplier catalogs with pricing rules.</p><div class="pw mono"><span>Password</span><code>ohngia</code></div><a class="btn" href="https://mueq-hrz66f-0c.myshopify.com/" target="_blank" rel="noopener nofollow">View store <span>↗</span></a></article>
+    <article class="bcard rv"><div class="bt mono"><span>WordPress</span><span class="muted">Website</span></div><h3>AQUA MACH</h3><p>WordPress website built and tested end to end. It's password-protected; message me for the preview link.</p><div class="pw mono"><span>Password</span><code>Cooler@123</code></div><a class="btn ghost" href="https://wa.me/923052820035" target="_blank" rel="noopener">Request preview link <span>→</span></a></article>
+    <article class="bcard rv"><div class="bt mono"><span>Desktop</span><span class="muted">Application</span></div><h3>Desktop App</h3><p>A desktop application delivered for a client. Details and a demo are available on request.</p><a class="btn ghost" href="https://wa.me/923052820035" target="_blank" rel="noopener">Ask for a demo <span>→</span></a></article>
+  </div>
+</section>
+
 <section class="blk" id="work">
-  <div class="sh"><span class="mono">(04) — Selected work</span><h2 class="rv">QA Projects I've Tested</h2></div>
+  <div class="sh"><span class="mono">(05) — Selected work</span><h2 class="rv">QA Projects I've Tested</h2></div>
   <div class="grid" id="projects">
     <div class="proj rv"><div class="tile t1"><span>Events in<br>Minutes</span></div><div class="meta mono"><span>Events in Minutes — Web platform</span><span class="muted">2024–2026</span></div><p>Event planning marketplace connecting hosts with vendors. Two years of regression, smoke and automated testing on every release.</p></div>
     <div class="proj rv"><div class="tile t2"><span class="tag">5.0 ★</span><span>Elementor<br>QA Lead</span></div><div class="meta mono"><span>WordPress Elementor QA</span><span class="muted">Freelancer.com</span></div><p>Acted as QA lead for a development team, testing Elementor-built websites for functionality and usability.</p></div>
@@ -333,7 +359,7 @@ footer{display:flex;justify-content:space-between;padding:18px var(--pad);border
 </section>
 
 <section class="blk" id="tools">
-  <div class="sh"><span class="mono">(05) — Toolkit</span><h2 class="rv">QA Tools &amp; Platforms</h2></div>
+  <div class="sh"><span class="mono">(06) — Toolkit</span><h2 class="rv">QA Tools &amp; Platforms</h2></div>
   <div class="tools">
     <span class="mono">Automation</span><div class="chips"><span class="chip hl">Playwright</span><span class="chip hl">Cypress</span></div>
     <span class="mono">Management &amp; Debugging</span><div class="chips"><span class="chip">TestRail</span><span class="chip">Jira</span><span class="chip">Notion</span><span class="chip">Asana</span><span class="chip">Monday.com</span><span class="chip">DoneDone</span><span class="chip">Trello</span><span class="chip">Google Sheets</span><span class="chip">Chrome DevTools</span><span class="chip">GitHub</span></div>
@@ -342,7 +368,7 @@ footer{display:flex;justify-content:space-between;padding:18px var(--pad);border
 </section>
 
 <section class="blk" id="bugs">
-  <div class="sh"><span class="mono">(06) — How I report bugs</span><h2 class="rv">Clear. Reproducible. Actionable.</h2></div>
+  <div class="sh"><span class="mono">(07) — How I report bugs</span><h2 class="rv">Clear. Reproducible. Actionable.</h2></div>
   <div class="bug">
     <p class="mono muted" style="line-height:1.7;padding-right:var(--pad)">Every report gives developers exactly what they need to reproduce and fix it fast. No back-and-forth.</p>
 <pre class="rv"><b>Title:</b>      Short, clear summary of the issue
@@ -355,7 +381,7 @@ footer{display:flex;justify-content:space-between;padding:18px var(--pad);border
 </section>
 
 <section class="blk" id="reviews">
-  <div class="sh"><span class="mono">(07) — Kind words</span><h2 class="rv">Client Reviews &amp; Recommendations</h2></div>
+  <div class="sh"><span class="mono">(08) — Kind words</span><h2 class="rv">Client Reviews &amp; Recommendations</h2></div>
   <div class="reviews">
     <div class="review rv"><span class="tag">LinkedIn recommendation</span><blockquote>"I managed Farhan directly at Events in Minutes, where he led QA across our web platform. He is thorough and methodical. He catches edge cases that others miss and writes bug reports that make the fix obvious… Farhan was a real safety net for our releases."</blockquote><div class="who">Kevin Edraki</div><div class="mono muted">CTO, Events in Minutes</div></div>
     <div class="review rv"><span class="stars">★★★★★</span> <span class="mono muted">Freelancer.com</span><blockquote>"Farhan did an exceptional job acting as the QA lead for our development team. He moves incredibly fast while maintaining a high level of detail, catching issues that others might miss… I would highly recommend him to any team needing a sharp, reliable QA specialist."</blockquote><div class="who">Francis</div><div class="mono muted">WordPress Elementor QA Testing</div></div>
@@ -373,7 +399,7 @@ footer{display:flex;justify-content:space-between;padding:18px var(--pad);border
 </section>
 
 <section class="contact" id="contact">
-  <span class="mono">(08) — Hire a reliable QA engineer</span>
+  <span class="mono">(09) — Hire a reliable QA engineer</span>
   <a class="big rv" href="https://wa.me/923052820035" target="_blank" rel="noopener" style="margin-top:20px">Let's<br>talk <em>↗</em></a>
   <p class="mono muted" style="margin-top:24px">Send me your app or store link and launch date. I'll reply with a short test plan.</p>
   <div class="links mono">
