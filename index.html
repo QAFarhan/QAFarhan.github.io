@@ -248,6 +248,15 @@ footer .up{display:inline-grid;place-items:center;width:46px;height:46px;border-
 .smps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.smp{background:var(--card);border-radius:22px;padding:24px;display:block;transition:transform .25s,box-shadow .25s}.smp:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(42,36,32,.08)}.smp .ic{font-size:1.6rem}.smp h3{margin:10px 0 6px}.smp p{color:var(--soft)}.smp .go{display:inline-block;margin-top:12px;font-weight:700;color:var(--orange)}
 .ways{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.way{background:var(--card);border-radius:22px;padding:26px;border-top:5px solid var(--orange)}.way h3{margin-bottom:6px}.way .price{color:var(--ink);font-size:1.15rem;margin-bottom:8px}.way .price b{color:var(--orange);font-size:1.6rem}.way p{color:var(--soft)}
 @media(max-width:900px){.css,.smps,.ways{grid-template-columns:1fr}}
+.hr{display:flex;align-items:center;gap:10px;pointer-events:auto}
+.wa{display:flex;align-items:center;gap:8px;background:rgba(236,225,212,.92);backdrop-filter:blur(10px);color:var(--ink);font-weight:700;font-size:14px;padding:11px 16px;border-radius:999px;box-shadow:0 4px 18px rgba(0,0,0,.06);transition:transform .2s}
+.wa svg{width:18px;height:18px;color:#25d366}.wa:hover{transform:translateY(-2px)}
+@media(max-width:700px){.wa span{display:none}.wa{padding:11px}}
+.cur-dot,.cur-ring{position:fixed;top:0;left:0;pointer-events:none;z-index:9999;border-radius:50%;opacity:0;transition:opacity .25s}
+.cur-dot{width:8px;height:8px;margin:-4px 0 0 -4px;background:var(--orange)}
+.cur-ring{width:36px;height:36px;margin:-18px 0 0 -18px;border:2px solid var(--orange);transition:opacity .25s,width .2s,height .2s,margin .2s,background .2s}
+.cur-ring.big{width:60px;height:60px;margin:-30px 0 0 -30px;background:rgba(255,138,0,.12)}
+.cur-on .cur-dot,.cur-on .cur-ring{opacity:1}
 </style>
 </head>
 <body>
@@ -261,8 +270,12 @@ footer .up{display:inline-grid;place-items:center;width:46px;height:46px;border-
     <a href="blog/">Blog</a>
     <a href="#contact">Contact</a>
   </nav>
-  <a class="cta" href="https://wa.me/923052820035" target="_blank" rel="noopener">Get in touch</a>
+  <div class="hr">
+    <a class="wa" href="https://wa.me/923052820035" target="_blank" rel="noopener" aria-label="WhatsApp +92 305 2820035"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg><span>+92 305 2820035</span></a>
+    <a class="cta" href="https://wa.me/923052820035" target="_blank" rel="noopener">Get in touch</a>
+  </div>
 </header>
+<div class="cur-dot" aria-hidden="true"></div><div class="cur-ring" aria-hidden="true"></div>
 
 <main id="top">
 <section class="hero">
@@ -623,6 +636,16 @@ footer .up{display:inline-grid;place-items:center;width:46px;height:46px;border-
   var c=document.getElementById('clock');
   function tick(){try{c.textContent=new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Karachi',hour:'2-digit',minute:'2-digit'});}catch(e){}}
   tick(); setInterval(tick,30000);
+})();
+</script>
+<script>
+(function(){
+  if(!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var d=document.querySelector('.cur-dot'),r=document.querySelector('.cur-ring'),x=0,y=0,rx=0,ry=0;
+  addEventListener('mousemove',function(e){x=e.clientX;y=e.clientY;d.style.transform='translate('+x+'px,'+y+'px)';document.body.classList.add('cur-on')});
+  document.addEventListener('mouseleave',function(){document.body.classList.remove('cur-on')});
+  document.addEventListener('mouseover',function(e){r.classList.toggle('big',!!e.target.closest('a,button,summary,.sc,.smp,.cs,.way'))});
+  (function loop(){rx+=(x-rx)*.18;ry+=(y-ry)*.18;r.style.transform='translate('+rx+'px,'+ry+'px)';requestAnimationFrame(loop)})();
 })();
 </script>
 </body>
