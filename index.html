@@ -244,7 +244,7 @@ footer .up{display:inline-grid;place-items:center;width:46px;height:46px;border-
   .mouse{display:none}
 }
 .fqs{display:grid;gap:12px;max-width:860px}.fq{background:var(--card);border-radius:18px;padding:18px 22px}.fq summary{cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none}.fq summary::-webkit-details-marker{display:none}.fq summary::after{content:"+";float:right;font-weight:700;color:var(--orange)}.fq[open] summary::after{content:"–"}.fq p{margin-top:10px;color:var(--soft)}
-.css{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.cs{background:var(--card);border-radius:22px;padding:26px;display:flex;flex-direction:column}.cs h3{margin:10px 0 12px;font-size:1.35rem}.cs dt{font-weight:700;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--navy);margin-top:12px}.cs dd{color:var(--soft);margin-top:4px}.cs .more{margin-top:auto;padding-top:18px;font-weight:700;color:var(--orange)}
+.css{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.cs{background:var(--card);border-radius:22px;padding:26px;display:flex;flex-direction:column}.cs .tag{font:700 .75rem var(--mono);text-transform:uppercase;letter-spacing:.04em;color:var(--orange)}.cs h3{margin:6px 0 10px;font-size:1.5rem}.cs dt{font-weight:700;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--navy);margin-top:12px}.cs dd{color:var(--soft);margin-top:4px}.cs .more{margin-top:auto;padding-top:18px;font-weight:700;color:var(--orange)}
 .smps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.smp{background:var(--card);border-radius:22px;padding:24px;display:block;transition:transform .25s,box-shadow .25s}.smp:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(42,36,32,.08)}.smp .ic{font-size:1.6rem}.smp h3{margin:10px 0 6px}.smp p{color:var(--soft)}.smp .go{display:inline-block;margin-top:12px;font-weight:700;color:var(--orange)}
 .ways{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.way{background:var(--card);border-radius:22px;padding:26px;border-top:5px solid var(--orange)}.way h3{margin-bottom:8px}.way p{color:var(--soft)}
 @media(max-width:900px){.css,.smps,.ways{grid-template-columns:1fr}}
@@ -467,13 +467,13 @@ footer .up{display:inline-grid;place-items:center;width:46px;height:46px;border-
   <div class="wrap">
     <div class="sh rv"><span class="label">Case studies</span><h2>QA Case Studies</h2></div>
     <div class="css">
-      <article class="cs rv"><span class="label">Community web app</span><h3>Techiat</h3>
+      <article class="cs rv"><span class="tag">Community web app</span><h3>Techiat</h3>
         <dl><dt>Context</dt><dd>Full manual QA pass before release, covering sign-up, login, profiles, posts, feeds and community pages across desktop and mobile browsers.</dd><dt>What I did</dt><dd>Functional, UI/UX, cross-browser and responsive testing against a written checklist.</dd><dt>Result</dt><dd>69 bugs reported with steps, actual vs expected and evidence, plus a pass/fail checklist delivered as a QA report.</dd></dl>
         <a class="more" href="https://github.com/QAFarhan/qa-portfolio/blob/main/techiat/Techiat%20QA%20Report.pdf" target="_blank" rel="noopener">See the real report →</a></article>
-      <article class="cs rv"><span class="label">Web app + iOS app</span><h3>fnMotivation</h3>
+      <article class="cs rv"><span class="tag">Web app + iOS app</span><h3>fnMotivation</h3>
         <dl><dt>Context</dt><dd>A motivation platform launching on the web and iOS that needed both platforms checked against the same user journeys.</dd><dt>What I did</dt><dd>Built a web checklist and an iOS checklist, then tested onboarding and core flows on real devices and documented the user flows.</dd><dt>Result</dt><dd>152 web checks run, 98 bugs reported (62 web, 36 iOS), and user-flow and onboarding-flow documents for the team.</dd></dl>
         <a class="more" href="https://github.com/QAFarhan/qa-portfolio/tree/main/fnmotivation" target="_blank" rel="noopener">See the real report →</a></article>
-      <article class="cs rv"><span class="label">iOS & Android travel guide app</span><h3>FreeGuides</h3>
+      <article class="cs rv"><span class="tag">iOS & Android travel guide app</span><h3>FreeGuides</h3>
         <dl><dt>Context</dt><dd>A travel guide app that needed functional and usability testing of its iOS build.</dd><dt>What I did</dt><dd>Exploratory, functional and UI testing on iPhone: onboarding, sign-up and login, navigation and in-app screens.</dd><dt>Result</dt><dd>42 iOS bugs reported in a structured sheet with steps, actual vs expected and screenshots, also delivered as a PDF.</dd></dl>
         <a class="more" href="https://github.com/QAFarhan/qa-portfolio/tree/main/freeguides" target="_blank" rel="noopener">See the real report →</a></article>
     </div>
