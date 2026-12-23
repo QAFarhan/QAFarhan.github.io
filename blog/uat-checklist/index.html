@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RBTZXSMECD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-RBTZXSMECD');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>User Acceptance Testing (UAT) Checklist Before You Launch a Website or App | Farhan Ahmed Khoso</title>
+<meta name="description" content="A practical UAT checklist from a senior QA engineer: what user acceptance testing is, who should do it, and the checks to run on your website or mobile app before go-live.">
+<meta name="author" content="Farhan Ahmed Khoso">
+<link rel="canonical" href="https://qafarhan.github.io/blog/uat-checklist/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article"><meta property="og:title" content="User Acceptance Testing (UAT) Checklist Before You Launch a Website or App | Farhan Ahmed Khoso"><meta property="og:description" content="A practical UAT checklist from a senior QA engineer: what user acceptance testing is, who should do it, and the checks to run on your website or mobile app before go-live."><meta property="og:url" content="https://qafarhan.github.io/blog/uat-checklist/"><meta property="og:image" content="https://avatars.githubusercontent.com/QAFarhan?s=460">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "User Acceptance Testing (UAT) Checklist Before You Launch a Website or App", "description": "A practical UAT checklist from a senior QA engineer: what user acceptance testing is, who should do it, and the checks to run on your website or mobile app before go-live.", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Person", "name": "Farhan Ahmed Khoso", "url": "https://qafarhan.github.io/", "jobTitle": "Senior QA Engineer"}, "publisher": {"@type": "Person", "name": "Farhan Ahmed Khoso", "url": "https://qafarhan.github.io/", "jobTitle": "Senior QA Engineer"}, "mainEntityOfPage": "https://qafarhan.github.io/blog/uat-checklist/", "image": "https://avatars.githubusercontent.com/QAFarhan?s=460", "keywords": "UAT checklist, user acceptance testing, UAT tester, pre-launch testing"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6efe6;--card:#fffaf3;--ink:#2a2420;--soft:#6f655c;--line:rgba(42,36,32,.1);--orange:#ff8a00;--navy:#1f3a7a}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Outfit,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:var(--navy)}header{display:flex;justify-content:space-between;align-items:center;max-width:860px;margin:0 auto;padding:22px 20px}
+.logo{background:var(--ink);color:var(--orange);font-weight:800;border-radius:12px;padding:8px 11px;text-decoration:none}
+.cta{background:var(--orange);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:999px}
+main{max-width:760px;margin:0 auto;padding:20px 20px 80px}.label{display:inline-block;background:var(--navy);color:#fff;font:700 .72rem "Space Mono",monospace;text-transform:uppercase;padding:4px 10px;border-radius:6px}
+h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:14px 0 10px;font-weight:800}h2{font-size:1.5rem;margin:34px 0 10px}h3{margin:22px 0 6px}
+p,li{font-size:1.08rem}p{margin:12px 0}ul,ol{margin:10px 0 10px 24px}li{margin:6px 0}.meta{color:var(--soft)}
+.box{background:var(--card);border-radius:18px;padding:20px 24px;margin:20px 0}pre{background:#1b1e2b;color:#f1efe9;border-radius:14px;padding:18px;overflow-x:auto;font:.92rem/1.6 "Space Mono",monospace;white-space:pre-wrap}
+table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--card);border-radius:14px;overflow:hidden}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#ece1d4}
+.post{background:var(--card);border-radius:20px;padding:24px;margin:18px 0;display:block;text-decoration:none;color:inherit}.post h2{margin:8px 0 6px}.post p{color:var(--soft)}
+.hire{background:var(--ink);color:#fff;border-radius:22px;padding:28px;margin-top:40px}.hire a{color:var(--orange);font-weight:700}
+footer{text-align:center;color:var(--soft);padding:30px}
+</style>
+</head>
+<body>
+<header><a class="logo" href="/">QA</a><a class="cta" href="https://wa.me/923052820035" target="_blank" rel="noopener">Hire me</a></header>
+<main>
+<span class="label">UAT</span>
+<h1>User Acceptance Testing (UAT) Checklist Before You Launch</h1>
+<p class="meta">By Farhan Ahmed Khoso · Senior QA Engineer · 23 December 2026 · 6 min read</p>
+<p>Your developers say it works. Your QA tests passed. So why do so many launches still go wrong in the first week? Usually because nobody checked the product the way a real customer will use it. That's what user acceptance testing (UAT) is for.</p>
+
+<h2>What is user acceptance testing?</h2>
+<p>UAT is the last round of testing before go-live. Instead of asking "does the code work?", it asks <b>"does this product do what the business and its users actually need?"</b> It's run against your requirements and user stories, using real-world journeys and realistic data, and it ends with a clear decision: ready to launch, or not yet.</p>
+<div class="box"><b>QA testing vs UAT in one line:</b> QA testing checks the product was built right. UAT checks the right product was built.</div>
+
+<h2>Who should do UAT?</h2>
+<p>Ideally the people who will use or own the product: the client, business stakeholders and a few real users. In practice, busy founders often hand it to an experienced tester who knows the business goals, writes the scenarios, runs them and reports back in plain language. That's a big part of the UAT work I do for startups.</p>
+
+<h2>Before you start</h2>
+<ul>
+<li>Agree on the requirements and user stories you're accepting against.</li>
+<li>Write the acceptance criteria for each one: what "done" looks like.</li>
+<li>Use a staging site or a TestFlight / Play Store test build that matches production.</li>
+<li>Prepare realistic test accounts and data (not "test test 123").</li>
+<li>Decide who signs off, and what counts as a launch blocker.</li>
+</ul>
+
+<h2>The UAT checklist</h2>
+<h3>1. Core user journeys</h3>
+<ul>
+<li>A new visitor can sign up, verify their email and log in.</li>
+<li>Users can reset a forgotten password from the email link.</li>
+<li>The main task works end to end: booking, buying, posting, applying, whatever your product is for.</li>
+<li>Users get the right confirmation on screen and by email or notification.</li>
+</ul>
+<h3>2. Business rules</h3>
+<ul>
+<li>Prices, discounts, taxes and totals are correct, including edge cases like coupons and currency.</li>
+<li>User roles see only what they should (customer, vendor, admin).</li>
+<li>Required fields, limits and validation messages match the requirements.</li>
+</ul>
+<h3>3. Payments and checkout (if you take money)</h3>
+<ul>
+<li>A successful payment creates the order and sends the receipt.</li>
+<li>Failed and cancelled payments are handled clearly, with no charge and no ghost order.</li>
+<li>Refunds and order status changes show correctly for the customer and in the admin.</li>
+</ul>
+<h3>4. Real devices and browsers</h3>
+<ul>
+<li>Chrome, Safari, Firefox and Edge on desktop.</li>
+<li>Safari on iPhone and Chrome on Android, on at least one small screen.</li>
+<li>For mobile apps: install, update from the previous version, permissions, push notifications and poor connections.</li>
+</ul>
+<h3>5. Content and trust</h3>
+<ul>
+<li>No placeholder text, broken images or dead links.</li>
+<li>Contact details, policies and legal pages are present and correct.</li>
+<li>Emails come from the right address and don't land in spam.</li>
+</ul>
+<h3>6. Launch readiness</h3>
+<ul>
+<li>Analytics and tracking fire on key pages and actions.</li>
+<li>Error pages (404) and empty states look intentional.</li>
+<li>Someone owns post-launch monitoring for the first week.</li>
+</ul>
+
+<h2>How to report UAT results</h2>
+<p>Keep it decision-focused. For each scenario, mark <b>Pass</b>, <b>Fail</b> or <b>Blocked</b>, and log every failure as a bug with clear steps, actual vs expected, browsers and a screenshot (I explain my format in <a href="/blog/how-to-write-a-bug-report/">How to Write a Bug Report Developers Can Fix Fast</a>). Finish with a one-paragraph summary: what's ready, what blocks launch and what can safely wait.</p>
+
+<h2>Want a second pair of eyes before launch?</h2>
+<p>I've run pre-launch testing and UAT for startups from stealth mode to live sites and apps. You can see real checklists and reports in my <a href="https://github.com/QAFarhan/qa-portfolio" target="_blank" rel="noopener">QA portfolio</a>, including a <a href="https://github.com/QAFarhan/qa-portfolio/tree/main/fnmotivation" target="_blank" rel="noopener">152-point web checklist</a> for fnMotivation.</p>
+
+<div class="hire"><h2 style="margin-top:0">Need a QA engineer for your website or app?</h2><p>I'm Farhan Ahmed Khoso, a senior QA engineer and software tester with 11+ years and 300+ projects. Send me your link and launch date on <a href="https://wa.me/923052820035" target="_blank" rel="noopener">WhatsApp</a> or <a href="mailto:farhanahmedkhoso85@hotmail.com?subject=QA%20testing%20enquiry">email</a>, and I'll reply with a short test plan.</p><p><a href="/">← Back to my portfolio</a> · <a href="/blog/">All articles</a></p></div>
+</main>
+<footer>© 2026 Farhan Ahmed Khoso · <a href="/">qafarhan.github.io</a></footer>
+</body>
+</html>

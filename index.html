@@ -244,6 +244,10 @@ footer .up{display:inline-grid;place-items:center;width:46px;height:46px;border-
   .mouse{display:none}
 }
 .fqs{display:grid;gap:12px;max-width:860px}.fq{background:var(--card);border-radius:18px;padding:18px 22px}.fq summary{cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none}.fq summary::-webkit-details-marker{display:none}.fq summary::after{content:"+";float:right;font-weight:700;color:var(--orange)}.fq[open] summary::after{content:"–"}.fq p{margin-top:10px;color:var(--soft)}
+.css{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.cs{background:var(--card);border-radius:22px;padding:26px;display:flex;flex-direction:column}.cs h3{margin:10px 0 12px;font-size:1.35rem}.cs dt{font-weight:700;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--navy);margin-top:12px}.cs dd{color:var(--soft);margin-top:4px}.cs .more{margin-top:auto;padding-top:18px;font-weight:700;color:var(--orange)}
+.smps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.smp{background:var(--card);border-radius:22px;padding:24px;display:block;transition:transform .25s,box-shadow .25s}.smp:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(42,36,32,.08)}.smp .ic{font-size:1.6rem}.smp h3{margin:10px 0 6px}.smp p{color:var(--soft)}.smp .go{display:inline-block;margin-top:12px;font-weight:700;color:var(--orange)}
+.ways{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.way{background:var(--card);border-radius:22px;padding:26px;border-top:5px solid var(--orange)}.way h3{margin-bottom:8px}.way p{color:var(--soft)}
+@media(max-width:900px){.css,.smps,.ways{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -253,6 +257,8 @@ footer .up{display:inline-grid;place-items:center;width:46px;height:46px;border-
   <nav class="pill" aria-label="Main navigation">
     <a href="#about">About</a>
     <a href="#work">Projects</a>
+    <a href="#case-studies">Case studies</a>
+    <a href="blog/">Blog</a>
     <a href="#contact">Contact</a>
   </nav>
   <a class="cta" href="https://wa.me/923052820035" target="_blank" rel="noopener">Get in touch</a>
@@ -457,6 +463,49 @@ footer .up{display:inline-grid;place-items:center;width:46px;height:46px;border-
   </div>
 </section>
 
+<section class="s" id="case-studies" style="padding-top:40px">
+  <div class="wrap">
+    <div class="sh rv"><span class="label">Case studies</span><h2>QA Case Studies</h2></div>
+    <div class="css">
+      <article class="cs rv"><span class="label">Community web app</span><h3>Techiat</h3>
+        <dl><dt>Context</dt><dd>Full manual QA pass before release, covering sign-up, login, profiles, posts, feeds and community pages across desktop and mobile browsers.</dd><dt>What I did</dt><dd>Functional, UI/UX, cross-browser and responsive testing against a written checklist.</dd><dt>Result</dt><dd>69 bugs reported with steps, actual vs expected and evidence, plus a pass/fail checklist delivered as a QA report.</dd></dl>
+        <a class="more" href="https://github.com/QAFarhan/qa-portfolio/blob/main/techiat/Techiat%20QA%20Report.pdf" target="_blank" rel="noopener">See the real report →</a></article>
+      <article class="cs rv"><span class="label">Web app + iOS app</span><h3>fnMotivation</h3>
+        <dl><dt>Context</dt><dd>A motivation platform launching on the web and iOS that needed both platforms checked against the same user journeys.</dd><dt>What I did</dt><dd>Built a web checklist and an iOS checklist, then tested onboarding and core flows on real devices and documented the user flows.</dd><dt>Result</dt><dd>152 web checks run, 98 bugs reported (62 web, 36 iOS), and user-flow and onboarding-flow documents for the team.</dd></dl>
+        <a class="more" href="https://github.com/QAFarhan/qa-portfolio/tree/main/fnmotivation" target="_blank" rel="noopener">See the real report →</a></article>
+      <article class="cs rv"><span class="label">iOS & Android travel guide app</span><h3>FreeGuides</h3>
+        <dl><dt>Context</dt><dd>A travel guide app that needed functional and usability testing of its iOS build.</dd><dt>What I did</dt><dd>Exploratory, functional and UI testing on iPhone: onboarding, sign-up and login, navigation and in-app screens.</dd><dt>Result</dt><dd>42 iOS bugs reported in a structured sheet with steps, actual vs expected and screenshots, also delivered as a PDF.</dd></dl>
+        <a class="more" href="https://github.com/QAFarhan/qa-portfolio/tree/main/freeguides" target="_blank" rel="noopener">See the real report →</a></article>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="samples" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sh rv"><span class="label">Proof</span><h2>Work Samples</h2></div>
+    <div class="smps">
+      <a class="smp rv" href="https://github.com/QAFarhan/qa-portfolio" target="_blank" rel="noopener"><span class="ic">📁</span><h3>QA Portfolio</h3><p>Real bug reports, test cases, checklists and test plans from 12 projects (450+ bugs).</p><span class="go">Open on GitHub →</span></a>
+      <a class="smp rv" href="https://github.com/QAFarhan/qa-portfolio/blob/main/truck-trailer-deals/truck-trailer-deals-bugs.md" target="_blank" rel="noopener"><span class="ic">🐞</span><h3>Sample bug report</h3><p>41 bugs from a marketplace web app, each with steps, actual vs expected and evidence.</p><span class="go">Open on GitHub →</span></a>
+      <a class="smp rv" href="https://github.com/QAFarhan/qa-portfolio/blob/main/test-plans/test-plan-sample.md" target="_blank" rel="noopener"><span class="ic">🧾</span><h3>Sample test plan</h3><p>Scope, approach, environments and entry/exit criteria for a web project.</p><span class="go">Open on GitHub →</span></a>
+      <a class="smp rv" href="https://github.com/QAFarhan/qa-portfolio/blob/main/yeaype/yeaype-test-cases.md" target="_blank" rel="noopener"><span class="ic">✅</span><h3>Test cases</h3><p>45 e-commerce test cases with steps, expected results and status.</p><span class="go">Open on GitHub →</span></a>
+      <a class="smp rv" href="https://github.com/QAFarhan/cypress-e2e-booking-tests" target="_blank" rel="noopener"><span class="ic">🎭</span><h3>Cypress E2E suite</h3><p>Cypress regression suite for a booking marketplace, with a configurable BASE_URL.</p><span class="go">Open on GitHub →</span></a>
+      <a class="smp rv" href="https://github.com/QAFarhan/selenium-pytest-booking-tests" target="_blank" rel="noopener"><span class="ic">🐍</span><h3>Selenium + pytest</h3><p>Data-driven UI framework using the Page Object Model and Excel test data.</p><span class="go">Open on GitHub →</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="ways" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sh rv"><span class="label">Hire me</span><h2>Ways to Work Together</h2></div>
+    <div class="ways">
+      <div class="way rv"><h3>Hourly testing</h3><p>Flexible hours for regression, release checks or extra hands before a deadline. Track my time on Upwork or a shared sheet.</p></div>
+      <div class="way rv"><h3>Fixed-price QA audit</h3><p>One full pass of your website or app with a bug report and a short summary of the biggest risks. Clear scope and price up front.</p></div>
+      <div class="way rv"><h3>Monthly QA partner</h3><p>Ongoing testing for every release, with test cases, regression lists and bug tracking in your tools (Jira, Asana, Notion).</p></div>
+    </div>
+    <p class="rv" style="margin-top:22px;color:var(--soft)">Tell me what you need tested and I'll send a quote within a day. Happy to sign an NDA.</p>
+  </div>
+</section>
+
 <section class="s" id="tools" style="padding-top:20px">
   <div class="wrap">
     <div class="sh rv"><span class="label">Toolkit</span><h2>QA Tools &amp; Platforms</h2></div>
@@ -519,7 +568,10 @@ footer .up{display:inline-grid;place-items:center;width:46px;height:46px;border-
     <div class="rv">
       <h2>Let's work<br>together! <a href="https://wa.me/923052820035" target="_blank" rel="noopener" aria-label="Message me on WhatsApp">→</a></h2>
       <p>Send me your app or store link and your launch date. I'll reply with a short test plan.</p>
+      <p style="margin-top:10px">Prefer email? <a href="mailto:farhanahmedkhoso85@hotmail.com?subject=QA%20testing%20enquiry" style="text-decoration:underline">farhanahmedkhoso85@hotmail.com</a></p>
       <div class="soc">
+        <a href="mailto:farhanahmedkhoso85@hotmail.com?subject=QA%20testing%20enquiry"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 5h20v14H2zm2 2v.5l8 5 8-5V7l-8 5z"/></svg>Email</a>
+        <a href="blog/"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 3h12l4 4v14H4zm3 6v2h10V9zm0 4v2h10v-2zm0 4v2h7v-2z"/></svg>Blog</a>
         <a href="https://wa.me/923052820035" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg>WhatsApp</a>
         <a href="https://www.linkedin.com/in/farhan-ahmed-khoso" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM10 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21h-4z"/></svg>LinkedIn</a>
         <a href="https://github.com/QAFarhan" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>GitHub</a>
