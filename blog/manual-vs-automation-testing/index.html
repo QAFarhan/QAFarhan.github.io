@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RBTZXSMECD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-RBTZXSMECD');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manual vs Automation Testing: Why the Best QA Engineers Do Both | Farhan Ahmed Khoso</title>
+<meta name="description" content="Manual testing and test automation are not rivals. A senior QA engineer explains what each one catches, what each one misses, and how to split the work on a real project.">
+<meta name="author" content="Farhan Ahmed Khoso">
+<link rel="canonical" href="https://qafarhan.github.io/blog/manual-vs-automation-testing/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article"><meta property="og:title" content="Manual vs Automation Testing: Why the Best QA Engineers Do Both | Farhan Ahmed Khoso"><meta property="og:description" content="Manual testing and test automation are not rivals. A senior QA engineer explains what each one catches, what each one misses, and how to split the work on a real project."><meta property="og:url" content="https://qafarhan.github.io/blog/manual-vs-automation-testing/"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://qafarhan.github.io/blog/img/manual-vs-automation-testing.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Manual vs Automation Testing: Why the Best QA Engineers Do Both", "description": "Manual testing and test automation are not rivals. A senior QA engineer explains what each one catches, what each one misses, and how to split the work on a real project.", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Person", "name": "Farhan Ahmed Khoso", "url": "https://qafarhan.github.io/", "jobTitle": "Senior QA Engineer"}, "publisher": {"@type": "Person", "name": "Farhan Ahmed Khoso", "url": "https://qafarhan.github.io/", "jobTitle": "Senior QA Engineer"}, "mainEntityOfPage": "https://qafarhan.github.io/blog/manual-vs-automation-testing/", "image": "https://qafarhan.github.io/blog/img/manual-vs-automation-testing.png", "keywords": "manual testing, automation testing, QA engineer skills, test strategy"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6efe6;--card:#fffaf3;--ink:#2a2420;--soft:#6f655c;--line:rgba(42,36,32,.1);--orange:#ff8a00;--navy:#1f3a7a}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Outfit,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:var(--navy)}header{display:flex;justify-content:space-between;align-items:center;max-width:860px;margin:0 auto;padding:22px 20px}
+.logo{background:var(--ink);color:var(--orange);font-weight:800;border-radius:12px;padding:8px 11px;text-decoration:none}
+.cta{background:var(--orange);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:999px}
+main{max-width:760px;margin:0 auto;padding:20px 20px 80px}.label{display:inline-block;background:var(--navy);color:#fff;font:700 .72rem "Space Mono",monospace;text-transform:uppercase;padding:4px 10px;border-radius:6px}
+h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:14px 0 10px;font-weight:800}h2{font-size:1.5rem;margin:34px 0 10px}h3{margin:22px 0 6px}
+p,li{font-size:1.08rem}p{margin:12px 0}ul,ol{margin:10px 0 10px 24px}li{margin:6px 0}.meta{color:var(--soft)}
+.box{background:var(--card);border-radius:18px;padding:20px 24px;margin:20px 0}pre{background:#1b1e2b;color:#f1efe9;border-radius:14px;padding:18px;overflow-x:auto;font:.92rem/1.6 "Space Mono",monospace;white-space:pre-wrap}
+table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--card);border-radius:14px;overflow:hidden}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#ece1d4}
+.post{background:var(--card);border-radius:20px;padding:24px;margin:18px 0;display:block;text-decoration:none;color:inherit}.post h2{margin:8px 0 6px}.post p{color:var(--soft)}
+.hire{background:var(--ink);color:#fff;border-radius:22px;padding:28px;margin-top:40px}.hire a{color:var(--orange);font-weight:700}
+footer{text-align:center;color:var(--soft);padding:30px}
+.hero{width:100%;height:auto;border-radius:20px;margin:18px 0 6px;display:block}.post{display:grid;grid-template-columns:220px 1fr;gap:20px;align-items:center}.post img{width:100%;border-radius:14px}@media(max-width:640px){.post{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><a class="logo" href="/">QA</a><a class="cta" href="https://wa.me/923052820035" target="_blank" rel="noopener">Hire me</a></header>
+<main>
+<span class="label">QA career</span>
+<h1>Manual vs Automation Testing: Why the Best QA Engineers Do Both</h1>
+<p class="meta">By Farhan Ahmed Khoso · Senior QA Engineer · 23 December 2026 · 5 min read</p>
+<img class="hero" src="/blog/img/manual-vs-automation-testing.svg" alt="Manual vs Automation Testing: Why the Best QA Engineers Do Both illustration" width="1200" height="630">
+<p>A lot of posts I read on LinkedIn frame it as a fight: "manual testing is dead" versus "automation can't replace humans". After 11 years in QA, I think both camps are half right. The testers clients keep coming back to are the ones who can do both, and who know which one a problem needs.</p>
+
+<h2>What automation is great at</h2>
+<ul>
+<li><b>Repetition.</b> Running the same 200 checks on every build without getting tired or skipping steps.</li>
+<li><b>Regression.</b> Catching the moment a "small change" breaks checkout, login or sign-up.</li>
+<li><b>Speed in CI.</b> Giving developers feedback within minutes of pushing code.</li>
+<li><b>Data-heavy checks.</b> Running the same flow with dozens of inputs, as in data-driven tests.</li>
+</ul>
+
+<h2>What manual testing catches that automation misses</h2>
+<ul>
+<li><b>"It works, but it's confusing."</b> A script will happily click a button that no real user would ever find.</li>
+<li><b>Visual and layout problems.</b> Overlapping text on a small phone, a misaligned price, a button that's technically there but hidden behind the cookie banner.</li>
+<li><b>New features.</b> Anything that changes every week isn't worth automating yet. Explore it by hand first.</li>
+<li><b>The unexpected.</b> Exploratory testing finds bugs nobody thought to write a test case for. Most of the serious bugs in my reports were found this way.</li>
+</ul>
+
+<h2>How I split the work on a project</h2>
+<ol>
+<li><b>Explore first.</b> Test the new feature manually, write clear bug reports and learn how it behaves.</li>
+<li><b>Write test cases</b> for the flows that matter to the business.</li>
+<li><b>Automate the stable ones:</b> the journeys that run every release and rarely change (login, search, booking, checkout).</li>
+<li><b>Keep exploring</b> around every release, because automation only checks what you told it to check.</li>
+</ol>
+
+<h2>A simple rule of thumb</h2>
+<div class="box">If a check needs to run on every release and the feature is stable, automate it. If it needs judgement, eyes or curiosity, a human should do it.</div>
+
+<h2>What this means if you're hiring</h2>
+<p>For an early-stage startup, start with a strong manual tester who writes good test cases. Your product is still changing too fast for a big automation suite. Once the core flows settle, add automation for regression. A tester who can do both saves you from hiring two people and from a suite that tests the wrong things.</p>
+
+<div class="hire"><h2 style="margin-top:0">Need a QA engineer for your website or app?</h2><p>I'm Farhan Ahmed Khoso, a senior QA engineer and software tester with 11+ years and 300+ projects. Send me your link and launch date on <a href="https://wa.me/923052820035" target="_blank" rel="noopener">WhatsApp</a> or <a href="mailto:farhanahmedkhoso85@hotmail.com?subject=QA%20testing%20enquiry">email</a>, and I'll reply with a short test plan.</p><p><a href="/">← Back to my portfolio</a> · <a href="/blog/">All articles</a></p></div>
+</main>
+<footer>© 2026 Farhan Ahmed Khoso · <a href="/">qafarhan.github.io</a></footer>
+</body>
+</html>

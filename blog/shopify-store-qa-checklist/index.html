@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RBTZXSMECD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-RBTZXSMECD');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shopify Store QA Checklist Before You Launch | Farhan Ahmed Khoso</title>
+<meta name="description" content="A practical pre-launch QA checklist for Shopify stores: products, cart, checkout, payments, shipping, taxes, emails, mobile, speed and legal pages, from a QA engineer who tests stores before launch.">
+<meta name="author" content="Farhan Ahmed Khoso">
+<link rel="canonical" href="https://qafarhan.github.io/blog/shopify-store-qa-checklist/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article"><meta property="og:title" content="Shopify Store QA Checklist Before You Launch | Farhan Ahmed Khoso"><meta property="og:description" content="A practical pre-launch QA checklist for Shopify stores: products, cart, checkout, payments, shipping, taxes, emails, mobile, speed and legal pages, from a QA engineer who tests stores before launch."><meta property="og:url" content="https://qafarhan.github.io/blog/shopify-store-qa-checklist/"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://qafarhan.github.io/blog/img/shopify-store-qa-checklist.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Shopify Store QA Checklist Before You Launch", "description": "A practical pre-launch QA checklist for Shopify stores: products, cart, checkout, payments, shipping, taxes, emails, mobile, speed and legal pages, from a QA engineer who tests stores before launch.", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Person", "name": "Farhan Ahmed Khoso", "url": "https://qafarhan.github.io/", "jobTitle": "Senior QA Engineer"}, "publisher": {"@type": "Person", "name": "Farhan Ahmed Khoso", "url": "https://qafarhan.github.io/", "jobTitle": "Senior QA Engineer"}, "mainEntityOfPage": "https://qafarhan.github.io/blog/shopify-store-qa-checklist/", "image": "https://qafarhan.github.io/blog/img/shopify-store-qa-checklist.png", "keywords": "Shopify QA, Shopify store testing, ecommerce testing checklist, pre-launch testing"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6efe6;--card:#fffaf3;--ink:#2a2420;--soft:#6f655c;--line:rgba(42,36,32,.1);--orange:#ff8a00;--navy:#1f3a7a}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Outfit,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:var(--navy)}header{display:flex;justify-content:space-between;align-items:center;max-width:860px;margin:0 auto;padding:22px 20px}
+.logo{background:var(--ink);color:var(--orange);font-weight:800;border-radius:12px;padding:8px 11px;text-decoration:none}
+.cta{background:var(--orange);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:999px}
+main{max-width:760px;margin:0 auto;padding:20px 20px 80px}.label{display:inline-block;background:var(--navy);color:#fff;font:700 .72rem "Space Mono",monospace;text-transform:uppercase;padding:4px 10px;border-radius:6px}
+h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:14px 0 10px;font-weight:800}h2{font-size:1.5rem;margin:34px 0 10px}h3{margin:22px 0 6px}
+p,li{font-size:1.08rem}p{margin:12px 0}ul,ol{margin:10px 0 10px 24px}li{margin:6px 0}.meta{color:var(--soft)}
+.box{background:var(--card);border-radius:18px;padding:20px 24px;margin:20px 0}pre{background:#1b1e2b;color:#f1efe9;border-radius:14px;padding:18px;overflow-x:auto;font:.92rem/1.6 "Space Mono",monospace;white-space:pre-wrap}
+table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--card);border-radius:14px;overflow:hidden}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#ece1d4}
+.post{background:var(--card);border-radius:20px;padding:24px;margin:18px 0;display:block;text-decoration:none;color:inherit}.post h2{margin:8px 0 6px}.post p{color:var(--soft)}
+.hire{background:var(--ink);color:#fff;border-radius:22px;padding:28px;margin-top:40px}.hire a{color:var(--orange);font-weight:700}
+footer{text-align:center;color:var(--soft);padding:30px}
+.hero{width:100%;height:auto;border-radius:20px;margin:18px 0 6px;display:block}.post{display:grid;grid-template-columns:220px 1fr;gap:20px;align-items:center}.post img{width:100%;border-radius:14px}@media(max-width:640px){.post{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><a class="logo" href="/">QA</a><a class="cta" href="https://wa.me/923052820035" target="_blank" rel="noopener">Hire me</a></header>
+<main>
+<span class="label">E-commerce QA</span>
+<h1>Shopify Store QA Checklist: Checks Before You Launch</h1>
+<p class="meta">By Farhan Ahmed Khoso · Senior QA Engineer · 23 December 2026 · 6 min read</p>
+<img class="hero" src="/blog/img/shopify-store-qa-checklist.svg" alt="Shopify Store QA Checklist: Checks Before You Launch illustration" width="1200" height="630">
+<p>I've tested Shopify, WooCommerce and WordPress stores before launch for agencies and store owners. The same problems come up again and again: a shipping rate that charges the wrong amount, a discount that stacks when it shouldn't, an order email still showing the theme's placeholder text. This checklist catches most of them.</p>
+
+<h2>Products and collections</h2>
+<ul>
+<li>Every product has the right title, price, compare-at price and images.</li>
+<li>Variants (size, colour) show the right price, image and stock.</li>
+<li>Out-of-stock variants can't be added to the cart, or show "sold out" clearly.</li>
+<li>Collections and filters show the right products, with no empty collections.</li>
+<li>Search finds products by name, type and common misspellings.</li>
+</ul>
+
+<h2>Cart</h2>
+<ul>
+<li>Add, update quantity and remove items, both in the cart drawer and on the cart page.</li>
+<li>The cart keeps its items after a page refresh and after logging in.</li>
+<li>Upsell and cross-sell apps add the right product at the right price.</li>
+</ul>
+
+<h2>Checkout and payments</h2>
+<ul>
+<li>Place real test orders with Shopify's test payment mode, and with a real card on a low-priced product, then refund it.</li>
+<li>Test every payment method you offer: cards, Shop Pay, PayPal, Apple Pay, Google Pay and cash on delivery.</li>
+<li>Try a declined card. The message should be clear and no order should be created.</li>
+<li>Discount codes: valid, expired, minimum spend, one-per-customer, and whether they stack.</li>
+<li>Gift cards, if you sell them.</li>
+</ul>
+
+<h2>Shipping and taxes</h2>
+<ul>
+<li>Shipping rates are correct for each zone, weight and price band.</li>
+<li>Free-shipping thresholds kick in at exactly the right amount.</li>
+<li>Taxes and duties are correct for the countries you sell to.</li>
+</ul>
+
+<h2>Emails and notifications</h2>
+<ul>
+<li>Order confirmation, shipping confirmation, refund and abandoned-cart emails all go out.</li>
+<li>They show your logo, the right store name and contact details, and no template placeholders.</li>
+<li>They don't land in spam.</li>
+</ul>
+
+<h2>Mobile, browsers and speed</h2>
+<ul>
+<li>Full purchase on Safari on iPhone and Chrome on Android. Most store traffic is on phones.</li>
+<li>Menus, filters, image zoom and sticky add-to-cart buttons work on small screens.</li>
+<li>Check desktop Chrome, Safari, Firefox and Edge.</li>
+<li>Run PageSpeed Insights on the homepage, a collection page and a product page, and check that heavy apps aren't slowing everything down.</li>
+</ul>
+
+<h2>Trust and legal</h2>
+<ul>
+<li>Refund, privacy, shipping and terms pages are published and linked in the footer.</li>
+<li>Contact details work: email, phone, WhatsApp, contact form.</li>
+<li>No broken links, no 404s, and a 404 page that looks intentional.</li>
+<li>The store password is removed and the domain loads with HTTPS.</li>
+</ul>
+
+<h2>After launch</h2>
+<p>Place one more real order on launch day and watch the first few customer orders closely. Most launch-week problems show up in the first ten orders, and catching them early is far cheaper than refunds and bad reviews.</p>
+
+<div class="hire"><h2 style="margin-top:0">Need a QA engineer for your website or app?</h2><p>I'm Farhan Ahmed Khoso, a senior QA engineer and software tester with 11+ years and 300+ projects. Send me your link and launch date on <a href="https://wa.me/923052820035" target="_blank" rel="noopener">WhatsApp</a> or <a href="mailto:farhanahmedkhoso85@hotmail.com?subject=QA%20testing%20enquiry">email</a>, and I'll reply with a short test plan.</p><p><a href="/">← Back to my portfolio</a> · <a href="/blog/">All articles</a></p></div>
+</main>
+<footer>© 2026 Farhan Ahmed Khoso · <a href="/">qafarhan.github.io</a></footer>
+</body>
+</html>

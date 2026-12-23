@@ -259,6 +259,7 @@ footer .up{display:inline-grid;place-items:center;width:46px;height:46px;border-
 .cur-ring{width:36px;height:36px;margin:-18px 0 0 -18px;border:2px solid var(--orange);transition:opacity .25s,width .2s,height .2s,margin .2s,background .2s}
 .cur-ring.big{width:60px;height:60px;margin:-30px 0 0 -30px;border-color:var(--navy);background:rgba(31,58,122,.1)}
 .cur-on .cur-dot,.cur-on .cur-ring{opacity:1}
+.bps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.bp{background:var(--card);border-radius:22px;padding:14px 14px 20px;display:block;transition:transform .25s,box-shadow .25s}.bp:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(42,36,32,.08)}.bp img{width:100%;height:auto;border-radius:14px;display:block}.bp .tag{display:block;margin:14px 6px 4px;font:700 .75rem var(--mono);text-transform:uppercase;color:var(--orange)}.bp h3{margin:0 6px;font-size:1.15rem}@media(max-width:900px){.bps{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -563,6 +564,18 @@ footer .up{display:inline-grid;place-items:center;width:46px;height:46px;border-
       <div class="rv-c rv"><div class="top2"><span class="stars">★★★★★</span><span class="src">Upwork</span></div><blockquote>"Farhan was very competent and I would recommend."</blockquote><div class="who">Upwork client</div><div class="meta">QA &amp; Figma alignment</div></div>
       <div class="rv-c rv"><div class="top2"><span class="stars">★★★★★</span><span class="src">Freelancer.com</span></div><blockquote>"Good work. Will hire him again."</blockquote><div class="who">Anil</div><div class="meta">Web App Testing</div></div>
     </div>
+  </div>
+</section>
+
+<section class="s" id="blog" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sh rv"><span class="label">Blog</span><h2>From the QA Blog</h2></div>
+    <div class="bps">
+      <a class="bp rv" href="blog/how-to-test-an-ai-chatbot/"><img src="blog/img/how-to-test-an-ai-chatbot.svg" alt="" width="1200" height="630" loading="lazy"><span class="tag">AI testing</span><h3>How to Test an AI Chatbot: A Practical QA Checklist</h3></a>
+      <a class="bp rv" href="blog/playwright-vs-cypress/"><img src="blog/img/playwright-vs-cypress.svg" alt="" width="1200" height="630" loading="lazy"><span class="tag">Automation</span><h3>Playwright vs Cypress: Which Should Your Team Use?</h3></a>
+      <a class="bp rv" href="blog/manual-vs-automation-testing/"><img src="blog/img/manual-vs-automation-testing.svg" alt="" width="1200" height="630" loading="lazy"><span class="tag">QA career</span><h3>Manual vs Automation Testing: Why the Best QA Engineers Do Both</h3></a>
+    </div>
+    <a class="btn g rv" style="margin-top:22px" href="blog/">Read all 8 articles →</a>
   </div>
 </section>
 

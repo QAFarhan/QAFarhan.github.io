@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RBTZXSMECD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-RBTZXSMECD');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Playwright vs Cypress: Which Should Your Team Use? | Farhan Ahmed Khoso</title>
+<meta name="description" content="A practical comparison of Playwright and Cypress from a QA engineer who uses both: browser coverage, languages, multiple tabs, debugging, speed and which one to pick for your project.">
+<meta name="author" content="Farhan Ahmed Khoso">
+<link rel="canonical" href="https://qafarhan.github.io/blog/playwright-vs-cypress/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article"><meta property="og:title" content="Playwright vs Cypress: Which Should Your Team Use? | Farhan Ahmed Khoso"><meta property="og:description" content="A practical comparison of Playwright and Cypress from a QA engineer who uses both: browser coverage, languages, multiple tabs, debugging, speed and which one to pick for your project."><meta property="og:url" content="https://qafarhan.github.io/blog/playwright-vs-cypress/"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://qafarhan.github.io/blog/img/playwright-vs-cypress.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Playwright vs Cypress: Which Should Your Team Use?", "description": "A practical comparison of Playwright and Cypress from a QA engineer who uses both: browser coverage, languages, multiple tabs, debugging, speed and which one to pick for your project.", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Person", "name": "Farhan Ahmed Khoso", "url": "https://qafarhan.github.io/", "jobTitle": "Senior QA Engineer"}, "publisher": {"@type": "Person", "name": "Farhan Ahmed Khoso", "url": "https://qafarhan.github.io/", "jobTitle": "Senior QA Engineer"}, "mainEntityOfPage": "https://qafarhan.github.io/blog/playwright-vs-cypress/", "image": "https://qafarhan.github.io/blog/img/playwright-vs-cypress.png", "keywords": "Playwright vs Cypress, test automation, end-to-end testing, QA automation"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6efe6;--card:#fffaf3;--ink:#2a2420;--soft:#6f655c;--line:rgba(42,36,32,.1);--orange:#ff8a00;--navy:#1f3a7a}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Outfit,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:var(--navy)}header{display:flex;justify-content:space-between;align-items:center;max-width:860px;margin:0 auto;padding:22px 20px}
+.logo{background:var(--ink);color:var(--orange);font-weight:800;border-radius:12px;padding:8px 11px;text-decoration:none}
+.cta{background:var(--orange);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:999px}
+main{max-width:760px;margin:0 auto;padding:20px 20px 80px}.label{display:inline-block;background:var(--navy);color:#fff;font:700 .72rem "Space Mono",monospace;text-transform:uppercase;padding:4px 10px;border-radius:6px}
+h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:14px 0 10px;font-weight:800}h2{font-size:1.5rem;margin:34px 0 10px}h3{margin:22px 0 6px}
+p,li{font-size:1.08rem}p{margin:12px 0}ul,ol{margin:10px 0 10px 24px}li{margin:6px 0}.meta{color:var(--soft)}
+.box{background:var(--card);border-radius:18px;padding:20px 24px;margin:20px 0}pre{background:#1b1e2b;color:#f1efe9;border-radius:14px;padding:18px;overflow-x:auto;font:.92rem/1.6 "Space Mono",monospace;white-space:pre-wrap}
+table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--card);border-radius:14px;overflow:hidden}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#ece1d4}
+.post{background:var(--card);border-radius:20px;padding:24px;margin:18px 0;display:block;text-decoration:none;color:inherit}.post h2{margin:8px 0 6px}.post p{color:var(--soft)}
+.hire{background:var(--ink);color:#fff;border-radius:22px;padding:28px;margin-top:40px}.hire a{color:var(--orange);font-weight:700}
+footer{text-align:center;color:var(--soft);padding:30px}
+.hero{width:100%;height:auto;border-radius:20px;margin:18px 0 6px;display:block}.post{display:grid;grid-template-columns:220px 1fr;gap:20px;align-items:center}.post img{width:100%;border-radius:14px}@media(max-width:640px){.post{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><a class="logo" href="/">QA</a><a class="cta" href="https://wa.me/923052820035" target="_blank" rel="noopener">Hire me</a></header>
+<main>
+<span class="label">Automation</span>
+<h1>Playwright vs Cypress: Which Should Your Team Use?</h1>
+<p class="meta">By Farhan Ahmed Khoso · Senior QA Engineer · 23 December 2026 · 6 min read</p>
+<img class="hero" src="/blog/img/playwright-vs-cypress.svg" alt="Playwright vs Cypress: Which Should Your Team Use? illustration" width="1200" height="630">
+<p>I use both Playwright and Cypress on client projects, and the question I get most is "which one should we use?" My honest answer: both are good, and the right one depends on your team and your app. Here's how I decide.</p>
+
+<h2>The short version</h2>
+<table>
+<tr><th></th><th>Playwright</th><th>Cypress</th></tr>
+<tr><td><b>Made by</b></td><td>Microsoft</td><td>Cypress.io</td></tr>
+<tr><td><b>Languages</b></td><td>JavaScript/TypeScript, Python, Java, .NET</td><td>JavaScript/TypeScript</td></tr>
+<tr><td><b>Browsers</b></td><td>Chromium, Firefox and WebKit (Safari's engine)</td><td>Chrome-family browsers, Edge and Firefox; WebKit is experimental</td></tr>
+<tr><td><b>Multiple tabs and windows</b></td><td>Supported</td><td>Limited by design</td></tr>
+<tr><td><b>Getting started</b></td><td>Quick, with a code generator</td><td>Very quick, with an excellent interactive runner</td></tr>
+<tr><td><b>Parallel runs</b></td><td>Built in and free</td><td>Through Cypress Cloud or your own setup</td></tr>
+</table>
+
+<h2>When I pick Cypress</h2>
+<ul>
+<li>The team is front-end developers who live in JavaScript and want to write tests themselves.</li>
+<li>The app is a single web app that stays in one tab, like most dashboards and SaaS tools.</li>
+<li>You want the friendliest debugging experience. Cypress's runner shows every step with a snapshot of the page, which makes failing tests easy to understand.</li>
+</ul>
+
+<h2>When I pick Playwright</h2>
+<ul>
+<li>Safari matters. If many of your users are on iPhone or Mac, testing on WebKit catches Safari-only bugs that Chrome won't show you.</li>
+<li>The flow opens new tabs or pop-ups, like payment gateways, social logins or "open in new window" links.</li>
+<li>The QA team prefers Python or Java.</li>
+<li>You want fast parallel runs in CI without paying for an extra service.</li>
+</ul>
+
+<h2>What matters more than the tool</h2>
+<p>I've seen good and bad suites in both. The tool is rarely the reason a suite fails. These are:</p>
+<ol>
+<li><b>Flaky selectors.</b> Use stable test IDs (<code>data-testid</code>) instead of CSS classes that change with every redesign.</li>
+<li><b>Tests that depend on each other.</b> Each test should set up its own data and run on its own.</li>
+<li><b>Automating everything.</b> Automate the stable, high-value flows: login, sign-up, checkout, core features. Keep exploratory and visual checks manual.</li>
+<li><b>Hard-coded URLs and data.</b> Put the base URL and test data in config, so the same tests run on staging and production.</li>
+</ol>
+
+<h2>My recommendation</h2>
+<p>If you're starting from zero and Safari or multi-tab flows matter, go with Playwright. If your developers will own the tests and the app is a straightforward single-page web app, Cypress gets you productive fastest. Either way, start with your five most important user journeys and grow from there.</p>
+<p>You can see a Cypress suite I set up for a booking marketplace on my <a href="https://github.com/QAFarhan/cypress-e2e-booking-tests" target="_blank" rel="noopener">GitHub</a>.</p>
+
+<div class="hire"><h2 style="margin-top:0">Need a QA engineer for your website or app?</h2><p>I'm Farhan Ahmed Khoso, a senior QA engineer and software tester with 11+ years and 300+ projects. Send me your link and launch date on <a href="https://wa.me/923052820035" target="_blank" rel="noopener">WhatsApp</a> or <a href="mailto:farhanahmedkhoso85@hotmail.com?subject=QA%20testing%20enquiry">email</a>, and I'll reply with a short test plan.</p><p><a href="/">← Back to my portfolio</a> · <a href="/blog/">All articles</a></p></div>
+</main>
+<footer>© 2026 Farhan Ahmed Khoso · <a href="/">qafarhan.github.io</a></footer>
+</body>
+</html>
