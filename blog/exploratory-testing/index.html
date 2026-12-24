@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RBTZXSMECD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-RBTZXSMECD');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exploratory Testing: How I Find the Bugs Scripts Miss | Farhan Ahmed Khoso</title>
+<meta name="description" content="What exploratory testing is, why it finds bugs that test cases and automation miss, and the practical techniques a senior QA engineer uses in a time-boxed session.">
+<meta name="author" content="Farhan Ahmed Khoso">
+<link rel="canonical" href="https://qafarhan.github.io/blog/exploratory-testing/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article"><meta property="og:title" content="Exploratory Testing: How I Find the Bugs Scripts Miss | Farhan Ahmed Khoso"><meta property="og:description" content="What exploratory testing is, why it finds bugs that test cases and automation miss, and the practical techniques a senior QA engineer uses in a time-boxed session."><meta property="og:url" content="https://qafarhan.github.io/blog/exploratory-testing/"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://qafarhan.github.io/blog/img/exploratory-testing.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Exploratory Testing: How I Find the Bugs Scripts Miss", "description": "What exploratory testing is, why it finds bugs that test cases and automation miss, and the practical techniques a senior QA engineer uses in a time-boxed session.", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Person", "name": "Farhan Ahmed Khoso", "url": "https://qafarhan.github.io/", "jobTitle": "Senior QA Engineer"}, "publisher": {"@type": "Person", "name": "Farhan Ahmed Khoso", "url": "https://qafarhan.github.io/", "jobTitle": "Senior QA Engineer"}, "mainEntityOfPage": "https://qafarhan.github.io/blog/exploratory-testing/", "image": "https://qafarhan.github.io/blog/img/exploratory-testing.png", "keywords": "exploratory testing, manual testing, bug hunting, QA techniques"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6efe6;--card:#fffaf3;--ink:#2a2420;--soft:#6f655c;--line:rgba(42,36,32,.1);--orange:#ff8a00;--navy:#1f3a7a}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Outfit,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:var(--navy)}header{display:flex;justify-content:space-between;align-items:center;max-width:860px;margin:0 auto;padding:22px 20px}
+.logo{background:var(--ink);color:var(--orange);font-weight:800;border-radius:12px;padding:8px 11px;text-decoration:none}
+.cta{background:var(--orange);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:999px}
+main{max-width:760px;margin:0 auto;padding:20px 20px 80px}.label{display:inline-block;background:var(--navy);color:#fff;font:700 .72rem "Space Mono",monospace;text-transform:uppercase;padding:4px 10px;border-radius:6px}
+h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:14px 0 10px;font-weight:800}h2{font-size:1.5rem;margin:34px 0 10px}h3{margin:22px 0 6px}
+p,li{font-size:1.08rem}p{margin:12px 0}ul,ol{margin:10px 0 10px 24px}li{margin:6px 0}.meta{color:var(--soft)}
+.box{background:var(--card);border-radius:18px;padding:20px 24px;margin:20px 0}pre{background:#1b1e2b;color:#f1efe9;border-radius:14px;padding:18px;overflow-x:auto;font:.92rem/1.6 "Space Mono",monospace;white-space:pre-wrap}
+table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--card);border-radius:14px;overflow:hidden}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#ece1d4}
+.post{background:var(--card);border-radius:20px;padding:24px;margin:18px 0;display:block;text-decoration:none;color:inherit}.post h2{margin:8px 0 6px}.post p{color:var(--soft)}
+.hire{background:var(--ink);color:#fff;border-radius:22px;padding:28px;margin-top:40px}.hire a{color:var(--orange);font-weight:700}
+footer{text-align:center;color:var(--soft);padding:30px}
+.hero{width:100%;height:auto;border-radius:20px;margin:18px 0 6px;display:block}.post{display:grid;grid-template-columns:220px 1fr;gap:20px;align-items:center}.post img{width:100%;border-radius:14px}@media(max-width:640px){.post{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><a class="logo" href="/">QA</a><a class="cta" href="https://wa.me/923052820035" target="_blank" rel="noopener">Hire me</a></header>
+<main>
+<span class="label">Exploratory</span>
+<h1>Exploratory Testing: How I Find the Bugs Scripts Miss</h1>
+<p class="meta">By Farhan Ahmed Khoso · Senior QA Engineer · 23 December 2026 · 5 min read</p>
+<img class="hero" src="/blog/img/exploratory-testing.svg" alt="Exploratory Testing: How I Find the Bugs Scripts Miss illustration" width="1200" height="630">
+<p>When I look back at the most serious bugs I've reported, very few came from a written test case. Most came from exploratory testing: learning the product, asking "what if?", and following my nose when something felt off.</p>
+
+<h2>What exploratory testing is (and isn't)</h2>
+<p>Exploratory testing means designing and running tests at the same time, using what you learn as you go. It isn't random clicking. A good session has a goal, a time limit and notes, so it's structured, just not scripted.</p>
+
+<h2>How I run a session</h2>
+<ol>
+<li><b>Set a charter.</b> One line describing the mission, for example: "Explore checkout with discount codes and different shipping countries to find pricing errors."</li>
+<li><b>Time-box it.</b> 45 to 90 minutes keeps focus high.</li>
+<li><b>Take notes as I go:</b> what I tried, what I noticed, questions for the team and bugs found.</li>
+<li><b>Debrief.</b> Share the bugs, the risks spotted and the areas that need a deeper look.</li>
+</ol>
+
+<h2>Techniques that find bugs</h2>
+<h3>Change the order</h3>
+<p>Apply a coupon, then change the quantity. Edit your profile in one tab while it's open in another. Users rarely follow the order the developer imagined.</p>
+<h3>Go back and forward</h3>
+<p>Use the browser's back button in the middle of a payment, refresh on a confirmation page, double-click submit buttons. Duplicate orders and lost form data hide here.</p>
+<h3>Push the inputs</h3>
+<p>Very long names, emojis, accented characters, spaces at the start, zero, negative numbers and pasted text with formatting. Then look at where that data shows up later: emails, invoices, admin screens.</p>
+<h3>Interrupt it</h3>
+<p>Lose the connection mid-upload, let the session expire, lock the phone during a payment. Real life is full of interruptions.</p>
+<h3>Play different users</h3>
+<p>A first-time visitor, a returning customer, an admin and someone with a slow phone in another country. Each one walks a different path through the same product.</p>
+
+<h2>Where it fits</h2>
+<p>Exploratory testing doesn't replace test cases or automation; it complements them. Scripts check that what you expected still works. Exploration finds what nobody expected. I use it on every new feature before writing test cases, and around every release to catch side effects.</p>
+
+<h2>Make the findings count</h2>
+<p>Because exploratory bugs are often unusual, clear steps matter even more. I record my screen during sessions, so when something strange happens I can replay exactly what I did and turn it into a bug report developers can reproduce.</p>
+
+<div class="hire"><h2 style="margin-top:0">Need a QA engineer for your website or app?</h2><p>I'm Farhan Ahmed Khoso, a senior QA engineer and software tester with 11+ years and 300+ projects. Send me your link and launch date on <a href="https://wa.me/923052820035" target="_blank" rel="noopener">WhatsApp</a> or <a href="mailto:farhanahmedkhoso85@hotmail.com?subject=QA%20testing%20enquiry">email</a>, and I'll reply with a short test plan.</p><p><a href="/">← Back to my portfolio</a> · <a href="/blog/">All articles</a></p></div>
+</main>
+<footer>© 2026 Farhan Ahmed Khoso · <a href="/">qafarhan.github.io</a></footer>
+</body>
+</html>

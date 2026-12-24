@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RBTZXSMECD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-RBTZXSMECD');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cross-Browser Testing Checklist: Chrome, Safari, Firefox and Edge | Farhan Ahmed Khoso</title>
+<meta name="description" content="A practical cross-browser testing checklist for websites and web apps: which browsers and devices to test, what breaks most often, and how to report browser-specific bugs.">
+<meta name="author" content="Farhan Ahmed Khoso">
+<link rel="canonical" href="https://qafarhan.github.io/blog/cross-browser-testing-checklist/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article"><meta property="og:title" content="Cross-Browser Testing Checklist: Chrome, Safari, Firefox and Edge | Farhan Ahmed Khoso"><meta property="og:description" content="A practical cross-browser testing checklist for websites and web apps: which browsers and devices to test, what breaks most often, and how to report browser-specific bugs."><meta property="og:url" content="https://qafarhan.github.io/blog/cross-browser-testing-checklist/"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://qafarhan.github.io/blog/img/cross-browser-testing-checklist.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Cross-Browser Testing Checklist: Chrome, Safari, Firefox and Edge", "description": "A practical cross-browser testing checklist for websites and web apps: which browsers and devices to test, what breaks most often, and how to report browser-specific bugs.", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Person", "name": "Farhan Ahmed Khoso", "url": "https://qafarhan.github.io/", "jobTitle": "Senior QA Engineer"}, "publisher": {"@type": "Person", "name": "Farhan Ahmed Khoso", "url": "https://qafarhan.github.io/", "jobTitle": "Senior QA Engineer"}, "mainEntityOfPage": "https://qafarhan.github.io/blog/cross-browser-testing-checklist/", "image": "https://qafarhan.github.io/blog/img/cross-browser-testing-checklist.png", "keywords": "cross-browser testing, browser compatibility testing, Safari testing, website testing checklist"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6efe6;--card:#fffaf3;--ink:#2a2420;--soft:#6f655c;--line:rgba(42,36,32,.1);--orange:#ff8a00;--navy:#1f3a7a}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Outfit,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:var(--navy)}header{display:flex;justify-content:space-between;align-items:center;max-width:860px;margin:0 auto;padding:22px 20px}
+.logo{background:var(--ink);color:var(--orange);font-weight:800;border-radius:12px;padding:8px 11px;text-decoration:none}
+.cta{background:var(--orange);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:999px}
+main{max-width:760px;margin:0 auto;padding:20px 20px 80px}.label{display:inline-block;background:var(--navy);color:#fff;font:700 .72rem "Space Mono",monospace;text-transform:uppercase;padding:4px 10px;border-radius:6px}
+h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:14px 0 10px;font-weight:800}h2{font-size:1.5rem;margin:34px 0 10px}h3{margin:22px 0 6px}
+p,li{font-size:1.08rem}p{margin:12px 0}ul,ol{margin:10px 0 10px 24px}li{margin:6px 0}.meta{color:var(--soft)}
+.box{background:var(--card);border-radius:18px;padding:20px 24px;margin:20px 0}pre{background:#1b1e2b;color:#f1efe9;border-radius:14px;padding:18px;overflow-x:auto;font:.92rem/1.6 "Space Mono",monospace;white-space:pre-wrap}
+table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--card);border-radius:14px;overflow:hidden}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#ece1d4}
+.post{background:var(--card);border-radius:20px;padding:24px;margin:18px 0;display:block;text-decoration:none;color:inherit}.post h2{margin:8px 0 6px}.post p{color:var(--soft)}
+.hire{background:var(--ink);color:#fff;border-radius:22px;padding:28px;margin-top:40px}.hire a{color:var(--orange);font-weight:700}
+footer{text-align:center;color:var(--soft);padding:30px}
+.hero{width:100%;height:auto;border-radius:20px;margin:18px 0 6px;display:block}.post{display:grid;grid-template-columns:220px 1fr;gap:20px;align-items:center}.post img{width:100%;border-radius:14px}@media(max-width:640px){.post{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><a class="logo" href="/">QA</a><a class="cta" href="https://wa.me/923052820035" target="_blank" rel="noopener">Hire me</a></header>
+<main>
+<span class="label">Web testing</span>
+<h1>Cross-Browser Testing Checklist: Chrome, Safari, Firefox and Edge</h1>
+<p class="meta">By Farhan Ahmed Khoso · Senior QA Engineer · 23 December 2026 · 5 min read</p>
+<img class="hero" src="/blog/img/cross-browser-testing-checklist.svg" alt="Cross-Browser Testing Checklist: Chrome, Safari, Firefox and Edge illustration" width="1200" height="630">
+<p>"It works on my machine" usually means "it works in Chrome on my laptop". Your visitors aren't all on Chrome, and Safari in particular, on both iPhone and Mac, catches a lot of teams out. This is the checklist I run when a client asks me to make sure their site works everywhere.</p>
+
+<h2>Which browsers to test</h2>
+<p>Look at your own analytics first. Google Analytics shows the browsers and devices your real visitors use. Without that data, this covers most audiences:</p>
+<ul>
+<li><b>Desktop:</b> Chrome, Safari (Mac), Firefox and Edge, on their latest versions.</li>
+<li><b>Mobile:</b> Safari on iPhone and Chrome on Android, on at least one small screen.</li>
+<li><b>Tablet:</b> Safari on iPad, if your analytics show tablet traffic.</li>
+</ul>
+<p>Remember that every browser on iPhone uses Safari's engine underneath, so "Chrome on iPhone" behaves much more like Safari than like Chrome on Android.</p>
+
+<h2>What breaks most often</h2>
+<h3>Layout</h3>
+<ul>
+<li>Flexbox and grid gaps, sticky headers and fixed elements behaving differently.</li>
+<li>Text overflowing buttons or cards when the font renders slightly wider.</li>
+<li>Sections that look fine at 1440px but break at 1366px, 1280px or on a 375px-wide phone.</li>
+</ul>
+<h3>Forms</h3>
+<ul>
+<li>Date pickers, dropdowns and file uploads look and behave differently in each browser.</li>
+<li>Autofill filling the wrong fields, or covering your validation messages.</li>
+<li>On iPhone, inputs with a font smaller than 16px make the page zoom in when tapped.</li>
+</ul>
+<h3>Media and interaction</h3>
+<ul>
+<li>Videos that won't autoplay, or need to be muted to play.</li>
+<li>Hover menus that can't be opened on touch screens.</li>
+<li>Pop-ups and new tabs blocked by the browser.</li>
+<li>Smooth scrolling, animations and sliders stuttering on Safari.</li>
+</ul>
+<h3>Core flows</h3>
+<ul>
+<li>Sign-up, login, password reset and checkout on every browser, not only the homepage.</li>
+<li>Payment pop-ups and redirects (PayPal, Stripe, Apple Pay).</li>
+<li>Cookie banners that block buttons, or reappear on every page.</li>
+</ul>
+
+<h2>Tools that help</h2>
+<p>Real devices are best for the phones you care most about. For everything else, cloud device labs like BrowserStack or LambdaTest give you hundreds of browser and device combinations without buying them. Browser developer tools are good for a first pass on screen sizes, but they don't fully reproduce Safari or real touch behaviour.</p>
+
+<h2>Report it so it gets fixed</h2>
+<p>For browser bugs, the most useful line in the report says where it works and where it fails: "Fails on Safari 17 (macOS) and Safari on iPhone 15. Works on Chrome, Firefox and Edge." It tells the developer straight away that it's a Safari-specific issue, which halves their debugging time.</p>
+
+<div class="hire"><h2 style="margin-top:0">Need a QA engineer for your website or app?</h2><p>I'm Farhan Ahmed Khoso, a senior QA engineer and software tester with 11+ years and 300+ projects. Send me your link and launch date on <a href="https://wa.me/923052820035" target="_blank" rel="noopener">WhatsApp</a> or <a href="mailto:farhanahmedkhoso85@hotmail.com?subject=QA%20testing%20enquiry">email</a>, and I'll reply with a short test plan.</p><p><a href="/">← Back to my portfolio</a> · <a href="/blog/">All articles</a></p></div>
+</main>
+<footer>© 2026 Farhan Ahmed Khoso · <a href="/">qafarhan.github.io</a></footer>
+</body>
+</html>
