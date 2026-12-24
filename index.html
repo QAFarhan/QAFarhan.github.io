@@ -248,7 +248,7 @@ footer .up{display:inline-grid;place-items:center;width:46px;height:46px;border-
 .fqs{display:grid;gap:12px;max-width:860px}.fq{background:var(--card);border-radius:18px;padding:18px 22px}.fq summary{cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none}.fq summary::-webkit-details-marker{display:none}.fq summary::after{content:"+";float:right;font-weight:700;color:var(--orange)}.fq[open] summary::after{content:"–"}.fq p{margin-top:10px;color:var(--soft)}
 .css{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.cs{background:var(--card);border-radius:22px;padding:26px;display:flex;flex-direction:column}.cs .tag{font:700 .75rem var(--mono);text-transform:uppercase;letter-spacing:.04em;color:var(--orange)}.cs h3{margin:6px 0 10px;font-size:1.5rem}.cs dt{font-weight:700;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--navy);margin-top:12px}.cs dd{color:var(--soft);margin-top:4px}.cs .more{margin-top:auto;padding-top:18px;font-weight:700;color:var(--orange)}
 .smps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.smp{background:var(--card);border-radius:22px;padding:24px;display:block;transition:transform .25s,box-shadow .25s}.smp:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(42,36,32,.08)}.smp .ic{font-size:1.6rem}.smp h3{margin:10px 0 6px}.smp p{color:var(--soft)}.smp .go{display:inline-block;margin-top:12px;font-weight:700;color:var(--orange)}
-.ways{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.way{background:var(--card);border-radius:22px;padding:26px;border-top:5px solid var(--orange)}.way h3{margin-bottom:6px}.way .price{color:var(--ink);font-size:1.15rem;margin-bottom:8px}.way .price b{color:var(--orange);font-size:1.6rem}.way p{color:var(--soft)}
+.ways{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.way{background:var(--card);border-radius:22px;padding:26px;border-top:5px solid var(--orange)}.way h3{margin-bottom:6px}.way .price{color:var(--ink);font-size:1.15rem;margin-bottom:8px}.way .price b{color:var(--orange);font-size:1.6rem}.way p{color:var(--soft)}
 @media(max-width:900px){.css,.smps,.ways{grid-template-columns:1fr}}
 .hr{display:flex;align-items:center;gap:10px;pointer-events:auto}
 .wa{display:flex;align-items:center;gap:8px;background:rgba(236,225,212,.92);backdrop-filter:blur(10px);color:var(--ink);font-weight:700;font-size:14px;padding:11px 16px;border-radius:999px;box-shadow:0 4px 18px rgba(0,0,0,.06);transition:transform .2s}
@@ -283,6 +283,19 @@ footer .up{display:inline-grid;place-items:center;width:46px;height:46px;border-
 .totop svg{position:absolute;inset:0;transform:rotate(-90deg)}.totop circle{fill:none;stroke-width:4}.totop .trk{stroke:rgba(255,255,255,.15)}.totop .bar{stroke:var(--orange);stroke-dasharray:132;stroke-dashoffset:132;stroke-linecap:round}
 .totop span{font-weight:800;font-size:18px}
 @media (prefers-reduced-motion: reduce){.nm .ln>span,.mq-t{animation:none}.mq-t{flex-wrap:wrap;width:auto;justify-content:center}.prog{display:none}}
+.pk-tabs{display:inline-flex;gap:6px;background:var(--card);padding:6px;border-radius:999px;margin-bottom:22px;flex-wrap:wrap}
+.pk-tab{border:0;background:transparent;font:600 15px var(--font,inherit);padding:10px 20px;border-radius:999px;cursor:pointer;color:var(--ink);transition:background .25s,color .25s}
+.pk-tab.on{background:var(--orange);color:#fff}.pk-tab:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+.pk-panel{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;animation:pkin .45s cubic-bezier(.2,.8,.2,1)}.pk-panel[hidden]{display:none}
+@keyframes pkin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.pk{position:relative;background:var(--card);border-radius:22px;padding:28px 26px;display:flex;flex-direction:column;border:2px solid transparent}
+.pk.rec{border-color:var(--orange);box-shadow:0 16px 36px rgba(255,138,0,.15)}
+.pk-badge{position:absolute;top:-13px;right:22px;background:var(--navy);color:#fff;font:700 .72rem var(--mono);text-transform:uppercase;padding:5px 10px;border-radius:6px}
+.pk-tier{font:700 .78rem var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--orange)}.pk h3{margin:6px 0 4px;font-size:1.3rem}
+.pk-price b{font-size:2.4rem;font-weight:800;color:var(--ink)}.pk ul{list-style:none;margin:12px 0 16px;display:grid;gap:8px}
+.pk li{color:var(--soft);padding-left:24px;position:relative}.pk li::before{content:"✓";position:absolute;left:0;color:var(--green,#25b36b);font-weight:800}
+.pk-days{color:var(--ink);font-weight:600;margin-top:auto;margin-bottom:14px}.pk-btn{text-align:center;justify-content:center}
+@media(max-width:900px){.pk-panel,.ways{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -543,10 +556,28 @@ footer .up{display:inline-grid;place-items:center;width:46px;height:46px;border-
 
 <section class="s" id="ways" style="padding-top:20px">
   <div class="wrap">
-    <div class="sh rv"><span class="label">Hire me</span><h2>Ways to Work Together</h2></div>
+    <div class="sh rv"><span class="label">Hire me</span><h2>Packages &amp; Pricing</h2></div>
+    <div class="pk-tabs rv" role="tablist" aria-label="Package type"><button class="pk-tab on" role="tab" aria-selected="true" aria-controls="pk-web" id="pkt-web" data-k="web">Website & SaaS</button><button class="pk-tab" role="tab" aria-selected="false" aria-controls="pk-app" id="pkt-app" data-k="app">Mobile App</button><button class="pk-tab" role="tab" aria-selected="false" aria-controls="pk-shop" id="pkt-shop" data-k="shop">Shopify Store</button></div>
+    <div class="pk-wrap rv">
+      <div class="pk-panel" role="tabpanel" id="pk-web" aria-labelledby="pkt-web">
+        <div class="pk"><span class="pk-tier">Basic</span><h3>Quick Check</h3><p class="pk-price"><b>$20</b></p><ul><li>Up to 5 key pages or flows</li><li>Tested on 2 browsers</li><li>Clear bug report</li><li>3 min screen recording</li><li>2 revisions</li></ul><p class="pk-days">⏱ Delivery in 2 days</p><a class="btn o pk-btn" href="https://wa.me/923052820035?text=Hi%20Farhan%2C%20I%27m%20interested%20in%20the%20Website%20QA%20Basic%20package%20%28Quick%20Check%2C%20%2420%29." target="_blank" rel="noopener">Order on WhatsApp</a></div>
+        <div class="pk rec"><span class="pk-badge">Recommended</span><span class="pk-tier">Standard</span><h3>Full Test</h3><p class="pk-price"><b>$50</b></p><ul><li>Full website or web app test</li><li>3 browsers + mobile</li><li>UX suggestions</li><li>5 min screen recording</li><li>5 revisions</li></ul><p class="pk-days">⏱ Delivery in 3 days</p><a class="btn o pk-btn" href="https://wa.me/923052820035?text=Hi%20Farhan%2C%20I%27m%20interested%20in%20the%20Website%20QA%20Standard%20package%20%28Full%20Test%2C%20%2450%29." target="_blank" rel="noopener">Order on WhatsApp</a></div>
+        <div class="pk"><span class="pk-tier">Premium</span><h3>Full Test + Test Cases</h3><p class="pk-price"><b>$70</b></p><ul><li>Full test + UX suggestions</li><li>Written test cases</li><li>Retest after your fixes</li><li>10 min screen recording</li><li>Unlimited revisions</li></ul><p class="pk-days">⏱ Delivery in 5 days</p><a class="btn o pk-btn" href="https://wa.me/923052820035?text=Hi%20Farhan%2C%20I%27m%20interested%20in%20the%20Website%20QA%20Premium%20package%20%28Full%20Test%20%2B%20Test%20Cases%2C%20%2470%29." target="_blank" rel="noopener">Order on WhatsApp</a></div>
+      </div>
+      <div class="pk-panel" role="tabpanel" id="pk-app" aria-labelledby="pkt-app" hidden>
+        <div class="pk"><span class="pk-tier">Basic</span><h3>Quick Smoke Test</h3><p class="pk-price"><b>$30</b></p><ul><li>Core flows: sign-up, login, main feature</li><li>1 iPhone + 1 Android phone</li><li>Up to 5 screens</li><li>3 min screen recording</li><li>1 revision</li></ul><p class="pk-days">⏱ Delivery in 1 day</p><a class="btn o pk-btn" href="https://wa.me/923052820035?text=Hi%20Farhan%2C%20I%27m%20interested%20in%20the%20Mobile%20App%20QA%20Basic%20package%20%28Quick%20Smoke%20Test%2C%20%2430%29." target="_blank" rel="noopener">Order on WhatsApp</a></div>
+        <div class="pk rec"><span class="pk-badge">Recommended</span><span class="pk-tier">Standard</span><h3>Full App Test</h3><p class="pk-price"><b>$70</b></p><ul><li>All main screens on 4 devices</li><li>UI checks across screen sizes, OS and dark mode</li><li>Up to 10 screens</li><li>5 min screen recording</li><li>2 revisions</li></ul><p class="pk-days">⏱ Delivery in 3 days</p><a class="btn o pk-btn" href="https://wa.me/923052820035?text=Hi%20Farhan%2C%20I%27m%20interested%20in%20the%20Mobile%20App%20QA%20Standard%20package%20%28Full%20App%20Test%2C%20%2470%29." target="_blank" rel="noopener">Order on WhatsApp</a></div>
+        <div class="pk"><span class="pk-tier">Premium</span><h3>Release-Ready QA</h3><p class="pk-price"><b>$150</b></p><ul><li>Full app + edge cases</li><li>Written test cases, all devices</li><li>Retest after your fixes</li><li>Up to 20 screens · 10 min recording</li><li>3 revisions</li></ul><p class="pk-days">⏱ Delivery in 5 days</p><a class="btn o pk-btn" href="https://wa.me/923052820035?text=Hi%20Farhan%2C%20I%27m%20interested%20in%20the%20Mobile%20App%20QA%20Premium%20package%20%28Release-Ready%20QA%2C%20%24150%29." target="_blank" rel="noopener">Order on WhatsApp</a></div>
+      </div>
+      <div class="pk-panel" role="tabpanel" id="pk-shop" aria-labelledby="pkt-shop" hidden>
+        <div class="pk"><span class="pk-tier">Basic</span><h3>Quick Store Check</h3><p class="pk-price"><b>$50</b></p><ul><li>Smoke test of up to 5 key pages</li><li>Cart and checkout</li><li>Bug summary</li><li>3 min screen recording</li><li>1 revision</li></ul><p class="pk-days">⏱ Delivery in 2 days</p><a class="btn o pk-btn" href="https://wa.me/923052820035?text=Hi%20Farhan%2C%20I%27m%20interested%20in%20the%20Shopify%20Store%20QA%20Basic%20package%20%28Quick%20Store%20Check%2C%20%2450%29." target="_blank" rel="noopener">Order on WhatsApp</a></div>
+        <div class="pk rec"><span class="pk-badge">Recommended</span><span class="pk-tier">Standard</span><h3>Full Store Test</h3><p class="pk-price"><b>$120</b></p><ul><li>Up to 10 pages</li><li>3 browsers + mobile</li><li>Screenshots and videos</li><li>5 min screen recording</li><li>2 revisions</li></ul><p class="pk-days">⏱ Delivery in 3 days</p><a class="btn o pk-btn" href="https://wa.me/923052820035?text=Hi%20Farhan%2C%20I%27m%20interested%20in%20the%20Shopify%20Store%20QA%20Standard%20package%20%28Full%20Store%20Test%2C%20%24120%29." target="_blank" rel="noopener">Order on WhatsApp</a></div>
+        <div class="pk"><span class="pk-tier">Premium</span><h3>Launch-Ready QA</h3><p class="pk-price"><b>$250</b></p><ul><li>Up to 50 pages, all browsers and devices</li><li>UX suggestions</li><li>Retest after your fixes</li><li>10 min screen recording</li><li>3 revisions</li></ul><p class="pk-days">⏱ Delivery in 5 days</p><a class="btn o pk-btn" href="https://wa.me/923052820035?text=Hi%20Farhan%2C%20I%27m%20interested%20in%20the%20Shopify%20Store%20QA%20Premium%20package%20%28Launch-Ready%20QA%2C%20%24250%29." target="_blank" rel="noopener">Order on WhatsApp</a></div>
+      </div>
+    </div>
+    <h3 class="rv" style="margin:44px 0 16px;font-size:1.4rem">Other ways to work</h3>
     <div class="ways">
       <div class="way rv"><h3>Hourly testing</h3><p class="price"><b>$10–15</b> / hour</p><p>Flexible hours for regression, release checks or extra hands before a deadline. Track my time on Upwork or a shared sheet.</p></div>
-      <div class="way rv"><h3>Fixed-price QA audit</h3><p class="price"><b>Quoted per project</b></p><p>One full pass of your website or app with a bug report and a short summary of the biggest risks. Clear scope and price up front.</p></div>
       <div class="way rv"><h3>Monthly QA partner</h3><p class="price"><b>Quoted per month</b></p><p>Ongoing testing for every release, with test cases, regression lists and bug tracking in your tools (Jira, Asana, Notion).</p></div>
     </div>
     <p class="rv" style="margin-top:22px;color:var(--soft)">Why $10–15 an hour? You get a senior tester with 11+ years and 300+ projects behind him, at a rate that suits startup budgets. The rate depends on the work: simple website checks sit at the lower end, and mobile apps on real devices, UAT or automation at the higher end. Tell me what you need tested and I'll send a quote within a day. Happy to sign an NDA.</p>
@@ -728,7 +759,7 @@ footer .up{display:inline-grid;place-items:center;width:46px;height:46px;border-
     el.textContent='0'+suf;requestAnimationFrame(step)})},{threshold:.6}); cs.forEach(function(c){co.observe(c)});}
   if(!fine)return;
   // tilt + spotlight
-  [].slice.call(document.querySelectorAll('.sc,.cs,.smp,.way,.bp,.job')).forEach(function(c){c.classList.add('tilt');
+  [].slice.call(document.querySelectorAll('.sc,.cs,.smp,.way,.bp,.job,.pk')).forEach(function(c){c.classList.add('tilt');
     c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
       c.style.setProperty('--mx',(x*100)+'%');c.style.setProperty('--my',(y*100)+'%');
       c.style.transition='transform .08s';c.style.transform='perspective(900px) rotateX('+((.5-y)*7)+'deg) rotateY('+((x-.5)*7)+'deg) translateY(-4px)'});
@@ -738,6 +769,11 @@ footer .up{display:inline-grid;place-items:center;width:46px;height:46px;border-
     b.addEventListener('mousemove',function(e){var r=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.25)+'px,'+((e.clientY-r.top-r.height/2)*.35)+'px)'});
     b.addEventListener('mouseleave',function(){b.style.transform=''})});
 })();
+</script>
+<script>
+(function(){var tabs=[].slice.call(document.querySelectorAll('.pk-tab'));
+tabs.forEach(function(t,i){t.addEventListener('click',function(){sel(i)});t.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();var n=(i+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length;sel(n);tabs[n].focus()}})});
+function sel(i){tabs.forEach(function(t,j){var on=j===i;t.classList.toggle('on',on);t.setAttribute('aria-selected',on);document.getElementById('pk-'+t.dataset.k).hidden=!on})}})();
 </script>
 </body>
 </html>
