@@ -728,7 +728,7 @@ footer .up{display:inline-grid;place-items:center;width:46px;height:46px;border-
     el.textContent='0'+suf;requestAnimationFrame(step)})},{threshold:.6}); cs.forEach(function(c){co.observe(c)});}
   if(!fine)return;
   // tilt + spotlight
-  [].slice.call(document.querySelectorAll('.sc,.cs,.smp,.way,.bp,.job,.hcard')).forEach(function(c){c.classList.add('tilt');
+  [].slice.call(document.querySelectorAll('.sc,.cs,.smp,.way,.bp,.job')).forEach(function(c){c.classList.add('tilt');
     c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
       c.style.setProperty('--mx',(x*100)+'%');c.style.setProperty('--my',(y*100)+'%');
       c.style.transition='transform .08s';c.style.transform='perspective(900px) rotateX('+((.5-y)*7)+'deg) rotateY('+((x-.5)*7)+'deg) translateY(-4px)'});
