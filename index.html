@@ -328,6 +328,8 @@ a.src{text-decoration:none;transition:background .2s,color .2s}a.src:hover{backg
 [data-theme=dark] .job .when,[data-theme=dark] .cs dt{color:#8fb0ff}
 [data-theme=dark] .newp .tile{border-color:rgba(255,255,255,.25)}
 [data-theme=dark] .mq{box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.pj .tile.ph::before{content:"";position:absolute;inset:0;background:var(--img) center/cover;opacity:.32;mix-blend-mode:luminosity;transition:opacity .3s,transform .5s}.pj:hover .tile.ph::before{opacity:.45;transform:scale(1.05)}.pj .tile.ph>*{position:relative;z-index:1}.pj .tile.ph .star,.pj .tile.ph .go{position:absolute}
+.cs-img{width:calc(100% + 52px);margin:-26px -26px 18px;aspect-ratio:16/9;object-fit:cover;border-radius:22px 22px 0 0;display:block;height:auto}
 </style>
 </head>
 <body>
@@ -544,24 +546,24 @@ a.src{text-decoration:none;transition:background .2s,color .2s}a.src:hover{backg
     <div class="sh rv"><span class="label">Selected work</span><h2>Projects, Case Studies &amp; Samples</h2></div>
     <div class="wk-tabs rv" role="tablist" aria-label="Work type"><button class="wk-tab on" role="tab" aria-selected="true" data-p="projects">Projects</button><button class="wk-tab" role="tab" aria-selected="false" data-p="case-studies">Case studies</button><button class="wk-tab" role="tab" aria-selected="false" data-p="samples">Work samples</button></div>
     <div class="wk-panel" id="projects" role="tabpanel"><div class="grid">
-      <div class="pj rv"><div class="tile t1"><b>Events in<br>Minutes</b><span class="go">→</span></div><h3>Events in Minutes</h3><p>Event marketplace · two years of regression, smoke and automated testing</p></div>
-      <div class="pj rv"><div class="tile t2"><span class="star">★ 5.0</span><b>Elementor<br>QA Lead</b><span class="go">→</span></div><h3>WordPress Elementor QA</h3><p>QA lead for a dev team · Freelancer.com</p></div>
-      <div class="pj rv"><div class="tile t3"><span class="star">★ 5.0</span><b>Web CRM</b><span class="go">→</span></div><h3>Web CRM Manual QA</h3><p>Workflows, forms and data handling · Freelancer.com</p></div>
-      <div class="pj rv"><div class="tile t4"><span class="star">★ 5.0</span><b>Figma ↔<br>Website</b><span class="go">→</span></div><h3>Design QA Alignment</h3><p>Live site vs Figma, pixel by pixel · Upwork</p></div>
-      <div class="pj rv"><div class="tile t5"><b>FreeGuides</b><span class="go">→</span></div><h3>FreeGuides iOS &amp; Android</h3><p>Travel guide apps · functional &amp; usability testing</p></div>
-      <div class="pj rv"><div class="tile t6"><b>fnMotivation</b><span class="go">→</span></div><h3>fnMotivation Web &amp; Android</h3><p>Website and Android app · cross-device testing</p></div>
-      <div class="pj rv"><div class="tile t7"><span class="star">★ 5.0</span><b>MetaGaia</b><span class="go">→</span></div><h3>MetaGaia</h3><p>Unreleased metaverse &amp; NFT platform · Upwork</p></div>
-      <div class="pj rv"><div class="tile t8"><b>Service ERP ·<br>School site</b><span class="go">→</span></div><h3>ERP, school site &amp; more</h3><p>Service ERP, school website, techiate, Bourbonupc, Assist and an AI photo app</p></div>
+      <div class="pj rv"><div class="tile t1 ph" style="--img:url('https://images.pexels.com/photos/7495291/pexels-photo-7495291.jpeg?auto=compress&cs=tinysrgb&w=700')"><b>Events in<br>Minutes</b><span class="go">→</span></div><h3>Events in Minutes</h3><p>Event marketplace · two years of regression, smoke and automated testing</p></div>
+      <div class="pj rv"><div class="tile t2 ph" style="--img:url('https://images.pexels.com/photos/12902862/pexels-photo-12902862.jpeg?auto=compress&cs=tinysrgb&w=700')"><span class="star">★ 5.0</span><b>Elementor<br>QA Lead</b><span class="go">→</span></div><h3>WordPress Elementor QA</h3><p>QA lead for a dev team · Freelancer.com</p></div>
+      <div class="pj rv"><div class="tile t3 ph" style="--img:url('https://images.pexels.com/photos/12899149/pexels-photo-12899149.jpeg?auto=compress&cs=tinysrgb&w=700')"><span class="star">★ 5.0</span><b>Web CRM</b><span class="go">→</span></div><h3>Web CRM Manual QA</h3><p>Workflows, forms and data handling · Freelancer.com</p></div>
+      <div class="pj rv"><div class="tile t4 ph" style="--img:url('https://images.pexels.com/photos/36598855/pexels-photo-36598855.jpeg?auto=compress&cs=tinysrgb&w=700')"><span class="star">★ 5.0</span><b>Figma ↔<br>Website</b><span class="go">→</span></div><h3>Design QA Alignment</h3><p>Live site vs Figma, pixel by pixel · Upwork</p></div>
+      <div class="pj rv"><div class="tile t5 ph" style="--img:url('https://images.pexels.com/photos/6945640/pexels-photo-6945640.jpeg?auto=compress&cs=tinysrgb&w=700')"><b>FreeGuides</b><span class="go">→</span></div><h3>FreeGuides iOS &amp; Android</h3><p>Travel guide apps · functional &amp; usability testing</p></div>
+      <div class="pj rv"><div class="tile t6 ph" style="--img:url('https://images.pexels.com/photos/969462/pexels-photo-969462.jpeg?auto=compress&cs=tinysrgb&w=700')"><b>fnMotivation</b><span class="go">→</span></div><h3>fnMotivation Web &amp; Android</h3><p>Website and Android app · cross-device testing</p></div>
+      <div class="pj rv"><div class="tile t7 ph" style="--img:url('https://images.pexels.com/photos/5380664/pexels-photo-5380664.jpeg?auto=compress&cs=tinysrgb&w=700')"><span class="star">★ 5.0</span><b>MetaGaia</b><span class="go">→</span></div><h3>MetaGaia</h3><p>Unreleased metaverse &amp; NFT platform · Upwork</p></div>
+      <div class="pj rv"><div class="tile t8 ph" style="--img:url('https://images.pexels.com/photos/1181370/pexels-photo-1181370.jpeg?auto=compress&cs=tinysrgb&w=700')"><b>Service ERP ·<br>School site</b><span class="go">→</span></div><h3>ERP, school site &amp; more</h3><p>Service ERP, school website, techiate, Bourbonupc, Assist and an AI photo app</p></div>
       <a class="pj newp rv" href="https://wa.me/923052820035" target="_blank" rel="noopener"><div class="tile">+</div><h3>Your project next</h3><p>Send me your app or store link</p></a>
     </div></div>
     <div class="wk-panel" id="case-studies" role="tabpanel" hidden><div class="css">
-      <article class="cs rv"><span class="tag">Community web app</span><h3>Techiat</h3>
+      <article class="cs rv"><img class="cs-img" src="https://images.pexels.com/photos/12903168/pexels-photo-12903168.jpeg?auto=compress&cs=tinysrgb&w=700" alt="" width="700" height="394" loading="lazy"><span class="tag">Community web app</span><h3>Techiat</h3>
         <dl><dt>Context</dt><dd>Full manual QA pass before release, covering sign-up, login, profiles, posts, feeds and community pages across desktop and mobile browsers.</dd><dt>What I did</dt><dd>Functional, UI/UX, cross-browser and responsive testing against a written checklist.</dd><dt>Result</dt><dd>69 bugs reported with steps, actual vs expected and evidence, plus a pass/fail checklist delivered as a QA report.</dd></dl>
         <a class="more" href="https://github.com/QAFarhan/qa-portfolio/blob/main/techiat/Techiat%20QA%20Report.pdf" target="_blank" rel="noopener">See the real report →</a></article>
-      <article class="cs rv"><span class="tag">Web app + iOS app</span><h3>fnMotivation</h3>
+      <article class="cs rv"><img class="cs-img" src="https://images.pexels.com/photos/36496927/pexels-photo-36496927.jpeg?auto=compress&cs=tinysrgb&w=700" alt="" width="700" height="394" loading="lazy"><span class="tag">Web app + iOS app</span><h3>fnMotivation</h3>
         <dl><dt>Context</dt><dd>A motivation platform launching on the web and iOS that needed both platforms checked against the same user journeys.</dd><dt>What I did</dt><dd>Built a web checklist and an iOS checklist, then tested onboarding and core flows on real devices and documented the user flows.</dd><dt>Result</dt><dd>152 web checks run, 98 bugs reported (62 web, 36 iOS), and user-flow and onboarding-flow documents for the team.</dd></dl>
         <a class="more" href="https://github.com/QAFarhan/qa-portfolio/tree/main/fnmotivation" target="_blank" rel="noopener">See the real report →</a></article>
-      <article class="cs rv"><span class="tag">iOS travel guide app</span><h3>FreeGuides</h3>
+      <article class="cs rv"><img class="cs-img" src="https://images.pexels.com/photos/270283/pexels-photo-270283.jpeg?auto=compress&cs=tinysrgb&w=700" alt="" width="700" height="394" loading="lazy"><span class="tag">iOS travel guide app</span><h3>FreeGuides</h3>
         <dl><dt>Context</dt><dd>A travel guide app that needed functional and usability testing of its iOS build.</dd><dt>What I did</dt><dd>Exploratory, functional and UI testing on iPhone: onboarding, sign-up and login, navigation and in-app screens.</dd><dt>Result</dt><dd>42 iOS bugs reported in a structured sheet with steps, actual vs expected and screenshots, also delivered as a PDF.</dd></dl>
         <a class="more" href="https://github.com/QAFarhan/qa-portfolio/tree/main/freeguides" target="_blank" rel="noopener">See the real report →</a></article>
     </div></div>
@@ -657,9 +659,9 @@ a.src{text-decoration:none;transition:background .2s,color .2s}a.src:hover{backg
   <div class="wrap">
     <div class="sh rv"><span class="label">Blog</span><h2>From the QA Blog</h2></div>
     <div class="bps">
-      <a class="bp rv" href="blog/api-testing-with-postman/"><img src="blog/img/api-testing-with-postman.svg" alt="" width="1200" height="630" loading="lazy"><span class="tag">API testing</span><h3>API Testing with Postman: A Beginner-Friendly Guide for Web Apps</h3></a>
-      <a class="bp rv" href="blog/how-to-write-test-cases/"><img src="blog/img/how-to-write-test-cases.svg" alt="" width="1200" height="630" loading="lazy"><span class="tag">Test design</span><h3>How to Write Test Cases: A Simple Template with Real Examples</h3></a>
-      <a class="bp rv" href="blog/payment-and-checkout-testing/"><img src="blog/img/payment-and-checkout-testing.svg" alt="" width="1200" height="630" loading="lazy"><span class="tag">E-commerce</span><h3>Payment and Checkout Testing: Stripe, PayPal and Test Cards</h3></a>
+      <a class="bp rv" href="blog/api-testing-with-postman/"><img src="https://images.pexels.com/photos/34803988/pexels-photo-34803988.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" width="1200" height="630" loading="lazy" style="object-fit:cover;aspect-ratio:1200/630;height:auto"><span class="tag">API testing</span><h3>API Testing with Postman: A Beginner-Friendly Guide for Web Apps</h3></a>
+      <a class="bp rv" href="blog/how-to-write-test-cases/"><img src="https://images.pexels.com/photos/35719566/pexels-photo-35719566.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" width="1200" height="630" loading="lazy" style="object-fit:cover;aspect-ratio:1200/630;height:auto"><span class="tag">Test design</span><h3>How to Write Test Cases: A Simple Template with Real Examples</h3></a>
+      <a class="bp rv" href="blog/payment-and-checkout-testing/"><img src="https://images.pexels.com/photos/8938663/pexels-photo-8938663.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" width="1200" height="630" loading="lazy" style="object-fit:cover;aspect-ratio:1200/630;height:auto"><span class="tag">E-commerce</span><h3>Payment and Checkout Testing: Stripe, PayPal and Test Cards</h3></a>
     </div>
     <a class="btn g rv" style="margin-top:22px" href="blog/">Read all 20 articles →</a>
   </div>
