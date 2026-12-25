@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RBTZXSMECD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-RBTZXSMECD');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>API Testing with Postman: A Beginner-Friendly Guide for Web Apps | Farhan Ahmed Khoso</title>
+<meta name="description" content="How to start API testing with Postman: what to check on every endpoint, status codes, negative tests, auth, and how to turn requests into a repeatable collection.">
+<meta name="author" content="Farhan Ahmed Khoso">
+<link rel="canonical" href="https://qafarhan.github.io/blog/api-testing-with-postman/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article"><meta property="og:title" content="API Testing with Postman: A Beginner-Friendly Guide for Web Apps | Farhan Ahmed Khoso"><meta property="og:description" content="How to start API testing with Postman: what to check on every endpoint, status codes, negative tests, auth, and how to turn requests into a repeatable collection."><meta property="og:url" content="https://qafarhan.github.io/blog/api-testing-with-postman/"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://qafarhan.github.io/blog/img/api-testing-with-postman.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "API Testing with Postman: A Beginner-Friendly Guide for Web Apps", "description": "How to start API testing with Postman: what to check on every endpoint, status codes, negative tests, auth, and how to turn requests into a repeatable collection.", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "author": {"@type": "Person", "name": "Farhan Ahmed Khoso", "url": "https://qafarhan.github.io/", "jobTitle": "Senior QA Engineer"}, "publisher": {"@type": "Person", "name": "Farhan Ahmed Khoso", "url": "https://qafarhan.github.io/", "jobTitle": "Senior QA Engineer"}, "mainEntityOfPage": "https://qafarhan.github.io/blog/api-testing-with-postman/", "image": "https://qafarhan.github.io/blog/img/api-testing-with-postman.png", "keywords": "API testing, Postman, REST API testing, backend testing, QA engineer"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6efe6;--card:#fffaf3;--ink:#2a2420;--soft:#6f655c;--line:rgba(42,36,32,.1);--orange:#ff8a00;--navy:#1f3a7a}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Outfit,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:var(--navy)}header{display:flex;justify-content:space-between;align-items:center;max-width:860px;margin:0 auto;padding:22px 20px}
+.logo{background:var(--ink);color:var(--orange);font-weight:800;border-radius:12px;padding:8px 11px;text-decoration:none}
+.cta{background:var(--orange);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:999px}
+main{max-width:760px;margin:0 auto;padding:20px 20px 80px}.label{display:inline-block;background:var(--navy);color:#fff;font:700 .72rem "Space Mono",monospace;text-transform:uppercase;padding:4px 10px;border-radius:6px}
+h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:14px 0 10px;font-weight:800}h2{font-size:1.5rem;margin:34px 0 10px}h3{margin:22px 0 6px}
+p,li{font-size:1.08rem}p{margin:12px 0}ul,ol{margin:10px 0 10px 24px}li{margin:6px 0}.meta{color:var(--soft)}
+.box{background:var(--card);border-radius:18px;padding:20px 24px;margin:20px 0}pre{background:#1b1e2b;color:#f1efe9;border-radius:14px;padding:18px;overflow-x:auto;font:.92rem/1.6 "Space Mono",monospace;white-space:pre-wrap}
+table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--card);border-radius:14px;overflow:hidden}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#ece1d4}
+.post{background:var(--card);border-radius:20px;padding:24px;margin:18px 0;display:block;text-decoration:none;color:inherit}.post h2{margin:8px 0 6px}.post p{color:var(--soft)}
+.hire{background:var(--ink);color:#fff;border-radius:22px;padding:28px;margin-top:40px}.hire a{color:var(--orange);font-weight:700}
+footer{text-align:center;color:var(--soft);padding:30px}
+.hero{width:100%;height:auto;border-radius:20px;margin:18px 0 6px;display:block}.post{display:grid;grid-template-columns:220px 1fr;gap:20px;align-items:center}.post img{width:100%;border-radius:14px}@media(max-width:640px){.post{grid-template-columns:1fr}}
+.cmts{margin-top:48px;padding-top:28px;border-top:1px solid #e6e1d8}</style>
+</head>
+<body>
+<header><a class="logo" href="/">QA</a><a class="cta" href="https://wa.me/923052820035" target="_blank" rel="noopener">Hire me</a></header>
+<main>
+<span class="label">API testing</span>
+<h1>API Testing with Postman: A Beginner-Friendly Guide for Web Apps</h1>
+<p class="meta">By Farhan Ahmed Khoso · Senior QA Engineer · 25 December 2026 · 6 min read</p>
+<img class="hero" src="/blog/img/api-testing-with-postman.svg" alt="API Testing with Postman: A Beginner-Friendly Guide for Web Apps illustration" width="1200" height="630">
+<p>Most bugs users see on a website start in the API behind it: a field that saves as empty, an order total calculated wrong, a page that loads someone else's data. Testing the API directly finds these faster than clicking through the interface, and Postman is the easiest place to start.</p>
+
+<h2>What an API test checks</h2>
+<p>Every request you send has four things worth checking in the response:</p>
+<ul>
+<li><b>Status code:</b> 200 or 201 when it works, 400 for bad input, 401 when you're not logged in, 403 when you're not allowed, 404 when it doesn't exist. A 500 is always a bug.</li>
+<li><b>Body:</b> the right fields, the right data types, and values that match what you sent.</li>
+<li><b>Headers:</b> content type, caching and security headers.</li>
+<li><b>Time:</b> a simple endpoint that takes several seconds is worth reporting.</li>
+</ul>
+
+<h2>Start with the happy path</h2>
+<p>Ask the developers for the API docs (often Swagger or a shared Postman collection). Create a request for each main endpoint, such as sign-up, login, list products, create an order, and confirm each works with valid data. Save the login token in a Postman environment variable so every later request uses it automatically.</p>
+
+<h2>Then try to break it</h2>
+<p>This is where most API bugs are hiding:</p>
+<ul>
+<li>Leave required fields out, send them empty, or send the wrong type (text where a number is expected).</li>
+<li>Send very long strings, special characters, emojis and negative numbers.</li>
+<li>Call endpoints without a token, with an expired token, and with another user's token.</li>
+<li>Change an ID in the URL to another user's order or profile. If you can see it, that's a serious security bug.</li>
+<li>Send the same request twice quickly. Do you get two orders or two charges?</li>
+</ul>
+
+<h2>Add simple checks in Postman</h2>
+<p>In the Tests (or Scripts) tab you can add a few lines that check the response every time the request runs:</p>
+<div class="box"><code>pm.test("Status is 201", () =&gt; pm.response.to.have.status(201));<br>pm.test("Has order id", () =&gt; pm.expect(pm.response.json().id).to.exist);</code></div>
+<p>Put your requests in a collection and run it with the Collection Runner (or Newman on the command line) before each release. You now have a small regression suite for the backend.</p>
+
+<h2>Reporting API bugs</h2>
+<p>Include the endpoint, method, request body, response status and body, and the environment. Developers can paste your request straight into their own tools, which makes API bugs some of the fastest to fix.</p>
+
+<div class="hire"><h2 style="margin-top:0">Need a QA engineer for your website or app?</h2><p>I'm Farhan Ahmed Khoso, a senior QA engineer and software tester with 11+ years and 300+ projects. Send me your link and launch date on <a href="https://wa.me/923052820035" target="_blank" rel="noopener">WhatsApp</a> or <a href="mailto:farhanahmedkhoso85@hotmail.com?subject=QA%20testing%20enquiry">email</a>, and I'll reply with a short test plan.</p><p><a href="/">← Back to my portfolio</a> · <a href="/blog/">All articles</a></p></div>
+<section class="cmts" id="comments">
+<h2>Was this helpful?</h2>
+<p style="color:#5b6478;margin-top:-6px">Tap 👍 or 👎 to rate this article, or leave a comment or question below. Sign in with GitHub to take part.</p>
+<script src="https://giscus.app/client.js" data-repo="QAFarhan/QAFarhan.github.io" data-repo-id="R_kgDOWH4GVA" data-category="Announcements" data-category-id="DIC_kwDOWH4GVM4DOSVy" data-mapping="pathname" data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="en" data-loading="lazy" crossorigin="anonymous" async></script>
+</section>
+
+</main>
+<footer>© 2026 Farhan Ahmed Khoso · <a href="/">qafarhan.github.io</a></footer>
+</body>
+</html>
