@@ -319,6 +319,7 @@ a.src{text-decoration:none;transition:background .2s,color .2s}a.src:hover{backg
 [data-theme=dark] .pill a{color:var(--ink)}[data-theme=dark] .sc .ic{filter:saturate(.9) brightness(.95)}
 [data-theme=dark] .scene svg{filter:brightness(.92)}[data-theme=dark] .chip{background:var(--bg2)}
 @media(max-width:640px){.wk-tabs,.pk-tabs{display:flex;width:100%;flex-wrap:nowrap;gap:4px;padding:5px}.wk-tab,.pk-tab{flex:1 1 0;min-width:0;padding:10px 6px;font-size:13.5px;white-space:nowrap;text-align:center}}
+.cal-m{display:none;text-align:center;padding:34px 24px}.cal-m svg{width:48px;height:48px;color:var(--orange);margin-bottom:10px}.cal-m h3{font-size:1.3rem}.cal-m p{color:var(--soft);margin:6px 0 20px}.cal-m .btn{display:flex;justify-content:center;margin-top:10px}@media(max-width:640px){.calendly-inline-widget{display:none}.cal-m{display:block}}
 </style>
 </head>
 <body>
@@ -660,6 +661,7 @@ a.src{text-decoration:none;transition:background .2s,color .2s}a.src:hover{backg
   <div class="wrap">
     <div class="sh rv"><span class="label">Book a call</span><h2>Pick a time that suits you</h2><p style="color:var(--soft);max-width:640px;margin:10px 0 0">A free 30-minute Google Meet call. Tell me about your website or app and launch date, and I'll suggest a short test plan, timeline and quote. Times show in your own time zone.</p></div>
     <div class="cal rv"><div class="calendly-inline-widget" data-url="https://calendly.com/farhanahmedkhoso85/30min?hide_gdpr_banner=1&amp;primary_color=ff8a00" style="min-width:320px;height:700px"></div>
+    <div class="cal-m"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18M8 14h2M14 14h2M8 17h2"/></svg><h3>30-minute call · Google Meet</h3><p>Free. Pick any open slot in your own time zone.</p><a class="btn o" href="https://calendly.com/farhanahmedkhoso85/30min" target="_blank" rel="noopener">See available times →</a><a class="btn g" href="https://wa.me/923052820035" target="_blank" rel="noopener">Or message me on WhatsApp</a></div>
     <noscript><a href="https://calendly.com/farhanahmedkhoso85/30min">Open my booking page</a></noscript></div>
   </div>
 </section>
@@ -799,7 +801,7 @@ tabs.forEach(function(t,i){t.addEventListener('click',function(){sel(i)});t.addE
 function sel(i){tabs.forEach(function(t,j){var on=j===i;t.classList.toggle('on',on);t.setAttribute('aria-selected',on);document.getElementById('pk-'+t.dataset.k).hidden=!on})}})();
 </script>
 <script>
-(function(){var c=document.querySelector('.calendly-inline-widget');if(!c)return;var done=false;function load(){if(done)return;done=true;var s=document.createElement('script');s.src='https://assets.calendly.com/assets/external/widget.js';s.async=true;document.body.appendChild(s)}
+(function(){var c=document.querySelector('.calendly-inline-widget');if(!c||matchMedia('(max-width:640px)').matches)return;var done=false;function load(){if(done)return;done=true;var s=document.createElement('script');s.src='https://assets.calendly.com/assets/external/widget.js';s.async=true;document.body.appendChild(s)}
 if('IntersectionObserver'in window){new IntersectionObserver(function(e,o){if(e[0].isIntersecting){load();o.disconnect()}},{rootMargin:'600px'}).observe(c)}else load()})();
 </script>
 <script>
