@@ -72,7 +72,7 @@ img{display:block;max-width:100%}
 .cta:hover{transform:translateY(-2px)}
 
 /* hero */
-.hero{min-height:100svh;display:grid;grid-template-columns:1fr 1.15fr;align-items:center;gap:20px;width:var(--w);margin:0 auto;padding:110px 0 60px;position:relative}
+.hero{min-height:100svh;display:grid;grid-template-columns:1fr 1.15fr;align-items:center;gap:20px;width:var(--w);margin:0 auto;padding:110px 0 30px;position:relative}
 .hero h1{font-size:clamp(52px,7.4vw,108px);font-weight:800;line-height:.95;letter-spacing:-.03em}
 .label{display:inline-block;background:var(--navy);color:#fff;font-weight:800;text-transform:uppercase;letter-spacing:.04em;padding:6px 14px;transform:rotate(-4deg);box-shadow:0 4px 0 rgba(0,0,0,.12);font-size:clamp(16px,1.8vw,24px)}
 .hero .label{margin:14px 0 0 clamp(40px,8vw,130px)}
@@ -97,7 +97,7 @@ img{display:block;max-width:100%}
 @keyframes wheel{to{transform:translate(-50%,9px);opacity:0}}
 
 /* about — navy panel */
-.panel{background:radial-gradient(120% 90% at 50% 100%,#1660c9 0%,var(--deep) 45%,var(--deep2) 100%);color:#e8f3ff;border-radius:var(--r);margin:0 clamp(8px,1.4vw,18px);padding:110px 0 120px;position:relative;overflow:hidden}
+.panel{background:radial-gradient(120% 90% at 50% 100%,#1660c9 0%,var(--deep) 45%,var(--deep2) 100%);color:#e8f3ff;border-radius:var(--r);margin:0 clamp(8px,1.4vw,18px);padding:clamp(56px,7vw,90px) 0;position:relative;overflow:hidden}
 .panel::before{content:"";position:absolute;left:-20%;right:-20%;bottom:-10%;height:70%;background-image:linear-gradient(rgba(89,200,255,.22) 1px,transparent 1px),linear-gradient(90deg,rgba(89,200,255,.22) 1px,transparent 1px);background-size:64px 64px;transform:perspective(600px) rotateX(62deg);transform-origin:50% 100%;-webkit-mask:linear-gradient(transparent,#000 60%);mask:linear-gradient(transparent,#000 60%)}
 .about{position:relative;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:clamp(18px,3vw,48px)}
 .holo{position:relative;width:clamp(220px,26vw,320px);margin:0 auto}
@@ -119,8 +119,8 @@ img{display:block;max-width:100%}
 .panel-head h2{font-size:clamp(38px,5vw,68px);font-weight:800;color:#fff;letter-spacing:-.02em;line-height:1}
 
 /* sections */
-section.s{padding:110px 0}
-.sh{margin-bottom:46px}
+section.s{padding:clamp(28px,3.6vw,50px) 0}
+.sh{margin-bottom:clamp(20px,2.6vw,32px)}
 .sh .label{font-size:14px;padding:4px 10px;margin-bottom:4px}
 .sh h2{font-size:clamp(40px,5.6vw,76px);font-weight:800;letter-spacing:-.025em;line-height:1}
 .sh p{color:var(--soft);font-size:18px;max-width:640px;margin-top:14px}
@@ -213,7 +213,7 @@ section.s{padding:110px 0}
 .rv-c .meta{color:var(--soft);font-size:14px}
 
 /* contact */
-.contact{background:var(--bg2);border-radius:var(--r);margin:0 clamp(8px,1.4vw,18px);padding:100px 0 0;overflow:hidden}
+.contact{background:var(--bg2);border-radius:var(--r);margin:0 clamp(8px,1.4vw,18px);padding:clamp(50px,6vw,80px) 0 0;overflow:hidden}
 .contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:end}
 .contact h2{font-size:clamp(48px,6.6vw,96px);font-weight:800;line-height:.98;letter-spacing:-.03em}
 .contact h2 a{display:inline-grid;place-items:center;width:.72em;height:.72em;border-radius:50%;background:var(--orange);color:#fff;font-size:.6em;vertical-align:middle;transition:transform .25s}
@@ -320,6 +320,7 @@ a.src{text-decoration:none;transition:background .2s,color .2s}a.src:hover{backg
 [data-theme=dark] .scene svg{filter:brightness(.92)}[data-theme=dark] .chip{background:var(--bg2)}
 @media(max-width:640px){.wk-tabs,.pk-tabs{display:flex;width:100%;flex-wrap:nowrap;gap:4px;padding:5px}.wk-tab,.pk-tab{flex:1 1 0;min-width:0;padding:10px 6px;font-size:13.5px;white-space:nowrap;text-align:center}}
 .cal-m{display:none;text-align:center;padding:34px 24px}.cal-m svg{width:48px;height:48px;color:var(--orange);margin-bottom:10px}.cal-m h3{font-size:1.3rem}.cal-m p{color:var(--soft);margin:6px 0 20px}.cal-m .btn{display:flex;justify-content:center;margin-top:10px}@media(max-width:640px){.calendly-inline-widget{display:none}.cal-m{display:block}}
+@media(max-width:900px){.hero{min-height:auto;padding-bottom:20px}}
 </style>
 </head>
 <body>
@@ -499,7 +500,7 @@ a.src{text-decoration:none;transition:background .2s,color .2s}a.src:hover{backg
   </div>
 </section>
 
-<section id="startups" style="padding-bottom:20px">
+<section id="startups" style="padding:clamp(28px,3.6vw,50px) 0">
   <div class="wrap">
     <div class="start rv">
       <div>
@@ -531,7 +532,7 @@ a.src{text-decoration:none;transition:background .2s,color .2s}a.src:hover{backg
   </div>
 </section>
 
-<section class="s" id="work" style="padding-top:20px">
+<section class="s" id="work">
   <div class="wrap">
     <div class="sh rv"><span class="label">Selected work</span><h2>Projects, Case Studies &amp; Samples</h2></div>
     <div class="wk-tabs rv" role="tablist" aria-label="Work type"><button class="wk-tab on" role="tab" aria-selected="true" data-p="projects">Projects</button><button class="wk-tab" role="tab" aria-selected="false" data-p="case-studies">Case studies</button><button class="wk-tab" role="tab" aria-selected="false" data-p="samples">Work samples</button></div>
@@ -572,7 +573,7 @@ a.src{text-decoration:none;transition:background .2s,color .2s}a.src:hover{backg
 
 
 
-<section class="s" id="ways" style="padding-top:20px">
+<section class="s" id="ways">
   <div class="wrap">
     <div class="sh rv"><span class="label">Hire me</span><h2>Packages &amp; Pricing</h2></div>
     <div class="pk-tabs rv" role="tablist" aria-label="Package type"><button class="pk-tab on" role="tab" aria-selected="true" aria-controls="pk-web" id="pkt-web" data-k="web">Website & SaaS</button><button class="pk-tab" role="tab" aria-selected="false" aria-controls="pk-app" id="pkt-app" data-k="app">Mobile App</button><button class="pk-tab" role="tab" aria-selected="false" aria-controls="pk-shop" id="pkt-shop" data-k="shop">Shopify Store</button></div>
@@ -607,7 +608,7 @@ a.src{text-decoration:none;transition:background .2s,color .2s}a.src:hover{backg
 
 
 
-<section class="s" id="tools" style="padding-top:20px">
+<section class="s" id="tools">
   <div class="wrap">
     <div class="sh rv"><span class="label">Toolkit</span><h2>Tools &amp; How I Report Bugs</h2></div>
     <div class="tb2"><div class="tools">
@@ -625,7 +626,7 @@ a.src{text-decoration:none;transition:background .2s,color .2s}a.src:hover{backg
   </div>
 </section>
 
-<section class="s" id="reviews" style="padding-top:20px">
+<section class="s" id="reviews">
   <div class="wrap">
     <div class="sh rv"><span class="label">Kind words</span><h2>Client Reviews &amp; Recommendations</h2></div>
     <figure class="feat rv"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34c0-9 4-16 13-20l2 4c-5 3-7 6-7 10h7v12H8zm19 0c0-9 4-16 13-20l2 4c-5 3-7 6-7 10h7v12H27z" fill="currentColor"/></svg><blockquote>"I managed Farhan directly at Events in Minutes, where he led QA across our web platform. He is thorough and methodical. He catches edge cases that others miss and writes bug reports that make the fix obvious… Farhan was a real safety net for our releases."</blockquote><figcaption><b>Kevin Edraki</b> · CTO, Events in Minutes · <a href="https://www.linkedin.com/in/farhan-ahmed-khoso" target="_blank" rel="noopener">LinkedIn recommendation ↗</a></figcaption></figure>
@@ -645,7 +646,7 @@ a.src{text-decoration:none;transition:background .2s,color .2s}a.src:hover{backg
   </div>
 </section>
 
-<section class="s" id="blog" style="padding-top:20px">
+<section class="s" id="blog">
   <div class="wrap">
     <div class="sh rv"><span class="label">Blog</span><h2>From the QA Blog</h2></div>
     <div class="bps">
