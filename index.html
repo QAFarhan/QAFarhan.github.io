@@ -1184,7 +1184,7 @@ function setRing(k,v){var r=box.querySelector('.ring[data-k="'+k+'"]');if(!r)ret
 f.addEventListener('submit',function(e){e.preventDefault();var u=inp.value.trim();if(!u){inp.focus();return}if(!/^https?:\/\//i.test(u))u='https://'+u;try{new URL(u)}catch(x){msg.textContent='Please enter a valid website address.';return}
  box.classList.add('busy');btn.disabled=true;btn.textContent='Checking…';ol.innerHTML='';cta.hidden=true;box.querySelectorAll('.ring b').forEach(function(b){b.textContent='–'});
  var si=0;msg.textContent=steps[0];var tick=setInterval(function(){si=Math.min(si+1,steps.length-1);msg.textContent=steps[si]},5000);
- var api='https://www.googleapis.com/pagespeedonline/v5/runPagespeed?strategy=mobile&category=PERFORMANCE&category=ACCESSIBILITY&category=SEO&category=BEST_PRACTICES&url='+encodeURIComponent(u);
+ var KEY=window.PSI_KEY||'';var api='https://www.googleapis.com/pagespeedonline/v5/runPagespeed?'+(KEY?'key='+KEY+'&':'')+'strategy=mobile&category=PERFORMANCE&category=ACCESSIBILITY&category=SEO&category=BEST_PRACTICES&url='+encodeURIComponent(u);
  fetch(api).then(function(r){return r.json()}).then(function(j){if(!j.lighthouseResult)throw new Error((j.error&&j.error.message)||'No result');var L=j.lighthouseResult,C=L.categories;box.classList.remove('busy');
   ['performance','accessibility','seo','best-practices'].forEach(function(k){if(C[k])setRing(k,Math.round(C[k].score*100))});
   var refs=[];Object.keys(C).forEach(function(k){C[k].auditRefs.forEach(function(r){var a=L.audits[r.id];if(a&&a.score!==null&&a.score<0.9&&r.weight>0&&a.scoreDisplayMode!=='informative'&&a.scoreDisplayMode!=='notApplicable')refs.push({t:a.title,w:r.weight*(1-a.score)})})});
@@ -1192,7 +1192,7 @@ f.addEventListener('submit',function(e){e.preventDefault();var u=inp.value.trim(
   if(!refs.length){var li=document.createElement('li');li.className='good';li.textContent='No major automated issues found. Nice work!';ol.appendChild(li)}
   refs.forEach(function(r){var li=document.createElement('li');li.textContent=r.t;ol.appendChild(li)});
   msg.textContent='Results for '+new URL(u).hostname+' (mobile)';cta.hidden=false;if(window.gtag)gtag('event','site_check',{site:new URL(u).hostname})})
- .catch(function(){box.classList.remove('busy');msg.innerHTML='Google couldn\'t check that site right now. Try again in a minute, or <a href="#contact" style="color:#ffb04d">ask me to check it</a>.'})
+ .catch(function(){box.classList.remove('busy');msg.innerHTML='Google\'s quick check is busy right now. <a href="https://pagespeed.web.dev/analysis?url='+encodeURIComponent(u)+'" target="_blank" rel="noopener" style="color:#ffb04d">Open the full Google report →</a> or <a href="#contact" style="color:#ffb04d">ask me to check it</a>.';cta.hidden=false})
  .finally(function(){clearInterval(tick);btn.disabled=false;btn.textContent='Check my site'})});
 })();
 </script>
