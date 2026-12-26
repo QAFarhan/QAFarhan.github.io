@@ -385,7 +385,7 @@ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' vie
 .wk-tab,.pk-tab{position:relative;z-index:1}
 .has-ind .wk-tab.on,.has-ind .pk-tab.on{background:transparent}
 /* 4 spinning stamp */
-.stamp{position:absolute;right:-4%;top:40%;width:118px;height:118px;z-index:3;display:grid;place-items:center}
+.stamp{position:absolute;right:-8%;top:44%;width:118px;height:118px;z-index:3;display:grid;place-items:center}
 .stamp svg{position:absolute;inset:0;animation:spin 16s linear infinite}
 .stamp text{font:700 10.5px var(--mono);letter-spacing:.14em;fill:var(--ink)}
 .stamp span{width:46px;height:46px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-size:22px;font-weight:800;box-shadow:0 8px 20px rgba(255,138,0,.35)}
@@ -393,7 +393,7 @@ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' vie
 @keyframes spin{to{transform:rotate(360deg)}}
 /* 5+6 resizing field + focus line */
 .qf{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap;margin-top:22px;max-width:520px}
-.qf-box{position:relative;flex:1 1 260px;background:var(--card);border-radius:18px;padding:14px 18px 12px}
+.qf-box{position:relative;flex:1 1 300px;min-width:0;background:var(--card);border-radius:18px;padding:14px 18px 12px}
 .qf textarea{width:100%;border:0;background:transparent;resize:none;font:500 16px Outfit,system-ui,sans-serif;color:var(--ink);line-height:1.45;outline:none;overflow:hidden;min-height:24px;max-height:180px;transition:height .2s}
 .qf textarea::placeholder{color:var(--soft)}
 .qf-line{position:absolute;left:18px;right:18px;bottom:8px;height:2px;border-radius:2px;background:var(--orange);transform:scaleX(0);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
@@ -795,7 +795,7 @@ background:linear-gradient(currentColor,currentColor) 0 0/18px 3px,linear-gradie
       <h2>Let's work<br>together! <a href="https://wa.me/923052820035" target="_blank" rel="noopener" aria-label="Message me on WhatsApp">→</a></h2>
       <p>Send me your app or store link and your launch date. I'll reply with a short test plan.</p>
       <p style="margin-top:10px">Prefer email? <a href="mailto:farhanahmedkhoso85@gmail.com?subject=QA%20testing%20enquiry" style="text-decoration:underline">farhanahmedkhoso85@gmail.com</a></p>
-      <form class="qf" id="qf"><label for="qf-t" class="sr">Your project</label><div class="qf-box"><textarea id="qf-t" rows="1" placeholder="Paste your website or app link and launch date…" required></textarea><span class="qf-line"></span></div><button class="btn o split" type="submit">Send on WhatsApp →</button></form>
+      <form class="qf" id="qf"><label for="qf-t" class="sr">Your project</label><div class="qf-box"><textarea id="qf-t" rows="1" placeholder="Your website or app link + launch date" required></textarea><span class="qf-line"></span></div><button class="btn o split" type="submit">Send on WhatsApp →</button></form>
       <div class="soc">
         <a href="https://calendly.com/farhanahmedkhoso85/30min" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 2h2v2h6V2h2v2h3v18H4V4h3zm-1 8v10h12V10zm2 2h3v3H8z"/></svg>Book a call</a>
         <a href="Farhan-Ahmed-Khoso-QA-Engineer-CV.pdf" download><svg viewBox="0 0 24 24" fill="currentColor"><path d="M11 3h2v10l3.5-3.5 1.4 1.4L12 16.8l-5.9-5.9 1.4-1.4L11 13zM4 19h16v2H4z"/></svg>CV</a>
