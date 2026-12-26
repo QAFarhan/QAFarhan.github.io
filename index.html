@@ -45,7 +45,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://avatars.githubusercontent.com">
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&family=Caveat:wght@700&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js')</script>
 <style>
 :root{
@@ -330,12 +330,48 @@ a.src{text-decoration:none;transition:background .2s,color .2s}a.src:hover{backg
 [data-theme=dark] .mq{box-shadow:0 10px 30px rgba(0,0,0,.35)}
 .pj .tile.ph::before{content:"";position:absolute;inset:0;background:var(--img) center/cover;opacity:.32;mix-blend-mode:luminosity;transition:opacity .3s,transform .5s}.pj:hover .tile.ph::before{opacity:.45;transform:scale(1.05)}.pj .tile.ph>*{position:relative;z-index:1}.pj .tile.ph .star,.pj .tile.ph .go{position:absolute}
 .cs-img{width:calc(100% + 52px);max-width:none;align-self:stretch;margin:-26px -26px 18px;aspect-ratio:16/9;object-fit:cover;border-radius:22px 22px 0 0;display:block;height:auto}
+
+/* 4 glass pill */
+.pill,.wa,.thm,.logo.sig{background:rgba(255,250,243,.55);-webkit-backdrop-filter:blur(18px) saturate(1.6);backdrop-filter:blur(18px) saturate(1.6);border:1px solid rgba(255,255,255,.65);box-shadow:0 10px 30px rgba(107,74,42,.12),inset 0 1px 0 rgba(255,255,255,.8)}
+[data-theme=dark] .pill,[data-theme=dark] .wa,[data-theme=dark] .thm,[data-theme=dark] .logo.sig{background:rgba(34,39,51,.55);border-color:rgba(255,255,255,.09);box-shadow:0 10px 30px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.06)}
+/* 3 corner brackets (active) + 2 drawn underline (hover) */
+.pill a{position:relative;transition:color .25s,transform .45s cubic-bezier(.2,.8,.2,1)}
+.pill a.on,.pill a:hover{background:transparent;color:var(--orange)}
+.pill a::before{content:"";position:absolute;inset:9px;pointer-events:none;opacity:0;transition:inset .3s cubic-bezier(.2,.8,.2,1),opacity .2s;
+background:linear-gradient(var(--orange),var(--orange)) 0 0/9px 2px,linear-gradient(var(--orange),var(--orange)) 0 0/2px 9px,linear-gradient(var(--orange),var(--orange)) 100% 0/9px 2px,linear-gradient(var(--orange),var(--orange)) 100% 0/2px 9px,linear-gradient(var(--orange),var(--orange)) 0 100%/9px 2px,linear-gradient(var(--orange),var(--orange)) 0 100%/2px 9px,linear-gradient(var(--orange),var(--orange)) 100% 100%/9px 2px,linear-gradient(var(--orange),var(--orange)) 100% 100%/2px 9px;background-repeat:no-repeat}
+.pill a.on::before{inset:1px;opacity:1}
+.pill a::after{content:"";position:absolute;left:16%;right:16%;bottom:3px;height:7px;pointer-events:none;clip-path:inset(0 100% 0 0);transition:clip-path .45s cubic-bezier(.6,0,.2,1);
+background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 8' preserveAspectRatio='none'%3E%3Cpath d='M2 5.5 C20 2 35 7 52 4 S82 2.5 98 5' fill='none' stroke='%23ff8a00' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+.pill a:hover::after{clip-path:inset(0 0 0 0)}
+.pill a.on:hover::after{clip-path:inset(0 100% 0 0)}
+/* 1 column to row */
+.pill{transition:background .4s,box-shadow .4s,border-color .4s}
+.top.col .pill{position:fixed;right:clamp(14px,2.5vw,32px);top:104px;flex-direction:column;align-items:flex-end;gap:2px;background:transparent;border-color:transparent;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+.top.col .pill a{font-size:12px;padding:6px 12px}
+.top.col .pill a::after{left:12px;right:12px}
+/* 5 signature logo */
+.logo.sig{width:auto;height:50px;padding:0 10px;border-radius:999px;color:var(--ink)}
+.logo.sig svg{width:112px;height:42px;overflow:visible}
+.logo.sig text{font-family:Caveat,cursive;font-weight:700;font-size:44px;fill:currentColor;stroke:currentColor;stroke-width:1.1;stroke-dasharray:420;stroke-dashoffset:420;fill-opacity:0;animation:sigdraw 2.2s .3s cubic-bezier(.6,.1,.3,1) forwards,sigfill .6s 2.1s forwards}
+.logo.sig .swash{fill:none;stroke:var(--orange);stroke-width:3;stroke-linecap:round;stroke-dasharray:140;stroke-dashoffset:140;animation:sigdraw .7s 2.2s ease-out forwards}
+@keyframes sigdraw{to{stroke-dashoffset:0}}@keyframes sigfill{to{fill-opacity:1;stroke-width:0}}
+[data-theme=dark] .logo.sig{color:var(--ink)}
+/* 6 print-head reveal */
+.ph-wrap{position:relative}
+.ph-wrap.arm pre{clip-path:inset(0 0 100% 0)}
+.ph-wrap.go pre{animation:prt 1.9s steps(9,end) forwards}
+.phead{position:absolute;left:-8px;right:-8px;top:0;height:9px;border-radius:6px;z-index:2;background:linear-gradient(90deg,#ff8a00,#ffd27a,#ff8a00);box-shadow:0 0 22px rgba(255,138,0,.75);opacity:0;pointer-events:none}
+.ph-wrap.go .phead{animation:phd 1.9s steps(9,end) forwards}
+@keyframes prt{to{clip-path:inset(0 0 0 0)}}
+@keyframes phd{0%{opacity:1;top:0}96%{opacity:1;top:calc(100% - 9px)}100%{opacity:0;top:calc(100% - 9px)}}
+@media(prefers-reduced-motion:reduce){.logo.sig text{animation:none;stroke-dashoffset:0;fill-opacity:1;stroke-width:0}.logo.sig .swash{animation:none;stroke-dashoffset:0}.ph-wrap.arm pre{clip-path:none}.ph-wrap .phead{display:none}.pill a{transition:none}}
+@media(max-width:440px){.logo.sig{height:44px;padding:0 7px}.logo.sig svg{width:76px;height:30px}.hr{gap:6px}.cta{padding-left:14px!important;padding-right:14px!important;font-size:12px!important}}
 </style>
 </head>
 <body>
 
 <header class="top">
-  <a class="logo" href="#top" aria-label="Back to top">QA</a>
+  <a class="logo sig" href="#top" aria-label="Farhan – back to top"><svg viewBox="0 0 150 56" aria-hidden="true"><text x="8" y="40">Farhan</text><path class="swash" d="M10 47 C50 54 100 52 142 41"/></svg></a>
   <nav class="pill" aria-label="Main navigation">
     <a href="#about">About</a>
     <a href="#services">Services</a>
@@ -625,7 +661,7 @@ a.src{text-decoration:none;transition:background .2s,color .2s}a.src:hover{backg
       <div class="tg rv"><h3>Management &amp; Debugging</h3><div class="chips"><span class="chip">TestRail</span><span class="chip">Jira</span><span class="chip">Notion</span><span class="chip">Asana</span><span class="chip">Monday.com</span><span class="chip">DoneDone</span><span class="chip">Trello</span><span class="chip">Google Sheets</span><span class="chip">Chrome DevTools</span><span class="chip">GitHub</span></div></div>
       <div class="tg rv"><h3>Platforms &amp; builders</h3><div class="chips"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">iOS</span><span class="chip">Android</span><span class="chip">Shopify</span><span class="chip">WordPress</span></div></div>
     </div>
-      <div id="bugs" class="rv"><p style="color:var(--soft);margin-bottom:14px">Every report gives developers exactly what they need to reproduce and fix it fast. No back-and-forth.</p><div class="bug" style="display:block"><pre class="rv"><b>Title:</b>      Short, clear summary of the issue
+      <div id="bugs" class="rv"><p style="color:var(--soft);margin-bottom:14px">Every report gives developers exactly what they need to reproduce and fix it fast. No back-and-forth.</p><div class="bug ph-wrap" style="display:block"><i class="phead" aria-hidden="true"></i><pre class="rv"><b>Title:</b>      Short, clear summary of the issue
 <b>Steps:</b>      1. Go to...  2. Click...  3. Observe...
 <b>Actual:</b>     What actually happens
 <b>Expected:</b>   What should happen
@@ -820,6 +856,18 @@ tabs.forEach(function(t,i){t.addEventListener('click',function(){sel(t.dataset.p
 function fromHash(){var h=location.hash.slice(1);if(h==='case-studies'||h==='samples'||h==='projects'){sel(h);document.getElementById('work').scrollIntoView()}}fromHash();addEventListener('hashchange',fromHash);
 var b=document.querySelector('.thm'),r=document.documentElement;function lab(){var d=r.getAttribute('data-theme')==='dark';b.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode');var m=document.querySelector('meta[name=theme-color]');if(m)m.content=d?'#15171d':'#f6efe6'}lab();
 b.addEventListener('click',function(){var d=r.getAttribute('data-theme')!=='dark';r.setAttribute('data-theme',d?'dark':'light');try{localStorage.setItem('theme',d?'dark':'light')}catch(e){}lab()});})();
+</script>
+<script>
+(function(){var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* 6 print head */
+var w=document.querySelector('.ph-wrap');if(w&&!rm&&'IntersectionObserver'in window){w.classList.add('arm');new IntersectionObserver(function(e,o){if(e[0].isIntersecting){w.classList.add('go');o.disconnect()}},{threshold:.5}).observe(w)}
+/* 1 column to row (FLIP) on wide screens */
+var top=document.querySelector('.top'),pill=document.querySelector('.pill');if(!top||!pill)return;var links=[].slice.call(pill.querySelectorAll('a'));var ok=false,state=null;
+function fits(){if(innerWidth<1400)return false;top.classList.add('col');var r=pill.getBoundingClientRect(),wrap=document.querySelector('.hero .wrap')||document.querySelector('.wrap');var wr=wrap.getBoundingClientRect().right;var f=r.left>wr+12;top.classList.remove('col');return f}
+function set(col){if(col===state)return;var first=links.map(function(a){return a.getBoundingClientRect()});top.classList.toggle('col',col);state=col;if(rm)return;links.forEach(function(a,i){var l=a.getBoundingClientRect();var dx=first[i].left-l.left,dy=first[i].top-l.top;a.style.transition='none';a.style.transform='translate('+dx+'px,'+dy+'px)';});pill.offsetWidth;links.forEach(function(a,i){a.style.transition='';a.style.transitionDelay=(i*18)+'ms';a.style.transform=''})}
+function upd(){set(ok&&scrollY<80)}
+function chk(){ok=fits();state=null;top.classList.remove('col');var s=ok&&scrollY<80;top.classList.toggle('col',s);state=s}
+chk();addEventListener('scroll',upd,{passive:true});addEventListener('resize',chk);})();
 </script>
 </body>
 </html>
