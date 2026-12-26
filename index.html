@@ -471,6 +471,57 @@ body.cart-open{overflow:hidden}.cart [hidden]{display:none!important}
 .payflow b{display:block;font-size:1.02rem}.payflow span{display:block;color:var(--soft);font-size:14.5px;margin-top:4px}
 @media(max-width:800px){.payflow ol{grid-template-columns:1fr}.payflow li:not(:last-child)::after{display:none}}
 .fnav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin:0 auto 16px;max-width:900px;padding:0 16px}.fnav a{color:var(--ink);font-weight:500}.fnav a:hover{color:var(--orange)}
+
+/* free site check */
+.chk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);background:var(--navy);color:#fff;border-radius:28px;padding:clamp(26px,4vw,52px);position:relative;overflow:hidden}
+.chk::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(255,138,0,.35),transparent 65%);right:-140px;top:-160px;pointer-events:none}
+.chk h2{font-size:clamp(28px,3.4vw,44px);line-height:1.08;margin:10px 0 12px;color:#fff}.chk p{color:#c9d6f2}
+.chk-f{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}.chk-f input{flex:1 1 220px;min-width:0;font:500 16px Outfit,system-ui,sans-serif;padding:15px 18px;border-radius:999px;border:2px solid transparent;background:#fff;color:#2a2420;outline:none}.chk-f input:focus{border-color:var(--orange)}
+.chk-f .btn{margin:0}.chk-f .btn[disabled]{opacity:.7;cursor:wait}
+.chk-msg{margin-top:12px;min-height:1.4em;font-size:14px}
+.chk-r{position:relative;z-index:1}
+.chk-rings{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.ring{position:relative;text-align:center}.ring svg{width:100%;max-width:110px;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke:rgba(255,255,255,.14);stroke-width:10}.ring .arc{stroke:var(--c,#8fb0ff);stroke-linecap:round;stroke-dasharray:314;stroke-dashoffset:314;transition:stroke-dashoffset 1.4s cubic-bezier(.2,.8,.2,1),stroke .3s}
+.ring b{position:absolute;left:0;right:0;top:calc(50% - 22px);font-size:clamp(20px,2.2vw,28px);font-weight:800}.ring span{display:block;font-size:12.5px;color:#c9d6f2;margin-top:4px}
+.chk.busy .ring .arc{animation:ringspin 1.2s linear infinite;stroke-dashoffset:240}
+@keyframes ringspin{to{stroke-dashoffset:-74}}
+.chk-issues{margin:20px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.chk-issues li{background:rgba(255,255,255,.08);border-radius:12px;padding:10px 14px;font-size:14.5px;display:flex;gap:10px;align-items:flex-start}
+.chk-issues li::before{content:"!";flex:0 0 22px;height:22px;border-radius:50%;background:#e5484d;color:#fff;font-weight:800;font-size:13px;display:grid;place-items:center}
+.chk-issues li.good::before{content:"✓";background:#22b573}
+.chk-cta{margin-top:16px}.chk-cta p{font-size:14px;margin-bottom:12px}
+@media(max-width:900px){.chk{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:460px){.chk-rings{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* quest widget */
+.quest{position:fixed;left:18px;bottom:18px;z-index:950;display:grid;gap:6px;transform:translateY(0);transition:opacity .3s,transform .3s}
+.quest.hide{opacity:0;transform:translateY(20px);pointer-events:none}
+.q-bugs,.q-prog{display:flex;align-items:center;gap:8px;background:rgba(255,250,243,.82);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.7);border-radius:999px;padding:8px 14px 8px 10px;box-shadow:0 10px 30px rgba(107,74,42,.16);color:var(--ink);font:600 13.5px Outfit,system-ui,sans-serif}
+.q-bugs{cursor:pointer}.q-bugs:hover{transform:translateY(-1px)}.q-ic{font-size:18px}.q-n,.q-pn{background:var(--orange);color:#fff;border-radius:999px;padding:2px 8px;font-size:12px}
+.q-bugs.done .q-n{background:#22b573}.q-bugs.pop{animation:bump .5s}
+.q-prog{padding:6px 12px;font-size:12px;cursor:default}.q-pl{color:var(--soft)}
+.q-dots{display:flex;gap:4px;font-style:normal}.q-dots i{width:8px;height:8px;border-radius:50%;background:var(--line);transition:background .3s,transform .3s}.q-dots i.on{background:var(--orange);transform:scale(1.15)}
+.q-prog.done .q-pn{background:#22b573}
+.q-hint{background:var(--card);border-radius:18px;padding:14px 16px;box-shadow:0 14px 34px rgba(0,0,0,.14);max-width:260px;font-size:13.5px}.q-hint p{color:var(--soft);margin:4px 0 8px}
+.q-list{list-style:none;padding:0;margin:0;display:grid;gap:4px}.q-list li::before{content:"○ ";color:var(--soft)}.q-list li.ok{color:#22b573;text-decoration:line-through}.q-list li.ok::before{content:"✓ "}
+[data-theme=dark] .q-bugs,[data-theme=dark] .q-prog{background:rgba(34,39,51,.82);border-color:rgba(255,255,255,.09)}
+body.cart-open .quest{opacity:0;pointer-events:none}
+@media(max-width:640px){.q-t,.q-pl{display:none}.quest{left:10px;bottom:10px}}
+.bug-t{cursor:pointer;position:relative;outline:2px dashed transparent;outline-offset:4px;border-radius:8px;transition:outline-color .2s}
+.bug-t:hover{outline-color:#e5484d}
+.bug-flip .ic{transform:rotate(180deg) scaleX(-1);transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.bug-typo{text-decoration:underline wavy #e5484d;text-decoration-thickness:2px;text-underline-offset:5px}
+.bug-tilt{transform:rotate(-3deg) translate(6px,8px);transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.bug-drop{display:inline-block;transform:translateY(.35em) rotate(14deg);color:#e5484d;transition:transform .5s cubic-bezier(.2,.8,.2,1),color .4s}
+.bug-star{color:#d9cfc4!important}
+.fixed-burst{position:absolute;pointer-events:none;z-index:9999;width:10px;height:10px}
+.fixed-burst i{position:absolute;width:8px;height:8px;border-radius:2px;left:0;top:0;animation:burst .8s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes burst{to{transform:translate(var(--dx),var(--dy)) rotate(260deg);opacity:0}}
+.q-win{position:fixed;inset:0;z-index:1200;display:grid;place-items:center;background:rgba(20,16,12,.5);padding:20px}.q-win[hidden]{display:none}
+.q-card{position:relative;background:var(--bg);border-radius:26px;padding:34px 28px;max-width:420px;text-align:center;animation:bump .5s}.q-card p{color:var(--soft);margin:8px 0 18px}.q-big{font-size:54px}
+.q-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}.q-btns .btn{margin:0}
+.q-close{position:absolute;top:12px;right:12px;border:0;background:var(--card);width:34px;height:34px;border-radius:50%;cursor:pointer;color:var(--ink)}
+@media(prefers-reduced-motion:reduce){.fixed-burst{display:none}}
 </style>
 </head>
 <body>
@@ -647,6 +698,30 @@ body.cart-open{overflow:hidden}.cart [hidden]{display:none!important}
       <div class="sc rv"><div class="ic" style="background:#d6f5e3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9M12 3c-2.5 2.6-3.8 5.6-3.8 9s1.3 6.4 3.8 9"/></svg></div><h3>Cross-Browser &amp; Device</h3><p>Chrome, Safari, Firefox and Edge on Windows, macOS, iOS and Android.</p></div>
       <div class="sc rv"><div class="ic" style="background:#fff1b8"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/></svg></div><h3>Test Management &amp; Bugs</h3><p>Test plans and runs in TestRail; clear bug reports in Jira and DoneDone; tasks in Asana, Monday.com and Notion.</p></div>
       <div class="sc rv"><div class="ic" style="background:#ffd6de"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></div><h3>E-commerce &amp; Shopify QA</h3><p>Cart, checkout, payments, themes and apps tested on Shopify, WooCommerce and WordPress stores before launch.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="check">
+  <div class="wrap">
+    <div class="chk rv">
+      <div class="chk-l">
+        <span class="label">Free tool</span>
+        <h2>Free 30-second website check</h2>
+        <p>Paste your website and get an instant score for speed, accessibility, SEO and best practices, plus the top issues to fix. It runs on Google's PageSpeed test on a mobile device.</p>
+        <form class="chk-f" id="chkf"><label for="chk-u" class="sr">Website address</label><input id="chk-u" type="text" inputmode="url" placeholder="yourwebsite.com" autocomplete="url" required><button class="btn o" type="submit">Check my site</button></form>
+        <p class="chk-msg" role="status" aria-live="polite"></p>
+      </div>
+      <div class="chk-r" aria-live="polite">
+        <div class="chk-rings">
+          <div class="ring" data-k="performance"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50"/><circle class="arc" cx="60" cy="60" r="50"/></svg><b>–</b><span>Performance</span></div>
+          <div class="ring" data-k="accessibility"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50"/><circle class="arc" cx="60" cy="60" r="50"/></svg><b>–</b><span>Accessibility</span></div>
+          <div class="ring" data-k="seo"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50"/><circle class="arc" cx="60" cy="60" r="50"/></svg><b>–</b><span>SEO</span></div>
+          <div class="ring" data-k="best-practices"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50"/><circle class="arc" cx="60" cy="60" r="50"/></svg><b>–</b><span>Best practices</span></div>
+        </div>
+        <ol class="chk-issues"></ol>
+        <div class="chk-cta" hidden><p>Automated checks catch around a third of real problems. The rest (broken checkout flows, confusing forms, layout bugs on real phones) need a human tester.</p><a class="btn o" href="#ways">Get a full manual test →</a></div>
+      </div>
     </div>
   </div>
 </section>
@@ -887,6 +962,12 @@ body.cart-open{overflow:hidden}.cart [hidden]{display:none!important}
   <div>Sukkur, PK — <span id="clock">--:--</span> PKT</div>
   <div>© 2026 Farhan Ahmed Khoso · Senior QA Engineer</div>
 </footer>
+<div class="quest" hidden>
+  <button class="q-bugs" type="button" aria-expanded="false"><span class="q-ic">🐞</span><span class="q-t">Find the 5 bugs</span><b class="q-n">0/5</b></button>
+  <div class="q-prog" aria-label="Sections explored"><span class="q-pl">Explored</span><i class="q-dots"></i><b class="q-pn">0/9</b></div>
+  <div class="q-hint" hidden><b>Bug hunt</b><p>I hid 5 small bugs on this page. Click a bug to fix it.</p><ul class="q-list"></ul></div>
+</div>
+<div class="q-win" hidden role="dialog" aria-modal="true" aria-labelledby="qwt"><div class="q-card"><div class="q-big">🏆</div><h3 id="qwt">All 5 bugs fixed!</h3><p>You'd make a great tester. Now imagine what I'd find in <b>your</b> website or app.</p><div class="q-btns"><a class="btn o" href="#book">Book a free call</a><a class="btn g" href="#ways">See packages</a></div><button class="q-close" type="button" aria-label="Close">✕</button></div></div>
 <div class="cart-ov" hidden></div>
 <aside class="cart" id="cart" aria-label="Your order" aria-hidden="true">
   <div class="cart-h"><h2>Your order</h2><button class="cart-x" type="button" aria-label="Close cart">✕</button></div>
@@ -923,7 +1004,7 @@ body.cart-open{overflow:hidden}.cart [hidden]{display:none!important}
     els.forEach(function(el){io.observe(el)});
     var links=document.querySelectorAll('.pill a');
     var map={}; links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a;});
-    var SM={about:'about',services:'services',startups:'services',experience:'experience',work:'work',ways:'ways',tools:null,reviews:'reviews',blog:'blog',book:'contact',faq:'faq',contact:'contact'};var secs=[].slice.call(document.querySelectorAll('main section[id]'));var cur;function spyU(){var y=innerHeight*.4,id=null;secs.forEach(function(x){if(x.getBoundingClientRect().top<y)id=x.id});var k=id?SM[id]:null;if(k===cur)return;cur=k;links.forEach(function(a){a.classList.toggle('on',!!k&&map[k]===a)})}addEventListener('scroll',spyU,{passive:true});spyU();
+    var SM={about:'about',services:'services',check:'services',startups:'services',experience:'experience',work:'work',ways:'ways',tools:null,reviews:'reviews',blog:'blog',book:'contact',faq:'faq',contact:'contact'};var secs=[].slice.call(document.querySelectorAll('main section[id]'));var cur;function spyU(){var y=innerHeight*.4,id=null;secs.forEach(function(x){if(x.getBoundingClientRect().top<y)id=x.id});var k=id?SM[id]:null;if(k===cur)return;cur=k;links.forEach(function(a){a.classList.toggle('on',!!k&&map[k]===a)})}addEventListener('scroll',spyU,{passive:true});spyU();
   } else { els.forEach(function(el){el.classList.add('in')}); }
   var c=document.getElementById('clock');
   function tick(){try{c.textContent=new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Karachi',hour:'2-digit',minute:'2-digit'});}catch(e){}}
@@ -1056,6 +1137,64 @@ fetch(EP,{method:'POST',headers:{'Content-Type':'application/json','Accept':'app
 </script>
 <script>
 (function(){var g=document.querySelector('.reviews');if(!g)return;fetch('/reviews.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){(d.reviews||[]).filter(function(r){return r.show}).reverse().forEach(function(r){var c=document.createElement('div');c.className='rv-c rv in';var n=Math.max(1,Math.min(5,parseInt(r.rating,10)||5));c.innerHTML='<div class="top2"><span class="stars"></span><span class="src vo">Verified order</span></div><blockquote></blockquote><div class="who"></div><div class="meta"></div>';c.querySelector('.stars').textContent='★★★★★'.slice(0,n);c.querySelector('blockquote').textContent='"'+r.review+'"';c.querySelector('.who').textContent=r.name;c.querySelector('.meta').textContent=[r.role,r.project].filter(Boolean).join(' · ');g.prepend(c)})}).catch(function(){})})();
+</script>
+<script>
+(function(){
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function burst(el){if(rm)return;var r=el.getBoundingClientRect(),b=document.createElement('div');b.className='fixed-burst';b.style.left=(r.left+r.width/2+scrollX)+'px';b.style.top=(r.top+r.height/2+scrollY)+'px';var cs=['#ff8a00','#22b573','#1f3a7a','#ffd27a','#e5484d'];for(var i=0;i<16;i++){var p=document.createElement('i');var a=Math.random()*Math.PI*2,d=40+Math.random()*70;p.style.background=cs[i%5];p.style.setProperty('--dx',Math.cos(a)*d+'px');p.style.setProperty('--dy',Math.sin(a)*d+'px');b.appendChild(p)}document.body.appendChild(b);setTimeout(function(){b.remove()},900)}
+window.qaBurst=burst;
+var Q=document.querySelector('.quest'),qb=Q.querySelector('.q-bugs'),hint=Q.querySelector('.q-hint'),list=Q.querySelector('.q-list'),win=document.querySelector('.q-win');
+var found={};try{found=JSON.parse(sessionStorage.getItem('qa-bugs')||'{}')}catch(e){}
+var bugs=[];
+function add(id,label,el,cls,fix){if(!el)return;bugs.push({id:id,label:label});var li=document.createElement('li');li.textContent=label;li.dataset.id=id;list.appendChild(li);
+ if(found[id]){fix();li.classList.add('ok');return}
+ el.classList.add(cls,'bug-t');el.setAttribute('title','Something looks off…');
+ el.addEventListener('click',function h(e){if(found[id])return;e.preventDefault();e.stopPropagation();found[id]=1;try{sessionStorage.setItem('qa-bugs',JSON.stringify(found))}catch(x){}el.classList.remove(cls,'bug-t');el.removeAttribute('title');fix();burst(el);li.classList.add('ok');upd(true);if(window.gtag)gtag('event','bug_found',{bug:id})},true)}
+// 1 services: flipped icon
+var sc=document.querySelectorAll('#services .sc')[4];add('icon','A flipped icon in Services',sc,'bug-flip',function(){});
+// 2 experience: typo
+var eh=document.querySelector('#experience h2');if(eh){var ok=eh.textContent;eh.textContent=ok.replace('Experience','Experiance');add('typo','A typo in Experience',eh,'bug-typo',function(){eh.textContent=ok})}
+// 3 work: misaligned tile
+var tl=document.querySelector('#projects .pj:nth-child(2) .tile');add('tilt','A misaligned tile in Work',tl,'bug-tilt',function(){});
+// 4 reviews: missing star
+var st=[].slice.call(document.querySelectorAll('#reviews .rv-c .stars')).filter(function(x){return x.textContent.trim()==='★★★★★'})[0];
+if(st){var sp=document.createElement('span');sp.textContent='★';st.textContent='★★★★';st.appendChild(sp);add('star','A missing star in Reviews',sp,'bug-star',function(){})}
+// 5 faq: dropped letter
+var fh=document.querySelector('#faq h2');if(fh){var t=fh.textContent,i=t.indexOf('Engineer');if(i>-1){fh.innerHTML='';fh.append(document.createTextNode(t.slice(0,i+2)));var d=document.createElement('span');d.textContent=t[i+2];fh.append(d,document.createTextNode(t.slice(i+3)));add('drop','A fallen letter in FAQ',d,'bug-drop',function(){d.style.transform='none';d.style.color='inherit'})}}
+function cnt(){return bugs.filter(function(b){return found[b.id]}).length}
+function upd(pop){var n=cnt();qb.querySelector('.q-n').textContent=n+'/'+bugs.length;qb.classList.toggle('done',n===bugs.length);if(n===bugs.length)qb.querySelector('.q-t').textContent='All bugs fixed!';if(pop){qb.classList.remove('pop');void qb.offsetWidth;qb.classList.add('pop')}if(pop&&n===bugs.length){setTimeout(function(){win.hidden=false;win.querySelector('.btn').focus()},700)}}
+upd(false);
+qb.onclick=function(){var o=hint.hidden;hint.hidden=!o;qb.setAttribute('aria-expanded',o)};
+function closeWin(){win.hidden=true}win.querySelector('.q-close').onclick=closeWin;win.addEventListener('click',function(e){if(e.target===win||e.target.closest('a'))closeWin()});addEventListener('keydown',function(e){if(e.key==='Escape'&&!win.hidden)closeWin()});
+// 3 exploration progress
+var ids=['about','services','check','work','ways','tools','reviews','blog','faq','contact'].filter(function(x){return document.getElementById(x)});
+var seen={};try{seen=JSON.parse(sessionStorage.getItem('qa-seen')||'{}')}catch(e){}
+var dots=Q.querySelector('.q-dots');ids.forEach(function(id){var i=document.createElement('i');i.dataset.id=id;i.title=id;dots.appendChild(i)});
+var pr=Q.querySelector('.q-prog'),celebrated=false;
+function pupd(){var n=ids.filter(function(x){return seen[x]}).length;dots.querySelectorAll('i').forEach(function(i){i.classList.toggle('on',!!seen[i.dataset.id])});pr.querySelector('.q-pn').textContent=n+'/'+ids.length;var all=n===ids.length;pr.classList.toggle('done',all);if(all){pr.querySelector('.q-pl').textContent='Seen it all';if(!celebrated&&!sessionStorage.getItem('qa-all')){celebrated=true;try{sessionStorage.setItem('qa-all','1')}catch(e){}burst(pr);if(window.gtag)gtag('event','explored_all')}}}
+if('IntersectionObserver'in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!seen[e.target.id]){seen[e.target.id]=1;try{sessionStorage.setItem('qa-seen',JSON.stringify(seen))}catch(x){}pupd()}})},{threshold:.25});ids.forEach(function(id){io.observe(document.getElementById(id))})}
+pupd();
+Q.hidden=false;function vis(){Q.classList.toggle('hide',scrollY<innerHeight*.6)}vis();addEventListener('scroll',vis,{passive:true});
+})();
+(function(){
+var f=document.getElementById('chkf');if(!f)return;var box=document.querySelector('.chk'),inp=document.getElementById('chk-u'),msg=box.querySelector('.chk-msg'),ol=box.querySelector('.chk-issues'),cta=box.querySelector('.chk-cta'),btn=f.querySelector('button');
+var steps=['Loading your site on a mobile device…','Measuring speed…','Checking accessibility…','Checking SEO…','Almost done…'];
+function col(v){return v>=90?'#22b573':v>=50?'#ffb04d':'#ff6b6b'}
+function setRing(k,v){var r=box.querySelector('.ring[data-k="'+k+'"]');if(!r)return;var a=r.querySelector('.arc');r.style.setProperty('--c',col(v));a.style.strokeDashoffset=314-314*v/100;var b=r.querySelector('b'),n=0,t=setInterval(function(){n=Math.min(v,n+Math.ceil(v/25)||1);b.textContent=n;if(n>=v)clearInterval(t)},40)}
+f.addEventListener('submit',function(e){e.preventDefault();var u=inp.value.trim();if(!u){inp.focus();return}if(!/^https?:\/\//i.test(u))u='https://'+u;try{new URL(u)}catch(x){msg.textContent='Please enter a valid website address.';return}
+ box.classList.add('busy');btn.disabled=true;btn.textContent='Checking…';ol.innerHTML='';cta.hidden=true;box.querySelectorAll('.ring b').forEach(function(b){b.textContent='–'});
+ var si=0;msg.textContent=steps[0];var tick=setInterval(function(){si=Math.min(si+1,steps.length-1);msg.textContent=steps[si]},5000);
+ var api='https://www.googleapis.com/pagespeedonline/v5/runPagespeed?strategy=mobile&category=PERFORMANCE&category=ACCESSIBILITY&category=SEO&category=BEST_PRACTICES&url='+encodeURIComponent(u);
+ fetch(api).then(function(r){return r.json()}).then(function(j){if(!j.lighthouseResult)throw new Error((j.error&&j.error.message)||'No result');var L=j.lighthouseResult,C=L.categories;box.classList.remove('busy');
+  ['performance','accessibility','seo','best-practices'].forEach(function(k){if(C[k])setRing(k,Math.round(C[k].score*100))});
+  var refs=[];Object.keys(C).forEach(function(k){C[k].auditRefs.forEach(function(r){var a=L.audits[r.id];if(a&&a.score!==null&&a.score<0.9&&r.weight>0&&a.scoreDisplayMode!=='informative'&&a.scoreDisplayMode!=='notApplicable')refs.push({t:a.title,w:r.weight*(1-a.score)})})});
+  refs.sort(function(a,b){return b.w-a.w});var seen={};refs=refs.filter(function(r){if(seen[r.t])return false;seen[r.t]=1;return true}).slice(0,3);
+  if(!refs.length){var li=document.createElement('li');li.className='good';li.textContent='No major automated issues found. Nice work!';ol.appendChild(li)}
+  refs.forEach(function(r){var li=document.createElement('li');li.textContent=r.t;ol.appendChild(li)});
+  msg.textContent='Results for '+new URL(u).hostname+' (mobile)';cta.hidden=false;if(window.gtag)gtag('event','site_check',{site:new URL(u).hostname})})
+ .catch(function(){box.classList.remove('busy');msg.innerHTML='Google couldn\'t check that site right now. Try again in a minute, or <a href="#contact" style="color:#ffb04d">ask me to check it</a>.'})
+ .finally(function(){clearInterval(tick);btn.disabled=false;btn.textContent='Check my site'})});
+})();
 </script>
 </body>
 </html>
