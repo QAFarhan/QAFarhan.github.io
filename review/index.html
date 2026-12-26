@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leave a review | Farhan Ahmed Khoso – QA Engineer</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Share your experience working with Farhan Ahmed Khoso, QA engineer and software tester.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;800&family=Space+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{font-family:Outfit,system-ui,sans-serif;background:#f6efe6;color:#2a2420;min-height:100svh;padding:28px 18px 60px}
+a{color:#ff8a00}
+.w{max-width:620px;margin:0 auto}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:36px}
+.top a.home{font-weight:700;text-decoration:none;color:#2a2420}
+.tag{display:inline-block;background:#1f3a7a;color:#fff;font:700 12px 'Space Mono',monospace;text-transform:uppercase;padding:5px 10px;transform:rotate(-2deg)}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.05;letter-spacing:-.02em;margin:14px 0 10px}
+.lead{color:#6f655c;font-size:18px}
+form{background:#fffaf3;border-radius:24px;padding:26px;margin-top:28px;display:grid;gap:14px;box-shadow:0 14px 40px rgba(107,74,42,.08)}
+label{display:grid;gap:6px;font-weight:600;font-size:14px}
+input[type=text],input[type=email],textarea{font:500 16px Outfit,system-ui,sans-serif;color:#2a2420;background:#f6efe6;border:1.5px solid transparent;border-radius:12px;padding:12px 14px;outline:none;resize:vertical}
+input:focus,textarea:focus{border-color:#ff8a00}
+.bad{border-color:#e5484d!important}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:520px){.two{grid-template-columns:1fr}}
+.stars{display:flex;flex-direction:row-reverse;justify-content:flex-end;gap:4px}
+.stars input{position:absolute;opacity:0;pointer-events:none}
+.stars label{font-size:36px;color:#d9cfc4;cursor:pointer;transition:color .15s,transform .15s;line-height:1}
+.stars label:hover,.stars label:hover~label,.stars input:checked~label{color:#ff8a00}
+.stars label:hover{transform:scale(1.15)}
+.stars input:focus-visible+label{outline:2px solid #1f3a7a;border-radius:6px}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:500;color:#6f655c}
+.chk input{margin-top:4px;accent-color:#ff8a00}
+button{font:700 16px Outfit,system-ui,sans-serif;background:#ff8a00;color:#fff;border:0;border-radius:999px;padding:15px 24px;cursor:pointer;box-shadow:0 8px 20px rgba(255,138,0,.35)}
+button[disabled]{opacity:.6;cursor:wait}
+.err{color:#e5484d;font-size:14px}
+.small{color:#8a8178;font-size:13px;text-align:center}
+.ok{text-align:center;background:#fffaf3;border-radius:24px;padding:40px 24px;margin-top:28px}
+.ok .t{width:70px;height:70px;border-radius:50%;background:#22b573;color:#fff;font-size:34px;font-weight:800;display:grid;place-items:center;margin:0 auto 16px}
+.ok p{color:#6f655c;margin-top:10px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+</head>
+<body>
+<div class="w">
+  <div class="top"><a class="home" href="/">← Farhan Ahmed Khoso</a><a href="/#ways">Packages</a></div>
+  <span class="tag">Client review</span>
+  <h1>How did the testing go?</h1>
+  <p class="lead">Thanks for working with me. A short, honest review helps other teams decide, and helps me improve.</p>
+
+  <form id="rf" novalidate>
+    <div><span style="font-weight:600;font-size:14px">Your rating *</span>
+      <div class="stars" role="radiogroup" aria-label="Rating">
+        <input type="radio" id="s5" name="Rating" value="5"><label for="s5" title="5 stars">★</label>
+        <input type="radio" id="s4" name="Rating" value="4"><label for="s4" title="4 stars">★</label>
+        <input type="radio" id="s3" name="Rating" value="3"><label for="s3" title="3 stars">★</label>
+        <input type="radio" id="s2" name="Rating" value="2"><label for="s2" title="2 stars">★</label>
+        <input type="radio" id="s1" name="Rating" value="1"><label for="s1" title="1 star">★</label>
+      </div>
+    </div>
+    <label>Your review *<textarea name="Review" rows="5" required placeholder="What did I test, what did I find, and how was working together?"></textarea></label>
+    <div class="two"><label>Your name *<input name="name" type="text" required autocomplete="name"></label><label>Role &amp; company<input name="Role" type="text" placeholder="e.g. CTO, Acme"></label></div>
+    <div class="two"><label>Project or package<input name="Project" type="text" placeholder="e.g. Shopify Store QA · Standard"></label><label>Email * <small style="font-weight:400;color:#8a8178">(not shown)</small><input name="email" type="email" required autocomplete="email"></label></div>
+    <label class="chk"><input type="checkbox" name="Permission" value="Yes, may be shown on the website" checked> You may show my review, name and role on qafarhan.github.io.</label>
+    <input type="text" name="_honey" class="sr" tabindex="-1" autocomplete="off">
+    <button type="submit">Send review</button>
+    <p class="err" role="alert" hidden></p>
+    <p class="small">Reviews are read before they appear on the site.</p>
+  </form>
+
+  <div class="ok" hidden><div class="t">✓</div><h2>Thank you!</h2><p>Your review has been sent. I really appreciate you taking the time.</p><p><a href="/">Back to the website</a></p></div>
+</div>
+<script>
+(function(){
+var p=new URLSearchParams(location.search);var pj=p.get('project');if(pj)document.querySelector('[name=Project]').value=pj;var nm=p.get('name');if(nm)document.querySelector('[name=name]').value=nm;
+var f=document.getElementById('rf'),er=f.querySelector('.err');
+f.addEventListener('submit',function(e){e.preventDefault();var bad=false;
+if(!f.querySelector('[name=Rating]:checked')){bad=true;er.textContent='Please choose a star rating.'}
+f.querySelectorAll('[required]').forEach(function(x){var v=x.value.trim();var b=!v||(x.type==='email'&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v));x.classList.toggle('bad',b);if(b&&!bad){bad=true;x.focus();er.textContent='Please fill in the highlighted fields.'}});
+if(bad){er.hidden=false;return}er.hidden=true;
+var fd=new FormData(f);if(fd.get('_honey'))return;fd.delete('_honey');
+var data={_subject:'New client review: '+fd.get('Rating')+'★ from '+fd.get('name'),_template:'table',_captcha:'false'};fd.forEach(function(v,k){data[k]=v});if(!fd.get('Permission'))data.Permission='No, keep private';
+var b=f.querySelector('button');b.disabled=true;b.textContent='Sending…';
+fetch('https://formsubmit.co/ajax/farhanahmedkhoso85@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)}).then(function(r){return r.json()}).then(function(j){if(j.success===false||j.success==='false')throw 0;f.hidden=true;document.querySelector('.ok').hidden=false;scrollTo(0,0)}).catch(function(){er.innerHTML='Sorry, it could not be sent. Please email it to <a href="mailto:farhanahmedkhoso85@gmail.com">farhanahmedkhoso85@gmail.com</a>.';er.hidden=false}).finally(function(){b.disabled=false;b.textContent='Send review'})});
+})();
+</script>
+</body>
+</html>

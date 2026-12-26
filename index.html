@@ -429,6 +429,43 @@ background:linear-gradient(currentColor,currentColor) 0 0/18px 3px,linear-gradie
 .fq[open] summary::after{color:#ffb04d}
 @media(prefers-reduced-motion:reduce){.stamp svg,.cta,.btn.o{animation:none!important}.sc.rv,.smp.rv,.bp.rv,.cs.rv{transform:none!important}}
 @media(max-width:700px){.stamp{transform:scale(.68);transform-origin:100% 0;right:-2%;top:28%}}
+
+.pk-actions{display:grid;gap:8px}.pk-add{justify-content:center}
+.pk-add.added{background:#22b573;box-shadow:0 8px 20px rgba(34,181,115,.3)}
+.pk-wa{display:block;text-align:center;font-weight:600;font-size:14px;color:var(--soft);padding:6px}.pk-wa:hover{color:var(--orange)}
+.cartb{position:relative;display:grid;place-items:center;width:46px;height:46px;border:1px solid rgba(255,255,255,.65);border-radius:50%;background:rgba(255,250,243,.55);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);color:var(--ink);cursor:pointer;box-shadow:0 10px 30px rgba(107,74,42,.12)}
+.cartb[hidden]{display:none}.cartb svg{width:20px;height:20px}
+.cartn{position:absolute;top:-4px;right:-4px;min-width:20px;height:20px;border-radius:999px;background:var(--orange);color:#fff;font-size:11px;display:grid;place-items:center;padding:0 5px}
+.cartb.bump{animation:bump .5s}@keyframes bump{40%{transform:scale(1.25)}}
+[data-theme=dark] .cartb{background:rgba(34,39,51,.55);border-color:rgba(255,255,255,.09)}
+.cart-ov{position:fixed;inset:0;background:rgba(20,16,12,.45);z-index:1000;opacity:0;transition:opacity .3s}.cart-ov.on{opacity:1}
+.cart{position:fixed;top:0;right:0;bottom:0;width:min(460px,100vw);background:var(--bg);z-index:1001;transform:translateX(105%);transition:transform .45s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;box-shadow:-20px 0 50px rgba(0,0,0,.2)}
+.cart.on{transform:none}
+.cart-h{display:flex;justify-content:space-between;align-items:center;padding:20px 24px;border-bottom:1px solid var(--line)}
+.cart-h h2{font-size:1.4rem}.cart-x{border:0;background:var(--card);width:38px;height:38px;border-radius:50%;cursor:pointer;color:var(--ink);font-size:15px}
+.cart-body{overflow-y:auto;padding:18px 24px 30px;flex:1}
+.cart-items{list-style:none;display:grid;gap:10px;margin:0;padding:0}
+.cart-items li{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--card);border-radius:14px;padding:12px 14px}
+.cart-items small{display:block;color:var(--soft);font-size:12.5px}.cart-items b{white-space:nowrap}
+.cart-rm{border:0;background:none;color:var(--soft);cursor:pointer;font-size:13px;text-decoration:underline}
+.cart-empty{color:var(--soft)}.cart-empty a{color:var(--orange);text-decoration:underline}
+.cart-total{display:flex;justify-content:space-between;font-size:1.15rem;font-weight:700;padding:14px 4px;border-bottom:2px dashed var(--line);margin-bottom:16px}
+.cart-total b{color:var(--orange);font-size:1.4rem}
+.cart-f{display:grid;gap:11px;grid-template-columns:minmax(0,1fr)}.cart-f input[type=text],.cart-f input[type=email],.cart-f textarea{width:100%;min-width:0}.cart-2>label,.cart-pay{min-width:0}.cart-f h3{font-size:1.15rem}
+.cart-note,.cart-small{color:var(--soft);font-size:14px}.cart-small{text-align:center}
+.cart-f label{display:grid;gap:5px;font-weight:600;font-size:13.5px}
+.cart-f input[type=text],.cart-f input[type=email],.cart-f textarea{font:500 15px Outfit,system-ui,sans-serif;color:var(--ink);background:var(--card);border:1.5px solid transparent;border-radius:12px;padding:11px 13px;outline:none;resize:vertical;transition:border-color .2s}
+.cart-f input:focus,.cart-f textarea:focus{border-color:var(--orange)}
+.cart-f .bad{border-color:#e5484d!important}
+.cart-2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}@media(max-width:420px){.cart-2{grid-template-columns:1fr}}
+.cart-pay{border:0;padding:0;margin:0;display:flex;gap:16px;flex-wrap:wrap}.cart-pay legend{font-weight:600;font-size:13.5px;margin-bottom:6px}
+.cart-pay label{display:flex;align-items:center;gap:6px;font-weight:500}.cart-pay small{color:var(--soft)}
+.cart-go{width:100%;justify-content:center;margin-top:4px}.cart-go[disabled]{opacity:.6;cursor:wait}
+.cart-err{color:#e5484d;font-size:14px}
+.cart-ok{text-align:center;padding:30px 6px}.cart-ok p{color:var(--soft);margin-top:10px}.cart-ok a{color:var(--orange);text-decoration:underline}
+.cart-tick{width:64px;height:64px;border-radius:50%;background:#22b573;color:#fff;font-size:30px;font-weight:800;display:grid;place-items:center;margin:0 auto 14px;animation:bump .6s}
+body.cart-open{overflow:hidden}.cart [hidden]{display:none!important}
+.src.vo{background:#e6f7ee;color:#127a4a}
 </style>
 </head>
 <body>
@@ -447,6 +484,7 @@ background:linear-gradient(currentColor,currentColor) 0 0/18px 3px,linear-gradie
     <a href="#contact">Contact</a>
   </nav>
   <div class="hr">
+    <button class="cartb" type="button" aria-label="Open cart" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><b class="cartn">0</b></button>
     <button class="thm" type="button" aria-label="Switch to dark mode" title="Dark / light mode"><span class="i-m"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></span><span class="i-s"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span></button>
     <a class="wa" href="https://wa.me/923052820035" target="_blank" rel="noopener" aria-label="WhatsApp +92 305 2820035"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg><span>+92 305 2820035</span></a>
     <a class="cta" href="#book">Book a call</a>
@@ -687,19 +725,19 @@ background:linear-gradient(currentColor,currentColor) 0 0/18px 3px,linear-gradie
     <div class="pk-tabs rv" role="tablist" aria-label="Package type"><button class="pk-tab on" role="tab" aria-selected="true" aria-controls="pk-web" id="pkt-web" data-k="web">Website & SaaS</button><button class="pk-tab" role="tab" aria-selected="false" aria-controls="pk-app" id="pkt-app" data-k="app">Mobile App</button><button class="pk-tab" role="tab" aria-selected="false" aria-controls="pk-shop" id="pkt-shop" data-k="shop">Shopify Store</button></div>
     <div class="pk-wrap rv">
       <div class="pk-panel" role="tabpanel" id="pk-web" aria-labelledby="pkt-web">
-        <div class="pk"><span class="pk-tier">Basic</span><h3>Quick Check</h3><p class="pk-price"><b>$20</b></p><ul><li>Up to 5 key pages or flows</li><li>Tested on 2 browsers</li><li>Clear bug report</li><li>3 min screen recording</li><li>2 revisions</li></ul><p class="pk-days">⏱ Delivery in 2 days</p><a class="btn o pk-btn" href="https://wa.me/923052820035?text=Hi%20Farhan%2C%20I%27m%20interested%20in%20the%20Website%20QA%20Basic%20package%20%28Quick%20Check%2C%20%2420%29." target="_blank" rel="noopener">Order on WhatsApp</a></div>
-        <div class="pk rec"><span class="pk-badge">Recommended</span><span class="pk-tier">Standard</span><h3>Full Test</h3><p class="pk-price"><b>$50</b></p><ul><li>Full website or web app test</li><li>3 browsers + mobile</li><li>UX suggestions</li><li>5 min screen recording</li><li>5 revisions</li></ul><p class="pk-days">⏱ Delivery in 3 days</p><a class="btn o pk-btn" href="https://wa.me/923052820035?text=Hi%20Farhan%2C%20I%27m%20interested%20in%20the%20Website%20QA%20Standard%20package%20%28Full%20Test%2C%20%2450%29." target="_blank" rel="noopener">Order on WhatsApp</a></div>
-        <div class="pk"><span class="pk-tier">Premium</span><h3>Full Test + Test Cases</h3><p class="pk-price"><b>$70</b></p><ul><li>Full test + UX suggestions</li><li>Written test cases</li><li>Retest after your fixes</li><li>10 min screen recording</li><li>Unlimited revisions</li></ul><p class="pk-days">⏱ Delivery in 5 days</p><a class="btn o pk-btn" href="https://wa.me/923052820035?text=Hi%20Farhan%2C%20I%27m%20interested%20in%20the%20Website%20QA%20Premium%20package%20%28Full%20Test%20%2B%20Test%20Cases%2C%20%2470%29." target="_blank" rel="noopener">Order on WhatsApp</a></div>
+        <div class="pk"><span class="pk-tier">Basic</span><h3>Quick Check</h3><p class="pk-price"><b>$20</b></p><ul><li>Up to 5 key pages or flows</li><li>Tested on 2 browsers</li><li>Clear bug report</li><li>3 min screen recording</li><li>2 revisions</li></ul><p class="pk-days">⏱ Delivery in 2 days</p><a class="pk-wa" href="https://wa.me/923052820035?text=Hi%20Farhan%2C%20I%27m%20interested%20in%20the%20Website%20QA%20Basic%20package%20%28Quick%20Check%2C%20%2420%29." target="_blank" rel="noopener">or ask on WhatsApp</a></div>
+        <div class="pk rec"><span class="pk-badge">Recommended</span><span class="pk-tier">Standard</span><h3>Full Test</h3><p class="pk-price"><b>$50</b></p><ul><li>Full website or web app test</li><li>3 browsers + mobile</li><li>UX suggestions</li><li>5 min screen recording</li><li>5 revisions</li></ul><p class="pk-days">⏱ Delivery in 3 days</p><a class="pk-wa" href="https://wa.me/923052820035?text=Hi%20Farhan%2C%20I%27m%20interested%20in%20the%20Website%20QA%20Standard%20package%20%28Full%20Test%2C%20%2450%29." target="_blank" rel="noopener">or ask on WhatsApp</a></div>
+        <div class="pk"><span class="pk-tier">Premium</span><h3>Full Test + Test Cases</h3><p class="pk-price"><b>$70</b></p><ul><li>Full test + UX suggestions</li><li>Written test cases</li><li>Retest after your fixes</li><li>10 min screen recording</li><li>Unlimited revisions</li></ul><p class="pk-days">⏱ Delivery in 5 days</p><a class="pk-wa" href="https://wa.me/923052820035?text=Hi%20Farhan%2C%20I%27m%20interested%20in%20the%20Website%20QA%20Premium%20package%20%28Full%20Test%20%2B%20Test%20Cases%2C%20%2470%29." target="_blank" rel="noopener">or ask on WhatsApp</a></div>
       </div>
       <div class="pk-panel" role="tabpanel" id="pk-app" aria-labelledby="pkt-app" hidden>
-        <div class="pk"><span class="pk-tier">Basic</span><h3>Quick Smoke Test</h3><p class="pk-price"><b>$30</b></p><ul><li>Core flows: sign-up, login, main feature</li><li>1 iPhone + 1 Android phone</li><li>Up to 5 screens</li><li>3 min screen recording</li><li>1 revision</li></ul><p class="pk-days">⏱ Delivery in 1 day</p><a class="btn o pk-btn" href="https://wa.me/923052820035?text=Hi%20Farhan%2C%20I%27m%20interested%20in%20the%20Mobile%20App%20QA%20Basic%20package%20%28Quick%20Smoke%20Test%2C%20%2430%29." target="_blank" rel="noopener">Order on WhatsApp</a></div>
-        <div class="pk rec"><span class="pk-badge">Recommended</span><span class="pk-tier">Standard</span><h3>Full App Test</h3><p class="pk-price"><b>$70</b></p><ul><li>All main screens on 4 devices</li><li>UI checks across screen sizes, OS and dark mode</li><li>Up to 10 screens</li><li>5 min screen recording</li><li>2 revisions</li></ul><p class="pk-days">⏱ Delivery in 3 days</p><a class="btn o pk-btn" href="https://wa.me/923052820035?text=Hi%20Farhan%2C%20I%27m%20interested%20in%20the%20Mobile%20App%20QA%20Standard%20package%20%28Full%20App%20Test%2C%20%2470%29." target="_blank" rel="noopener">Order on WhatsApp</a></div>
-        <div class="pk"><span class="pk-tier">Premium</span><h3>Release-Ready QA</h3><p class="pk-price"><b>$150</b></p><ul><li>Full app + edge cases</li><li>Written test cases, all devices</li><li>Retest after your fixes</li><li>Up to 20 screens · 10 min recording</li><li>3 revisions</li></ul><p class="pk-days">⏱ Delivery in 5 days</p><a class="btn o pk-btn" href="https://wa.me/923052820035?text=Hi%20Farhan%2C%20I%27m%20interested%20in%20the%20Mobile%20App%20QA%20Premium%20package%20%28Release-Ready%20QA%2C%20%24150%29." target="_blank" rel="noopener">Order on WhatsApp</a></div>
+        <div class="pk"><span class="pk-tier">Basic</span><h3>Quick Smoke Test</h3><p class="pk-price"><b>$30</b></p><ul><li>Core flows: sign-up, login, main feature</li><li>1 iPhone + 1 Android phone</li><li>Up to 5 screens</li><li>3 min screen recording</li><li>1 revision</li></ul><p class="pk-days">⏱ Delivery in 1 day</p><a class="pk-wa" href="https://wa.me/923052820035?text=Hi%20Farhan%2C%20I%27m%20interested%20in%20the%20Mobile%20App%20QA%20Basic%20package%20%28Quick%20Smoke%20Test%2C%20%2430%29." target="_blank" rel="noopener">or ask on WhatsApp</a></div>
+        <div class="pk rec"><span class="pk-badge">Recommended</span><span class="pk-tier">Standard</span><h3>Full App Test</h3><p class="pk-price"><b>$70</b></p><ul><li>All main screens on 4 devices</li><li>UI checks across screen sizes, OS and dark mode</li><li>Up to 10 screens</li><li>5 min screen recording</li><li>2 revisions</li></ul><p class="pk-days">⏱ Delivery in 3 days</p><a class="pk-wa" href="https://wa.me/923052820035?text=Hi%20Farhan%2C%20I%27m%20interested%20in%20the%20Mobile%20App%20QA%20Standard%20package%20%28Full%20App%20Test%2C%20%2470%29." target="_blank" rel="noopener">or ask on WhatsApp</a></div>
+        <div class="pk"><span class="pk-tier">Premium</span><h3>Release-Ready QA</h3><p class="pk-price"><b>$150</b></p><ul><li>Full app + edge cases</li><li>Written test cases, all devices</li><li>Retest after your fixes</li><li>Up to 20 screens · 10 min recording</li><li>3 revisions</li></ul><p class="pk-days">⏱ Delivery in 5 days</p><a class="pk-wa" href="https://wa.me/923052820035?text=Hi%20Farhan%2C%20I%27m%20interested%20in%20the%20Mobile%20App%20QA%20Premium%20package%20%28Release-Ready%20QA%2C%20%24150%29." target="_blank" rel="noopener">or ask on WhatsApp</a></div>
       </div>
       <div class="pk-panel" role="tabpanel" id="pk-shop" aria-labelledby="pkt-shop" hidden>
-        <div class="pk"><span class="pk-tier">Basic</span><h3>Quick Store Check</h3><p class="pk-price"><b>$50</b></p><ul><li>Smoke test of up to 5 key pages</li><li>Cart and checkout</li><li>Bug summary</li><li>3 min screen recording</li><li>1 revision</li></ul><p class="pk-days">⏱ Delivery in 2 days</p><a class="btn o pk-btn" href="https://wa.me/923052820035?text=Hi%20Farhan%2C%20I%27m%20interested%20in%20the%20Shopify%20Store%20QA%20Basic%20package%20%28Quick%20Store%20Check%2C%20%2450%29." target="_blank" rel="noopener">Order on WhatsApp</a></div>
-        <div class="pk rec"><span class="pk-badge">Recommended</span><span class="pk-tier">Standard</span><h3>Full Store Test</h3><p class="pk-price"><b>$120</b></p><ul><li>Up to 10 pages</li><li>3 browsers + mobile</li><li>Screenshots and videos</li><li>5 min screen recording</li><li>2 revisions</li></ul><p class="pk-days">⏱ Delivery in 3 days</p><a class="btn o pk-btn" href="https://wa.me/923052820035?text=Hi%20Farhan%2C%20I%27m%20interested%20in%20the%20Shopify%20Store%20QA%20Standard%20package%20%28Full%20Store%20Test%2C%20%24120%29." target="_blank" rel="noopener">Order on WhatsApp</a></div>
-        <div class="pk"><span class="pk-tier">Premium</span><h3>Launch-Ready QA</h3><p class="pk-price"><b>$250</b></p><ul><li>Up to 50 pages, all browsers and devices</li><li>UX suggestions</li><li>Retest after your fixes</li><li>10 min screen recording</li><li>3 revisions</li></ul><p class="pk-days">⏱ Delivery in 5 days</p><a class="btn o pk-btn" href="https://wa.me/923052820035?text=Hi%20Farhan%2C%20I%27m%20interested%20in%20the%20Shopify%20Store%20QA%20Premium%20package%20%28Launch-Ready%20QA%2C%20%24250%29." target="_blank" rel="noopener">Order on WhatsApp</a></div>
+        <div class="pk"><span class="pk-tier">Basic</span><h3>Quick Store Check</h3><p class="pk-price"><b>$50</b></p><ul><li>Smoke test of up to 5 key pages</li><li>Cart and checkout</li><li>Bug summary</li><li>3 min screen recording</li><li>1 revision</li></ul><p class="pk-days">⏱ Delivery in 2 days</p><a class="pk-wa" href="https://wa.me/923052820035?text=Hi%20Farhan%2C%20I%27m%20interested%20in%20the%20Shopify%20Store%20QA%20Basic%20package%20%28Quick%20Store%20Check%2C%20%2450%29." target="_blank" rel="noopener">or ask on WhatsApp</a></div>
+        <div class="pk rec"><span class="pk-badge">Recommended</span><span class="pk-tier">Standard</span><h3>Full Store Test</h3><p class="pk-price"><b>$120</b></p><ul><li>Up to 10 pages</li><li>3 browsers + mobile</li><li>Screenshots and videos</li><li>5 min screen recording</li><li>2 revisions</li></ul><p class="pk-days">⏱ Delivery in 3 days</p><a class="pk-wa" href="https://wa.me/923052820035?text=Hi%20Farhan%2C%20I%27m%20interested%20in%20the%20Shopify%20Store%20QA%20Standard%20package%20%28Full%20Store%20Test%2C%20%24120%29." target="_blank" rel="noopener">or ask on WhatsApp</a></div>
+        <div class="pk"><span class="pk-tier">Premium</span><h3>Launch-Ready QA</h3><p class="pk-price"><b>$250</b></p><ul><li>Up to 50 pages, all browsers and devices</li><li>UX suggestions</li><li>Retest after your fixes</li><li>10 min screen recording</li><li>3 revisions</li></ul><p class="pk-days">⏱ Delivery in 5 days</p><a class="pk-wa" href="https://wa.me/923052820035?text=Hi%20Farhan%2C%20I%27m%20interested%20in%20the%20Shopify%20Store%20QA%20Premium%20package%20%28Launch-Ready%20QA%2C%20%24250%29." target="_blank" rel="noopener">or ask on WhatsApp</a></div>
       </div>
     </div>
     <h3 class="rv" style="margin:44px 0 16px;font-size:1.4rem">Other ways to work</h3>
@@ -751,7 +789,8 @@ background:linear-gradient(currentColor,currentColor) 0 0/18px 3px,linear-gradie
       <div class="rv-c rv"><div class="top2"><span class="stars">★★★★★</span><a class="src" href="https://www.upwork.com/freelancers/farhanahmedkhoso" target="_blank" rel="noopener">Upwork ↗</a></div><blockquote>"Farhan was very competent and I would recommend."</blockquote><div class="who">Upwork client</div><div class="meta">QA &amp; Figma alignment</div></div>
       <div class="rv-c rv"><div class="top2"><span class="stars">★★★★★</span><a class="src" href="https://www.freelancer.com/u/farhanahmedkhoso" target="_blank" rel="noopener">Freelancer.com ↗</a></div><blockquote>"Good work. Will hire him again."</blockquote><div class="who">Anil</div><div class="meta">Web App Testing</div></div>
     </div>
-  </div>
+    <p class="rv-cta rv" style="text-align:center;margin-top:10px"><a class="btn g" href="/review/">Worked with me? Leave a review →</a></p>
+</div>
 </section>
 
 <section class="s" id="blog">
@@ -832,6 +871,33 @@ background:linear-gradient(currentColor,currentColor) 0 0/18px 3px,linear-gradie
   <div>Sukkur, PK — <span id="clock">--:--</span> PKT</div>
   <div>© 2026 Farhan Ahmed Khoso · Senior QA Engineer</div>
 </footer>
+<div class="cart-ov" hidden></div>
+<aside class="cart" id="cart" aria-label="Your order" aria-hidden="true">
+  <div class="cart-h"><h2>Your order</h2><button class="cart-x" type="button" aria-label="Close cart">✕</button></div>
+  <div class="cart-body">
+    <ul class="cart-items"></ul>
+    <p class="cart-empty">Your cart is empty. Add a package from <a href="#ways">Packages &amp; Pricing</a>.</p>
+    <div class="cart-total"><span>Total</span><b>$0</b></div>
+    <form class="cart-f" id="cartf" novalidate>
+      <h3>Testing brief</h3>
+      <p class="cart-note">Tell me what to test. I'll check the scope and email you an invoice. Work starts after payment.</p>
+      <label>Website or app link *<input name="Link" type="text" required placeholder="https://… or App Store / TestFlight link"></label>
+      <label>Devices &amp; browsers<input name="Devices" type="text" placeholder="e.g. iPhone + Android, Chrome, Safari"></label>
+      <label>Main flows to test *<textarea name="Flows" rows="3" required placeholder="e.g. sign-up, login, checkout with discount code"></textarea></label>
+      <label>Test account (if needed)<input name="Test account" type="text" placeholder="A test login only, never your real password"></label>
+      <label>Deadline<input name="Deadline" type="text" placeholder="e.g. launch on 15 January"></label>
+      <div class="cart-2"><label>Your name *<input name="name" type="text" required autocomplete="name"></label><label>Email *<input name="email" type="email" required autocomplete="email"></label></div>
+      <label>Anything else<textarea name="Notes" rows="2"></textarea></label>
+      <fieldset class="cart-pay"><legend>Preferred payment</legend><label><input type="radio" name="Payment" value="Payoneer invoice (card or bank)" checked> Payoneer invoice <small>card or bank</small></label><label><input type="radio" name="Payment" value="Wise transfer"> Wise transfer</label></fieldset>
+      <input type="text" name="_honey" class="sr" tabindex="-1" autocomplete="off">
+      <button class="btn o cart-go" type="submit">Place order</button>
+      <p class="cart-err" role="alert" hidden></p>
+      <p class="cart-small">No payment now. You'll get an invoice by email after I confirm the scope.</p>
+    </form>
+    <div class="cart-ok" hidden><div class="cart-tick">✓</div><h3>Order received</h3><p>Thanks! I'll review your brief and email you a confirmation and an invoice (Payoneer or Wise). Testing starts as soon as it's paid.</p><p>Questions meanwhile? <a href="https://wa.me/923052820035" target="_blank" rel="noopener">WhatsApp me</a>.</p></div>
+  </div>
+</aside>
+
 
 <script>
 (function(){
@@ -945,6 +1011,35 @@ document.querySelectorAll('.wk-tabs,.pk-tabs').forEach(function(c){var i=documen
 var f=document.getElementById('qf'),t=document.getElementById('qf-t');if(f&&t){function rs(){t.style.height='auto';t.style.height=t.scrollHeight+'px'}t.addEventListener('input',rs);t.addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();f.requestSubmit()}});
 f.addEventListener('submit',function(e){e.preventDefault();var v=t.value.trim();if(!v){t.focus();return}window.open('https://wa.me/923052820035?text='+encodeURIComponent('Hi Farhan, I need QA testing for: '+v),'_blank','noopener')})}
 })();
+</script>
+<script>
+(function(){
+var EP='https://formsubmit.co/ajax/farhanahmedkhoso85@gmail.com';
+var G={'pk-web':'Website & SaaS QA','pk-app':'Mobile App QA','pk-shop':'Shopify Store QA'};
+var items=[];try{items=JSON.parse(sessionStorage.getItem('qa-cart')||'[]')}catch(e){}
+var cart=document.getElementById('cart'),ov=document.querySelector('.cart-ov'),cb=document.querySelector('.cartb'),ul=cart.querySelector('.cart-items'),f=document.getElementById('cartf'),ok=cart.querySelector('.cart-ok');
+function save(){try{sessionStorage.setItem('qa-cart',JSON.stringify(items))}catch(e){}}
+function money(n){return '$'+n.toLocaleString('en-US')}
+function render(){ul.innerHTML='';var t=0;items.forEach(function(it,i){t+=it.price;var li=document.createElement('li');li.innerHTML='<div><strong></strong><small></small></div><div style="text-align:right"><b></b><br><button class="cart-rm" type="button">Remove</button></div>';li.querySelector('strong').textContent=it.tier+' · '+it.name;li.querySelector('small').textContent=it.group;li.querySelector('b').textContent=money(it.price);li.querySelector('.cart-rm').onclick=function(){items.splice(i,1);save();render();sync()};ul.appendChild(li)});
+cart.querySelector('.cart-total b').textContent=money(t);var e=!items.length;cart.querySelector('.cart-empty').hidden=!e||!ok.hidden;cart.querySelector('.cart-total').hidden=e;f.hidden=e||!ok.hidden;cb.hidden=e&&ok.hidden;cb.querySelector('.cartn').textContent=items.length}
+function open(){cart.classList.add('on');cart.setAttribute('aria-hidden','false');ov.hidden=false;requestAnimationFrame(function(){ov.classList.add('on')});document.body.classList.add('cart-open');setTimeout(function(){cart.querySelector('.cart-x').focus()},300)}
+function close(){cart.classList.remove('on');cart.setAttribute('aria-hidden','true');ov.classList.remove('on');setTimeout(function(){ov.hidden=true},300);document.body.classList.remove('cart-open')}
+cb.onclick=open;ov.onclick=close;cart.querySelector('.cart-x').onclick=close;addEventListener('keydown',function(e){if(e.key==='Escape'&&cart.classList.contains('on'))close()});
+document.querySelectorAll('.pk').forEach(function(card){var panel=card.closest('.pk-panel');var it={group:G[panel.id]||'QA package',tier:card.querySelector('.pk-tier').textContent.trim(),name:card.querySelector('h3').textContent.trim(),price:parseInt(card.querySelector('.pk-price b').textContent.replace(/[^0-9]/g,''),10)};it.id=panel.id+'-'+it.tier;
+var wa=card.querySelector('.pk-wa');var box=document.createElement('div');box.className='pk-actions';var b=document.createElement('button');b.type='button';b.className='btn o pk-add';b.textContent='Add to cart';box.appendChild(b);wa.parentNode.insertBefore(box,wa);box.appendChild(wa);
+function st(){var inc=items.some(function(x){return x.id===it.id});b.textContent=inc?'Added ✓ View cart':'Add to cart';b.classList.toggle('added',inc)}card._st=st;st();
+b.onclick=function(){ok.hidden=true;if(!items.some(function(x){return x.id===it.id})){items.push(it);save();render();cb.classList.remove('bump');void cb.offsetWidth;cb.classList.add('bump')}sync();open()}});
+function sync(){document.querySelectorAll('.pk').forEach(function(c){c._st&&c._st()})}
+render();
+f.addEventListener('submit',function(e){e.preventDefault();var bad=false;f.querySelectorAll('[required]').forEach(function(x){var v=x.value.trim();var b2=!v||(x.type==='email'&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v));x.classList.toggle('bad',b2);if(b2&&!bad){bad=true;x.focus()}});var er=f.querySelector('.cart-err');if(bad){er.textContent='Please fill in the highlighted fields.';er.hidden=false;return}er.hidden=true;
+var fd=new FormData(f);if(fd.get('_honey'))return;fd.delete('_honey');var tot=items.reduce(function(a,x){return a+x.price},0);
+var data={_subject:'New QA order: '+items.map(function(x){return x.group+' '+x.tier}).join(', ')+' ('+money(tot)+')','Packages':items.map(function(x){return x.group+' · '+x.tier+' · '+x.name+' · '+money(x.price)}).join(' | '),'Total':money(tot),_template:'table',_captcha:'false',_autoresponse:'Thanks for your order! I have received your testing brief and will email you a confirmation and invoice shortly. – Farhan Ahmed Khoso, QA Engineer'};fd.forEach(function(v,k){data[k]=v});
+var go=f.querySelector('.cart-go');go.disabled=true;go.textContent='Sending…';
+fetch(EP,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)}).then(function(r){return r.json()}).then(function(j){if(j.success===false||j.success==='false')throw new Error(j.message||'failed');items=[];save();f.reset();f.hidden=true;ok.hidden=false;render();sync();if(window.gtag)gtag('event','order_placed',{value:tot,currency:'USD'})}).catch(function(){er.innerHTML='Sorry, the order could not be sent. Please <a href="https://wa.me/923052820035" target="_blank" rel="noopener">message me on WhatsApp</a> instead.';er.hidden=false}).finally(function(){go.disabled=false;go.textContent='Place order'})});
+})();
+</script>
+<script>
+(function(){var g=document.querySelector('.reviews');if(!g)return;fetch('/reviews.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){(d.reviews||[]).filter(function(r){return r.show}).reverse().forEach(function(r){var c=document.createElement('div');c.className='rv-c rv in';var n=Math.max(1,Math.min(5,parseInt(r.rating,10)||5));c.innerHTML='<div class="top2"><span class="stars"></span><span class="src vo">Verified order</span></div><blockquote></blockquote><div class="who"></div><div class="meta"></div>';c.querySelector('.stars').textContent='★★★★★'.slice(0,n);c.querySelector('blockquote').textContent='"'+r.review+'"';c.querySelector('.who').textContent=r.name;c.querySelector('.meta').textContent=[r.role,r.project].filter(Boolean).join(' · ');g.prepend(c)})}).catch(function(){})})();
 </script>
 </body>
 </html>
