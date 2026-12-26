@@ -366,6 +366,68 @@ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' vie
 @keyframes phd{0%{opacity:1;top:0}96%{opacity:1;top:calc(100% - 9px)}100%{opacity:0;top:calc(100% - 9px)}}
 @media(prefers-reduced-motion:reduce){.logo.sig text{animation:none;stroke-dashoffset:0;fill-opacity:1;stroke-width:0}.logo.sig .swash{animation:none;stroke-dashoffset:0}.ph-wrap.arm pre{clip-path:none}.ph-wrap .phead{display:none}.pill a{transition:none}}
 @media(max-width:440px){.logo.sig{height:44px;padding:0 7px}.logo.sig svg{width:76px;height:30px}.hr{gap:6px}.cta{padding-left:14px!important;padding-right:14px!important;font-size:12px!important}}
+
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+/* 1 direction fill */
+.btn.g,.soc a{position:relative;overflow:hidden;isolation:isolate}
+.btn.g::before,.soc a::before{content:"";position:absolute;left:var(--fx,50%);top:var(--fy,50%);width:var(--fd,300px);height:var(--fd,300px);border-radius:50%;background:var(--orange);transform:translate(-50%,-50%) scale(0);transition:transform .45s cubic-bezier(.2,.8,.2,1);z-index:-1}
+.btn.g:hover::before,.soc a:hover::before{transform:translate(-50%,-50%) scale(1)}
+.btn.g:hover,.soc a:hover{color:#fff;border-color:transparent}
+.soc a:hover{background:var(--card)}
+/* 2 split button */
+.btn.split{position:relative;padding-right:62px}
+.btn.split .sp-ar{position:absolute;right:5px;top:5px;bottom:5px;aspect-ratio:1;border-radius:50%;background:#fff;color:var(--orange);display:grid;place-items:center;font-size:17px;transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s}
+.btn.split:hover .sp-ar{transform:translateX(16px) rotate(-45deg);box-shadow:0 6px 16px rgba(255,138,0,.35)}
+.btn.split:hover{padding-right:62px}
+/* 3 sliding selection */
+.wk-tabs,.pk-tabs{position:relative}
+.tab-ind{position:absolute;top:6px;bottom:6px;left:0;width:0;border-radius:999px;background:var(--orange);box-shadow:0 6px 16px rgba(255,138,0,.35);transition:transform .45s cubic-bezier(.2,.8,.2,1),width .45s cubic-bezier(.2,.8,.2,1);z-index:0}
+.wk-tab,.pk-tab{position:relative;z-index:1}
+.has-ind .wk-tab.on,.has-ind .pk-tab.on{background:transparent}
+/* 4 spinning stamp */
+.stamp{position:absolute;left:1%;bottom:6%;width:118px;height:118px;z-index:3;display:grid;place-items:center}
+.stamp svg{position:absolute;inset:0;animation:spin 16s linear infinite}
+.stamp text{font:700 10.5px var(--mono);letter-spacing:.14em;fill:var(--ink)}
+.stamp span{width:46px;height:46px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-size:22px;font-weight:800;box-shadow:0 8px 20px rgba(255,138,0,.35)}
+.stamp:hover svg{animation-duration:4s}
+@keyframes spin{to{transform:rotate(360deg)}}
+/* 5+6 resizing field + focus line */
+.qf{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap;margin-top:22px;max-width:520px}
+.qf-box{position:relative;flex:1 1 260px;background:var(--card);border-radius:18px;padding:14px 18px 12px}
+.qf textarea{width:100%;border:0;background:transparent;resize:none;font:500 16px Outfit,system-ui,sans-serif;color:var(--ink);line-height:1.45;outline:none;overflow:hidden;min-height:24px;max-height:180px;transition:height .2s}
+.qf textarea::placeholder{color:var(--soft)}
+.qf-line{position:absolute;left:18px;right:18px;bottom:8px;height:2px;border-radius:2px;background:var(--orange);transform:scaleX(0);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.qf-box:focus-within .qf-line{transform:scaleX(1)}
+.qf .btn{margin:0}
+/* 7 card slide-in */
+.sc.rv:not(.in):nth-child(3n+1),.smp.rv:not(.in):nth-child(3n+1),.bp.rv:not(.in):nth-child(3n+1),.cs.rv:not(.in):nth-child(3n+1){transform:translate(-46px,24px) rotate(-1.5deg)}
+.sc.rv:not(.in):nth-child(3n),.smp.rv:not(.in):nth-child(3n),.bp.rv:not(.in):nth-child(3n),.cs.rv:not(.in):nth-child(3n){transform:translate(46px,24px) rotate(1.5deg)}
+.sc.rv:nth-child(3n+2),.smp.rv:nth-child(3n+2),.bp.rv:nth-child(3n+2),.cs.rv:nth-child(3n+2){transition-delay:.08s}
+.sc.rv:nth-child(3n),.smp.rv:nth-child(3n),.bp.rv:nth-child(3n),.cs.rv:nth-child(3n){transition-delay:.16s}
+/* 8 viewfinder */
+.pj .tile::after{content:"";position:absolute;inset:26px;z-index:2;pointer-events:none;opacity:0;transition:inset .4s cubic-bezier(.2,.8,.2,1),opacity .25s;
+background:linear-gradient(currentColor,currentColor) 0 0/18px 3px,linear-gradient(currentColor,currentColor) 0 0/3px 18px,linear-gradient(currentColor,currentColor) 100% 0/18px 3px,linear-gradient(currentColor,currentColor) 100% 0/3px 18px,linear-gradient(currentColor,currentColor) 0 100%/18px 3px,linear-gradient(currentColor,currentColor) 0 100%/3px 18px,linear-gradient(currentColor,currentColor) 100% 100%/18px 3px,linear-gradient(currentColor,currentColor) 100% 100%/3px 18px;background-repeat:no-repeat}
+.pj:hover .tile::after{inset:12px;opacity:.9}
+.pj.newp .tile::after{display:none}
+/* 9 built underline */
+.contact p a,.cs a,.smp a,.feat figcaption a,.bps+p a{text-decoration:none!important;background:linear-gradient(currentColor,currentColor) 0 100%/100% 1.5px no-repeat;transition:background-size .4s cubic-bezier(.6,0,.2,1)}
+.contact p a:hover,.cs a:hover,.smp a:hover,.feat figcaption a:hover{background-size:0 1.5px;background-position:100% 100%;animation:bul .7s .35s forwards}
+@keyframes bul{from{background-size:0 1.5px;background-position:0 100%}to{background-size:100% 1.5px;background-position:0 100%}}
+.cs a,.smp a{background-size:0 1.5px}.cs a:hover,.smp a:hover{animation:none;background-size:100% 1.5px;background-position:0 100%}
+/* 10 swelling ring */
+.cta,.hero .btn.o{animation:swell 3.2s ease-out infinite}
+.cta:hover,.hero .btn.o:hover{animation:swell 1.1s ease-out infinite}
+@keyframes swell{0%{box-shadow:0 8px 20px rgba(255,138,0,.3),0 0 0 0 rgba(255,138,0,.45)}70%,100%{box-shadow:0 8px 20px rgba(255,138,0,.3),0 0 0 16px rgba(255,138,0,0)}}
+/* 11 row to ticket */
+.fqs{counter-reset:q}
+.fq{transition:background .35s,color .35s,transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.fq summary::before{counter-increment:q;content:counter(q,decimal-leading-zero);font:700 13px var(--mono);color:var(--orange);margin-right:14px;vertical-align:1px}
+.fq[open]{background:#0d2b66;color:#fff;transform:scale(1.015);box-shadow:0 16px 34px rgba(13,43,102,.25)}
+.fq[open] p{color:#cfdaf0;border-top:2px dashed rgba(255,255,255,.28);padding-top:14px;margin-top:14px;position:relative}
+.fq[open] p::before,.fq[open] p::after{content:"";position:absolute;top:-10px;width:18px;height:18px;border-radius:50%;background:var(--bg)}
+.fq[open] p::before{left:-31px}.fq[open] p::after{right:-31px}
+.fq[open] summary::after{color:#ffb04d}
+@media(prefers-reduced-motion:reduce){.stamp svg,.cta,.btn.o{animation:none!important}.sc.rv,.smp.rv,.bp.rv,.cs.rv{transform:none!important}}
 </style>
 </head>
 <body>
@@ -405,7 +467,7 @@ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' vie
     </div>
     <div class="trust"><span class="ts">★ 5.0 rated on</span><b>Upwork</b><b>Freelancer.com</b><b>Fiverr</b><b>LinkedIn</b></div>
   </div>
-  <div class="scene"><div class="me"><img src="https://avatars.githubusercontent.com/QAFarhan?s=160" alt="Farhan Ahmed Khoso" width="56" height="56"><div><b>Hi, I'm Farhan</b><span>Your QA partner</span></div></div>
+  <div class="scene"><div class="stamp" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="stc" d="M60 60 m-44 0 a44 44 0 1 1 88 0 a44 44 0 1 1 -88 0"/></defs><text><textPath href="#stc">AVAILABLE FOR WORK • 11+ YEARS QA • 5.0 RATED •</textPath></text></svg><span>✓</span></div><div class="me"><img src="https://avatars.githubusercontent.com/QAFarhan?s=160" alt="Farhan Ahmed Khoso" width="56" height="56"><div><b>Hi, I'm Farhan</b><span>Your QA partner</span></div></div>
     <svg viewBox="0 0 640 560">
       <defs>
         <linearGradient id="dk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ece6de"/></linearGradient>
@@ -732,6 +794,7 @@ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' vie
       <h2>Let's work<br>together! <a href="https://wa.me/923052820035" target="_blank" rel="noopener" aria-label="Message me on WhatsApp">→</a></h2>
       <p>Send me your app or store link and your launch date. I'll reply with a short test plan.</p>
       <p style="margin-top:10px">Prefer email? <a href="mailto:farhanahmedkhoso85@gmail.com?subject=QA%20testing%20enquiry" style="text-decoration:underline">farhanahmedkhoso85@gmail.com</a></p>
+      <form class="qf" id="qf"><label for="qf-t" class="sr">Your project</label><div class="qf-box"><textarea id="qf-t" rows="1" placeholder="Paste your website or app link and launch date…" required></textarea><span class="qf-line"></span></div><button class="btn o split" type="submit">Send on WhatsApp →</button></form>
       <div class="soc">
         <a href="https://calendly.com/farhanahmedkhoso85/30min" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 2h2v2h6V2h2v2h3v18H4V4h3zm-1 8v10h12V10zm2 2h3v3H8z"/></svg>Book a call</a>
         <a href="Farhan-Ahmed-Khoso-QA-Engineer-CV.pdf" download><svg viewBox="0 0 24 24" fill="currentColor"><path d="M11 3h2v10l3.5-3.5 1.4 1.4L12 16.8l-5.9-5.9 1.4-1.4L11 13zM4 19h16v2H4z"/></svg>CV</a>
@@ -868,6 +931,19 @@ function set(col){if(col===state)return;var first=links.map(function(a){return a
 function upd(){set(ok&&scrollY<80)}
 function chk(){ok=fits();state=null;top.classList.remove('col');var s=ok&&scrollY<80;top.classList.toggle('col',s);state=s}
 chk();addEventListener('scroll',upd,{passive:true});addEventListener('resize',chk);})();
+</script>
+<script>
+(function(){
+/* 1 direction fill origin */
+document.querySelectorAll('.btn.g,.soc a').forEach(function(b){function o(e){var r=b.getBoundingClientRect();b.style.setProperty('--fx',(e.clientX-r.left)+'px');b.style.setProperty('--fy',(e.clientY-r.top)+'px');b.style.setProperty('--fd',(Math.hypot(r.width,r.height)*2.1)+'px')}b.addEventListener('mouseenter',o);b.addEventListener('mouseleave',o)});
+/* 2 split buttons */
+document.querySelectorAll('.btn.o').forEach(function(b){if(b.classList.contains('pk-btn'))return;var t=b.lastChild;if(t&&t.nodeType===3&&/→\s*$/.test(t.textContent)){t.textContent=t.textContent.replace(/\s*→\s*$/,'');var sp=document.createElement('span');sp.className='sp-ar';sp.setAttribute('aria-hidden','true');sp.textContent='→';b.appendChild(sp);b.classList.add('split')}});
+/* 3 sliding selection */
+document.querySelectorAll('.wk-tabs,.pk-tabs').forEach(function(c){var i=document.createElement('i');i.className='tab-ind';c.prepend(i);c.classList.add('has-ind');function mv(){var a=c.querySelector('.on');if(!a)return;i.style.width=a.offsetWidth+'px';i.style.transform='translateX('+a.offsetLeft+'px)'}mv();c.addEventListener('click',function(){setTimeout(mv,0)});c.addEventListener('keydown',function(){setTimeout(mv,0)});addEventListener('resize',mv);addEventListener('load',mv);if(document.fonts)document.fonts.ready.then(mv)});
+/* 5 resizing field */
+var f=document.getElementById('qf'),t=document.getElementById('qf-t');if(f&&t){function rs(){t.style.height='auto';t.style.height=t.scrollHeight+'px'}t.addEventListener('input',rs);t.addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();f.requestSubmit()}});
+f.addEventListener('submit',function(e){e.preventDefault();var v=t.value.trim();if(!v){t.focus();return}window.open('https://wa.me/923052820035?text='+encodeURIComponent('Hi Farhan, I need QA testing for: '+v),'_blank','noopener')})}
+})();
 </script>
 </body>
 </html>
