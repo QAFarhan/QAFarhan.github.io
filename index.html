@@ -470,6 +470,7 @@ body.cart-open{overflow:hidden}.cart [hidden]{display:none!important}
 .payflow li:not(:last-child)::after{content:"";position:absolute;top:17px;left:44px;right:-8px;border-top:2px dashed var(--line)}
 .payflow b{display:block;font-size:1.02rem}.payflow span{display:block;color:var(--soft);font-size:14.5px;margin-top:4px}
 @media(max-width:800px){.payflow ol{grid-template-columns:1fr}.payflow li:not(:last-child)::after{display:none}}
+.fnav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin:0 auto 16px;max-width:900px;padding:0 16px}.fnav a{color:var(--ink);font-weight:500}.fnav a:hover{color:var(--orange)}
 </style>
 </head>
 <body>
@@ -882,6 +883,7 @@ body.cart-open{overflow:hidden}.cart [hidden]{display:none!important}
 
 <footer>
   <a class="up" href="#top" aria-label="Back to top">↑</a>
+  <nav class="fnav" aria-label="Footer"><a href="#services">Services</a><a href="#work">Work</a><a href="#ways">Pricing</a><a href="/blog/">Blog</a><a href="#book">Book a call</a><a href="/review/">Leave a review</a><a href="#contact">Contact</a><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Service</a></nav>
   <div>Sukkur, PK — <span id="clock">--:--</span> PKT</div>
   <div>© 2026 Farhan Ahmed Khoso · Senior QA Engineer</div>
 </footer>
@@ -906,7 +908,7 @@ body.cart-open{overflow:hidden}.cart [hidden]{display:none!important}
       <input type="text" name="_honey" class="sr" tabindex="-1" autocomplete="off">
       <button class="btn o cart-go" type="submit">Place order</button>
       <p class="cart-err" role="alert" hidden></p>
-      <p class="cart-small">No payment now. After I confirm the scope you'll get a Payoneer or Wise invoice. <a href="#payment" onclick="document.querySelector('.cart-x').click()">How payment works</a></p>
+      <p class="cart-small">By placing an order you agree to the <a href="/terms/" target="_blank">Terms</a> and <a href="/privacy/" target="_blank">Privacy Policy</a>. No payment now. After I confirm the scope you'll get a Payoneer or Wise invoice. <a href="#payment" onclick="document.querySelector('.cart-x').click()">How payment works</a></p>
     </form>
     <div class="cart-ok" hidden><div class="cart-tick">✓</div><h3>Order received</h3><p>Thanks! I'll review your brief and email you a confirmation and an invoice (Payoneer or Wise). Testing starts as soon as it's paid.</p><p>Questions meanwhile? <a href="https://wa.me/923052820035" target="_blank" rel="noopener">WhatsApp me</a>.</p></div>
   </div>
