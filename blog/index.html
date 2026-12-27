@@ -29,14 +29,23 @@ table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--card);b
 .hire{background:var(--ink);color:#fff;border-radius:22px;padding:28px;margin-top:40px}.hire a{color:var(--orange);font-weight:700}
 footer{text-align:center;color:var(--soft);padding:30px}
 .post{display:grid;grid-template-columns:220px 1fr;gap:20px;align-items:center}.post img{width:100%;height:auto;border-radius:14px}@media(max-width:640px){.post{grid-template-columns:1fr}}
+.pg{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin:34px 0 10px}
+.pg button{font:inherit;font-weight:600;min-width:44px;height:44px;padding:0 14px;border-radius:999px;border:1.5px solid rgba(61,53,48,.18);background:var(--card);color:inherit;cursor:pointer;transition:transform .2s,background .2s}
+.pg button:hover:not([disabled]){transform:translateY(-2px);border-color:#ff8a00}
+.pg button[aria-current=page]{background:#ff8a00;border-color:#ff8a00;color:#fff}
+.pg button[disabled]{opacity:.35;cursor:default}
+.pg-info{width:100%;text-align:center;font-size:14px;opacity:.7;margin-top:6px}
+.post[hidden]{display:none!important}
 </style>
-</head>
-<body>
-<header><a class="logo" href="/">QA</a><a class="cta" href="https://wa.me/923052820035" target="_blank" rel="noopener">Hire me</a></header>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/blog/notebook.css"></head>
+<body class="bindex">
+<header><a class="logo" href="/">Farhan</a><nav class="bnav" aria-label="Main"><a href="/about/">About</a><a href="/services/">Services</a><a href="/work/">Work</a><a href="/blog/" aria-current="page">Blog</a><a href="/contact/">Contact</a></nav><a class="cta" href="https://wa.me/923052820035" target="_blank" rel="noopener">Hire me</a></header>
 <main>
 <span class="label">Blog</span>
 <h1>QA &amp; Software Testing Blog</h1>
 <p class="meta">Practical notes on AI chatbot testing, automation, regression, exploratory and accessibility testing, bug reporting, UAT, website, mobile app and Shopify testing from Farhan Ahmed Khoso, Senior QA Engineer.</p>
+<span class="bnote">Everything here comes from real projects. Grab a coffee.</span>
+<div class="bgrid">
 <a class="post" href="/blog/woocommerce-store-testing/"><img src="https://images.pexels.com/photos/6289025/pexels-photo-6289025.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" width="1200" height="630" loading="lazy" style="object-fit:cover;aspect-ratio:1200/630;height:auto"><div><span class="label">E-commerce</span><h2>WooCommerce Store Testing Checklist Before You Go Live</h2><p>A practical WooCommerce testing checklist: products, cart, checkout, payment gateways in test mode, coupons, shipping, tax, emails and plugin conflicts.</p></div></a>
 <a class="post" href="/blog/ai-in-software-testing/"><img src="https://images.pexels.com/photos/8386437/pexels-photo-8386437.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" width="1200" height="630" loading="lazy" style="object-fit:cover;aspect-ratio:1200/630;height:auto"><div><span class="label">AI testing</span><h2>How I Use AI in Software Testing (and Where I Don&#x27;t Trust It)</h2><p>A practical look at using AI tools like Claude with Playwright in QA: test ideas, edge cases, test cases and scripts, plus the checks that still need a human.</p></div></a>
 <a class="post" href="/blog/responsive-design-testing/"><img src="https://images.pexels.com/photos/326518/pexels-photo-326518.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" width="1200" height="630" loading="lazy" style="object-fit:cover;aspect-ratio:1200/630;height:auto"><div><span class="label">Web testing</span><h2>Responsive Design Testing: Breakpoints, Real Devices and Common Bugs</h2><p>How to test a responsive website properly: which screen sizes to check, why browser device mode is not enough, and the layout bugs I find most often.</p></div></a>
@@ -63,9 +72,17 @@ footer{text-align:center;color:var(--soft);padding:30px}
 <a class="post" href="/blog/shopify-store-qa-checklist/"><img src="https://images.pexels.com/photos/6214472/pexels-photo-6214472.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" width="1200" height="630" loading="lazy" style="object-fit:cover;aspect-ratio:1200/630;height:auto"><div><span class="label">E-commerce QA</span><h2>Shopify Store QA Checklist Before You Launch</h2><p>A practical pre-launch QA checklist for Shopify stores: products, cart, checkout, payments, shipping, taxes, emails, mobile, speed and legal pages, from a QA engineer who tests stores before launch.</p></div></a>
 <a class="post" href="/blog/how-to-write-a-bug-report/"><img src="https://images.pexels.com/photos/34803990/pexels-photo-34803990.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" width="1200" height="630" loading="lazy" style="object-fit:cover;aspect-ratio:1200/630;height:auto"><div><span class="label">Bug reporting</span><h2>How to Write a Bug Report Developers Can Fix Fast (Template + Example)</h2><p>A practical bug report template from a senior QA engineer: Title, Steps, Actual, Expected, Browsers and Screenshot, with a real example and the mistakes that slow developers down.</p></div></a>
 <a class="post" href="/blog/uat-checklist/"><img src="https://images.pexels.com/photos/8070723/pexels-photo-8070723.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" width="1200" height="630" loading="lazy" style="object-fit:cover;aspect-ratio:1200/630;height:auto"><div><span class="label">UAT</span><h2>User Acceptance Testing (UAT) Checklist Before You Launch a Website or App</h2><p>A practical UAT checklist from a senior QA engineer: what user acceptance testing is, who should do it, and the checks to run on your website or mobile app before go-live.</p></div></a>
+</div>
+<nav class="pg" id="pg" aria-label="Blog pages"></nav>
 <div class="hire"><h2 style="margin-top:0">Need a QA engineer for your website or app?</h2><p>I'm Farhan Ahmed Khoso, a senior QA engineer and software tester with 11+ years and 300+ projects. Send me your link and launch date on <a href="https://wa.me/923052820035" target="_blank" rel="noopener">WhatsApp</a>, <a href="https://calendly.com/farhanahmedkhoso85/30min" target="_blank" rel="noopener">book a call</a> or <a href="mailto:farhanahmedkhoso85@gmail.com?subject=QA%20testing%20enquiry">email</a>, and I'll reply with a short test plan.</p><p><a href="/">← Back to my portfolio</a> · <a href="/blog/">All articles</a></p></div>
 </main>
 <footer>© 2026 Farhan Ahmed Khoso · <a href="/">qafarhan.github.io</a> · <a href="/blog/">Blog</a> · <a href="/#ways">Pricing</a> · <a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms of Service</a></footer>
 <script>try{var s=JSON.parse(localStorage.getItem('qa-pages')||'{}');s['/blog/']=1;localStorage.setItem('qa-pages',JSON.stringify(s))}catch(e){}</script>
+<script>(function(){var PER=8,posts=[].slice.call(document.querySelectorAll('a.post')),nav=document.getElementById('pg');if(!nav||posts.length<=PER)return;var pages=Math.ceil(posts.length/PER);
+function cur(){var n=parseInt(new URLSearchParams(location.search).get('page'),10);return n>=1&&n<=pages?n:1}
+function btn(label,n,dis,curr,aria){var b=document.createElement('button');b.type='button';b.textContent=label;if(aria)b.setAttribute('aria-label',aria);if(dis)b.disabled=true;if(curr)b.setAttribute('aria-current','page');else if(!dis)b.onclick=function(){go(n,true)};return b}
+function render(p){posts.forEach(function(a,i){a.hidden=!(i>=(p-1)*PER&&i<p*PER)});nav.innerHTML='';nav.appendChild(btn('\u2190 Prev',p-1,p===1,false,'Previous page'));for(var i=1;i<=pages;i++)nav.appendChild(btn(String(i),i,false,i===p,'Page '+i));nav.appendChild(btn('Next \u2192',p+1,p===pages,false,'Next page'));var info=document.createElement('div');info.className='pg-info';info.textContent='Showing '+((p-1)*PER+1)+'\u2013'+Math.min(p*PER,posts.length)+' of '+posts.length+' articles';nav.appendChild(info)}
+function go(p,push){render(p);if(push){var u=new URL(location.href);if(p===1)u.searchParams.delete('page');else u.searchParams.set('page',p);history.pushState({p:p},'',u);posts[(p-1)*PER].scrollIntoView({behavior:'smooth',block:'start'});window.scrollBy(0,-90)}}
+window.addEventListener('popstate',function(){render(cur())});render(cur())})();</script>
 </body>
 </html>
