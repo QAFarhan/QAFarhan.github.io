@@ -260,7 +260,7 @@ footer .up{display:inline-grid;place-items:center;width:46px;height:46px;border-
 .cur-ring.big{width:60px;height:60px;margin:-30px 0 0 -30px;border-color:var(--navy);background:rgba(31,58,122,.1)}
 .cur-on .cur-dot,.cur-on .cur-ring{opacity:1}
 .bps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.bp{background:var(--card);border-radius:22px;padding:14px 14px 20px;display:block;transition:transform .25s,box-shadow .25s}.bp:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(42,36,32,.08)}.bp img{width:100%;height:auto;border-radius:14px;display:block}.bp .tag{display:block;margin:14px 6px 4px;font:700 .75rem var(--mono);text-transform:uppercase;color:var(--orange)}.bp h3{margin:0 6px;font-size:1.15rem}@media(max-width:900px){.bps{grid-template-columns:1fr}}
-@media(max-width:1500px){.pill a{padding:8px 8px;font-size:12px;letter-spacing:.01em}.pill a[href="#book"]{display:none}}@media(max-width:1420px){.pill a[href="#startups"],.pill a[href="#tools"]{display:none}}@media(max-width:1360px){.pill a{padding:7px 8px;font-size:11.5px}.wa span{display:none}.wa{padding:11px}.pill a[href="#startups"],.pill a[href="#tools"],.pill a[href="#book"]{display:none}}@media(max-width:1260px){.pill{display:none}}
+@media(max-width:1500px){.pill a{padding:8px 8px;font-size:12px;letter-spacing:.01em}}@media(max-width:1360px){.pill a{padding:7px 8px;font-size:11.5px}.wa span{display:none}.wa{padding:11px}.pill a[href="#startups"],.pill a[href="#tools"],}@media(max-width:980px){.pill{display:none}}
 
 /* --- animations --- */
 .prog{position:fixed;top:0;left:0;height:4px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--orange2),var(--orange));z-index:10000;box-shadow:0 0 12px rgba(255,138,0,.5)}
@@ -559,7 +559,7 @@ body.cart-open .quest{opacity:0;pointer-events:none}
 .burger span{display:block;width:18px;height:2px;border-radius:2px;background:var(--ink);transition:transform .3s,opacity .3s}
 .burger[aria-expanded=true] span:nth-child(1){transform:translateY(6px) rotate(45deg)}.burger[aria-expanded=true] span:nth-child(2){opacity:0}.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
 [data-theme=dark] .burger{background:rgba(34,39,51,.55);border-color:rgba(255,255,255,.09)}
-@media(max-width:1260px){.burger{display:flex}}
+@media(max-width:980px){.burger{display:flex}}
 .mnav{position:fixed;inset:0;z-index:990;background:rgba(246,239,230,.97);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);display:grid;place-items:center;padding:90px 24px 30px;overflow-y:auto;animation:mnin .3s ease}
 .mnav[hidden]{display:none}[data-theme=dark] .mnav{background:rgba(21,23,29,.97)}
 @keyframes mnin{from{opacity:0}to{opacity:1}}
@@ -568,6 +568,18 @@ body.cart-open .quest{opacity:0;pointer-events:none}
 .mnav-in a:hover,.mnav-in a.on{color:var(--orange)}
 @keyframes mnit{to{opacity:1;transform:none}}
 body.menu-open{overflow:hidden}body.menu-open .top{z-index:1000}
+.pill{overflow:visible}.dd{position:relative;display:flex}
+.dd-t .car{display:inline-block;width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);margin-left:7px;opacity:.6;transition:transform .25s}
+.dd:hover .car,.dd:focus-within .car{transform:translateY(1px) rotate(225deg)}
+.dd-m{position:absolute;top:calc(100% + 12px);left:50%;transform:translate(-50%,8px);min-width:250px;display:grid;gap:2px;padding:8px;border-radius:18px;background:rgba(255,250,243,.96);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.7);box-shadow:0 18px 40px rgba(107,74,42,.18);opacity:0;visibility:hidden;transition:opacity .22s,transform .22s,visibility .22s;z-index:5}
+.dd-m::before{content:"";position:absolute;left:0;right:0;top:-14px;height:14px}
+.dd:hover .dd-m,.dd:focus-within .dd-m{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.pill .dd-m a{display:block;text-transform:none;letter-spacing:0;font-size:14.5px;font-weight:700;padding:10px 14px;border-radius:12px;white-space:nowrap;text-align:left}
+.pill .dd-m a small{display:block;font-size:12px;font-weight:500;color:var(--soft);margin-top:1px}
+.pill .dd-m a::before,.pill .dd-m a::after{display:none}
+.pill .dd-m a:hover{background:var(--bg);color:var(--orange)}.pill .dd-m a.on{color:var(--orange);background:var(--bg)}
+[data-theme=dark] .dd-m{background:rgba(34,39,51,.97);border-color:rgba(255,255,255,.09)}
+.top.col .dd-m{display:none}.top.col .car{display:none}
 </style>
 </head>
 <body>
@@ -575,18 +587,11 @@ body.menu-open{overflow:hidden}body.menu-open .top{z-index:1000}
 <header class="top">
   <a class="logo sig" href="#top" aria-label="Farhan – back to top"><svg viewBox="0 0 150 56" aria-hidden="true"><text x="8" y="40">Farhan</text><path class="swash" d="M10 47 C50 54 100 52 142 41"/></svg></a>
   <nav class="pill" aria-label="Main navigation">
-    <a href="#about">About</a>
-    <a href="#services">Services</a>
-    <a href="#check">Free Check</a>
-    <a href="#startups">Startups</a>
-    <a href="#experience">Experience</a>
+    <div class="dd"><a class="dd-t" href="#about" aria-haspopup="true">About<i class="car" aria-hidden="true"></i></a><div class="dd-m"><a href="#about" data-l="About me">About me<small>Who I am</small></a><a href="#experience" data-l="Experience">Experience<small>11+ years in QA</small></a><a href="#reviews" data-l="Reviews">Reviews<small>What clients say</small></a></div></div>
+    <div class="dd"><a class="dd-t" href="#services" aria-haspopup="true">Services<i class="car" aria-hidden="true"></i></a><div class="dd-m"><a href="#services" data-l="All services">All services<small>Web, mobile, UAT & more</small></a><a href="#check" data-l="Free website check">Free website check<small>Instant score in 30s</small></a><a href="#startups" data-l="For startups">For startups<small>MVP to launch</small></a><a href="#tools" data-l="Tools & bug reports">Tools & bug reports<small>How I work</small></a></div></div>
     <a href="#work">Work</a>
-    <a href="#ways">Pricing</a>
-    <a href="#tools">Tools</a>
-    <a href="#reviews">Reviews</a>
+    <div class="dd"><a class="dd-t" href="#ways" aria-haspopup="true">Pricing<i class="car" aria-hidden="true"></i></a><div class="dd-m"><a href="#ways" data-l="Packages & pricing">Packages & pricing<small>Fixed packages & hourly</small></a><a href="#book" data-l="Book a call">Book a call<small>Free 30-min call</small></a><a href="#faq" data-l="FAQ">FAQ<small>Common questions</small></a></div></div>
     <a href="#blog">Blog</a>
-    <a href="#book">Book</a>
-    <a href="#faq">FAQ</a>
     <a href="#contact">Contact</a>
   </nav>
   <div class="hr">
@@ -1046,7 +1051,7 @@ body.menu-open{overflow:hidden}body.menu-open .top{z-index:1000}
     els.forEach(function(el){io.observe(el)});
     var links=document.querySelectorAll('.pill a');
     var map={}; links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a;});
-    var SM={about:'about',services:'services',check:'check',startups:'startups',experience:'experience',work:'work',ways:'ways',tools:'tools',reviews:'reviews',blog:'blog',book:'book',faq:'faq',contact:'contact'};var secs=[].slice.call(document.querySelectorAll('main section[id]'));var cur;function spyU(){var y=innerHeight*.4,id=null;secs.forEach(function(x){if(x.getBoundingClientRect().top<y)id=x.id});var k=id?SM[id]:null;if(k===cur)return;cur=k;links.forEach(function(a){a.classList.toggle('on',!!k&&map[k]===a)})}addEventListener('scroll',spyU,{passive:true});spyU();
+    var SM={about:'about',services:'services',check:'check',startups:'startups',experience:'experience',work:'work',ways:'ways',tools:'tools',reviews:'reviews',blog:'blog',book:'book',faq:'faq',contact:'contact'};var secs=[].slice.call(document.querySelectorAll('main section[id]'));var cur;function spyU(){var y=innerHeight*.4,id=null;secs.forEach(function(x){if(x.getBoundingClientRect().top<y)id=x.id});var k=id?SM[id]:null;if(k===cur)return;cur=k;links.forEach(function(a){a.classList.toggle('on',!!k&&map[k]===a)});document.querySelectorAll('.dd').forEach(function(d){d.querySelector('.dd-t').classList.toggle('on',!!d.querySelector('.dd-m a.on'))})}addEventListener('scroll',spyU,{passive:true});spyU();
   } else { els.forEach(function(el){el.classList.add('in')}); }
   var c=document.getElementById('clock');
   function tick(){try{c.textContent=new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Karachi',hour:'2-digit',minute:'2-digit'});}catch(e){}}
@@ -1240,7 +1245,7 @@ f.addEventListener('submit',function(e){e.preventDefault();var u=inp.value.trim(
 })();
 </script>
 <script>
-(function(){var b=document.querySelector('.burger'),m=document.getElementById('mnav'),inn=m.querySelector('.mnav-in');document.querySelectorAll('.pill a').forEach(function(a,i){var c=document.createElement('a');c.href=a.getAttribute('href');c.textContent=a.textContent;c.style.animationDelay=(i*30)+'ms';inn.appendChild(c)});
+(function(){var b=document.querySelector('.burger'),m=document.getElementById('mnav'),inn=m.querySelector('.mnav-in');[].slice.call(document.querySelectorAll('.pill a')).filter(function(a){return !a.classList.contains('dd-t')}).forEach(function(a,i){var c=document.createElement('a');c.href=a.getAttribute('href');c.textContent=a.dataset.l||a.textContent;c.style.animationDelay=(i*30)+'ms';inn.appendChild(c)});
 function set(o){m.hidden=!o;b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');document.body.classList.toggle('menu-open',o)}
 b.onclick=function(){set(m.hidden)};inn.addEventListener('click',function(e){if(e.target.tagName==='A')set(false)});addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden){set(false);b.focus()}});})();
 </script>
