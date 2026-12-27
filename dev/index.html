@@ -82,9 +82,9 @@ h1 .w{display:inline-block;opacity:0;transform:translateY(24px);animation:fadeUp
 .lv .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .lv .p{border-radius:8px;overflow:hidden;background:#faf6f0}
 .lv .p div{height:92px}
-.lv .p:nth-child(1) div{background:linear-gradient(160deg,#e9b8c9,#c0567d)}
-.lv .p:nth-child(2) div{background:linear-gradient(160deg,#cfe0c3,#6f9a5c)}
-.lv .p:nth-child(3) div{background:linear-gradient(160deg,#f4d9a6,#d39b3a)}
+.lv .p:nth-child(1) div{background:url(https://images.pexels.com/photos/35902071/pexels-photo-35902071.jpeg?auto=compress&cs=tinysrgb&w=400) center 20%/cover,linear-gradient(160deg,#e9b8c9,#c0567d)}
+.lv .p:nth-child(2) div{background:url(https://images.pexels.com/photos/33210512/pexels-photo-33210512.jpeg?auto=compress&cs=tinysrgb&w=400) center 20%/cover,linear-gradient(160deg,#cfe0c3,#6f9a5c)}
+.lv .p:nth-child(3) div{background:url(https://images.pexels.com/photos/35340689/pexels-photo-35340689.jpeg?auto=compress&cs=tinysrgb&w=400) center 20%/cover,linear-gradient(160deg,#f4d9a6,#d39b3a)}
 .lv .p p{font-size:11px;padding:6px 8px 0;font-weight:600}.lv .p small{display:block;font-size:11px;padding:0 8px 8px;color:#c0567d;font-weight:700}
 .handle{position:absolute;top:0;bottom:0;width:0;left:0;z-index:5}
 .handle::before{content:"";position:absolute;top:0;bottom:0;left:-1.5px;width:3px;background:var(--orange)}
@@ -155,7 +155,9 @@ h2::after{content:"";position:absolute;left:0;bottom:-12px;width:min(170px,60%);
 .proj.hide{display:none}
 .proj::before{content:"";position:absolute;top:-12px;left:50%;width:90px;height:24px;translate:-50% 0;rotate:-3deg;background:var(--tape);z-index:2}
 .shot{height:200px;border-radius:4px;overflow:hidden;position:relative;display:flex;flex-direction:column}
-.shot .sb{height:18px;background:rgba(0,0,0,.12);display:flex;gap:4px;align-items:center;padding:0 7px;flex:0 0 18px}
+.shot img{width:100%;flex:1;min-height:0;object-fit:cover;display:block;transition:transform .6s}.proj:hover .shot img{transform:scale(1.05)}
+.shot .cap{position:absolute;left:10px;bottom:10px;background:rgba(255,255,255,.92);font:700 13px Outfit;padding:4px 10px;border-radius:999px;box-shadow:0 4px 10px rgba(0,0,0,.15)}
+.shot{background:#efe6d8}.shot .sb{height:18px;background:#e6dccd;display:flex;gap:4px;align-items:center;padding:0 7px;flex:0 0 18px}
 .shot .sb i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.7)}
 .shot .in2{flex:1;padding:14px;display:flex;flex-direction:column;gap:8px}
 .shot .t{font:800 22px/1 Outfit;letter-spacing:-.02em}
@@ -272,7 +274,7 @@ footer a{font-weight:600}
           </div>
           <div class="layer lv" id="live">
             <div class="nv"><span class="brand">Bloom<em>&amp;</em>Co</span><span class="links"><span>New in</span><span>Unstitched</span><span>Sale</span></span><span class="cart"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#c0567d" stroke-width="2.2" stroke-linecap="round"><path d="M6 6h15l-2 9H8L6 3H3"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg><b id="cartn">2</b></span></div>
-            <div class="ban"><h4>Eid collection is here</h4><span>Shop now</span></div>
+            <div class="ban" style="background:linear-gradient(90deg,rgba(251,233,212,.97) 40%,rgba(251,233,212,0)),url(https://images.pexels.com/photos/20593503/pexels-photo-20593503.jpeg?auto=compress&cs=tinysrgb&w=600) right center/cover"><h4>Eid collection is here</h4><span>Shop now</span></div>
             <div class="grid">
               <div class="p"><div></div><p>Lawn 3-piece</p><small>Rs 4,500</small></div>
               <div class="p"><div></div><p>Embroidered shawl</p><small>Rs 3,200</small></div>
@@ -336,33 +338,33 @@ footer a{font-weight:600}
     </div>
     <div class="work" id="workgrid">
       <article class="proj rv" data-c="shopify">
-        <div class="shot s1"><div class="sb"><i></i><i></i><i></i></div><div class="in2"><span class="t">CaseCouture</span><div class="ln"></div><div class="row"><span></span><span></span><span></span></div></div></div>
+        <div class="shot"><div class="sb"><i></i><i></i><i></i></div><img src="https://images.pexels.com/photos/374140/pexels-photo-374140.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Colourful phone cases on display" loading="lazy" width="700" height="460"><span class="cap">CaseCouture</span></div>
         <h3>CaseCouture</h3><p>Shopify store for phone cases: product catalogue, collections and a clean mobile shopping flow.</p>
         <div class="meta"><span>Shopify</span><span>Store setup</span><span>Design</span></div>
       </article>
       <article class="proj rv" data-c="shopify">
-        <div class="shot s2"><div class="sb"><i></i><i></i><i></i></div><div class="in2"><span class="t">AL Rehman<br>Collection</span><div class="row"><span></span><span></span></div></div></div>
+        <div class="shot"><div class="sb"><i></i><i></i><i></i></div><img src="https://images.pexels.com/photos/29413592/pexels-photo-29413592.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Model in a traditional Pakistani dress" loading="lazy" width="700" height="460"><span class="cap">AL Rehman Collection</span></div>
         <h3>AL Rehman Collection</h3><p>Women's clothing store on Shopify: unstitched, stitched and festive collections, set up for Pakistani shoppers.</p>
         <div class="meta"><span>Shopify</span><span>Fashion</span><span>Collections</span></div>
       </article>
       <article class="proj rv" data-c="shopify">
-        <div class="shot s3"><div class="sb"><i></i><i></i><i></i></div><div class="in2"><span class="t">Eshaal<br>Collections</span><div class="row"><span></span><span></span><span></span></div></div></div>
+        <div class="shot"><div class="sb"><i></i><i></i><i></i></div><img src="https://images.pexels.com/photos/34182932/pexels-photo-34182932.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Model in a green eastern dress" loading="lazy" width="700" height="460"><span class="cap">Eshaal Collections</span></div>
         <h3>Eshaal Collections</h3><p>Shopify fashion store with products imported from suppliers, automatic pricing rules and products tagged by source.</p>
         <div class="meta"><span>Shopify</span><span>Product import</span><span>Automation</span></div>
         <p class="note2 hand">products sync from suppliers automatically</p>
       </article>
       <article class="proj rv" data-c="wordpress">
-        <div class="shot s4"><div class="sb"><i></i><i></i><i></i></div><div class="in2"><span class="t">AQUA MACH</span><div class="ln"></div><div class="ln" style="width:45%"></div><div class="row"><span></span><span></span></div></div></div>
+        <div class="shot"><div class="sb"><i></i><i></i><i></i></div><img src="https://images.pexels.com/photos/11066339/pexels-photo-11066339.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Glass of pure water under a tap" loading="lazy" width="700" height="460"><span class="cap">AQUA MACH website</span></div>
         <h3>AQUA MACH website</h3><p>WordPress business website: company pages, products and enquiry forms, built to work well on phones.</p>
         <div class="meta"><span>WordPress</span><span>Business site</span></div>
       </article>
       <article class="proj rv" data-c="other">
-        <div class="shot s5"><div class="sb"><i></i><i></i><i></i></div><div class="in2"><span>AQUA MACH &middot; desktop</span><div class="win"><div></div><div></div></div></div></div>
+        <div class="shot"><div class="sb"><i></i><i></i><i></i></div><img src="https://images.pexels.com/photos/7988086/pexels-photo-7988086.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Developer working on a computer" loading="lazy" width="700" height="460"><span class="cap">AQUA MACH desktop app</span></div></div>
         <h3>AQUA MACH desktop app</h3><p>A desktop application built for AQUA MACH to support their day-to-day business work.</p>
         <div class="meta"><span>Desktop app</span><span>Windows</span></div>
       </article>
       <article class="proj rv" data-c="other">
-        <div class="shot s6"><div class="sb"><i></i><i></i><i></i></div><div class="in2"><span class="t hand" style="font-family:Caveat;font-size:28px">I find the bugs&hellip;</span><div class="ln" style="background:rgba(255,138,0,.5)"></div><div class="row"><span style="background:#fff3a8"></span><span style="background:#fff"></span></div></div></div>
+        <div class="shot"><div class="sb"><i></i><i></i><i></i></div><img src="/og.png" alt="Farhan QA portfolio website preview" loading="lazy" width="700" height="460"><span class="cap">QA portfolio website</span></div>
         <h3>QA portfolio website</h3><p>My own QA site: hand-made design, 40+ pages, blog, online ordering and a free website check tool.</p>
         <div class="meta"><span>HTML/CSS/JS</span><span>GitHub Pages</span><span>Claude AI</span></div>
         <p class="note2 hand"><a href="https://qafarhan.github.io/" target="_blank" rel="noopener">see it live &rarr;</a></p>
