@@ -579,7 +579,12 @@ body.menu-open{overflow:hidden}body.menu-open .top{z-index:1000}
 .pill .dd-m a::before,.pill .dd-m a::after{display:none}
 .pill .dd-m a:hover{background:var(--bg);color:var(--orange)}.pill .dd-m a.on{color:var(--orange);background:var(--bg)}
 [data-theme=dark] .dd-m{background:rgba(34,39,51,.97);border-color:rgba(255,255,255,.09)}
-.top.col .dd-m{display:none}.top.col .car{display:none}
+.top.col .dd{flex-direction:row-reverse;align-items:center}
+.top.col .dd-m{top:-10px;left:auto;right:calc(100% + 14px);transform:translateX(8px)}
+.top.col .dd:hover .dd-m,.top.col .dd:focus-within .dd-m{transform:none}
+.top.col .dd-m::before{top:0;bottom:0;left:auto;right:-16px;width:16px;height:auto}
+.top.col .car{transform:translateY(-1px) rotate(135deg);margin-left:8px}
+.top.col .dd:hover .car,.top.col .dd:focus-within .car{transform:translateY(-1px) rotate(315deg)}
 .q-dots a{width:9px;height:9px;border-radius:50%;background:var(--line);transition:background .3s,transform .3s;display:block}.q-dots a.on{background:var(--orange)}.q-dots a:hover{transform:scale(1.4)}
 .q-list a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}.q-list a:hover{color:var(--orange)}
 .page-hero{padding:clamp(120px,14vw,170px) 0 clamp(10px,2vw,24px)}.page-hero h1{font-size:clamp(40px,6.4vw,84px);line-height:1;letter-spacing:-.03em;margin:14px 0 14px;max-width:16ch}.page-hero p{color:var(--soft);font-size:clamp(17px,1.6vw,20px);max-width:640px}
