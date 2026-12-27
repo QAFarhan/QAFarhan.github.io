@@ -603,46 +603,62 @@ body.menu-open{overflow:hidden}body.menu-open .top{z-index:1000}
 @media(max-width:520px){.feat-grid,.mini-steps{grid-template-columns:minmax(0,1fr)}}
 .pill a.cur{color:var(--orange)}
 
-.hx{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:center;overflow:hidden;margin:0 clamp(8px,1.4vw,18px);border-radius:0 0 34px 34px;color:#fff;isolation:isolate}
-.hx-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transform:scale(1.06);animation:hxzoom 18s ease-out forwards}
-@keyframes hxzoom{to{transform:scale(1)}}
-.hx-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,rgba(9,20,48,.96) 0%,rgba(9,20,48,.86) 42%,rgba(9,20,48,.45) 75%,rgba(9,20,48,.65) 100%)}
-.hx-in{width:min(1240px,92vw);margin:0 auto;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,60px);align-items:center;padding:130px 0 40px}
-.hx-pill{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(8px);border-radius:999px;padding:7px 14px;font-size:13.5px;font-weight:600}
-.hx-pill i{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 0 rgba(61,220,132,.7);animation:hxp 2s infinite}
-@keyframes hxp{70%{box-shadow:0 0 0 10px rgba(61,220,132,0)}100%{box-shadow:0 0 0 0 rgba(61,220,132,0)}}
-.hx-name{margin:22px 0 8px;font:700 13px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#ffb04d}
-.hx h1{font-size:clamp(42px,6.2vw,86px);line-height:1;letter-spacing:-.035em;font-weight:800;color:#fff;margin:0}
-.hx h1 em{font-style:normal;color:#ffb04d}
-.hx-sub{margin:20px 0 28px;font-size:clamp(17px,1.5vw,20px);color:rgba(255,255,255,.82);max-width:540px}
-.hx-btns{display:flex;gap:12px;flex-wrap:wrap}.hx-btns .btn{margin:0}
-.hx-ghost{background:rgba(255,255,255,.08)!important;color:#fff!important;border:1px solid rgba(255,255,255,.3)!important}.hx-ghost:hover{background:rgba(255,255,255,.16)!important}
-.hx-proof{display:flex;align-items:center;gap:14px;margin-top:30px}.hx-proof img{width:52px;height:52px;border-radius:50%;border:3px solid #ff8a00;object-fit:cover}.hx-proof b{display:block}.hx-proof span{color:rgba(255,255,255,.75);font-size:14px}.hx-proof .st{color:#ffb04d;letter-spacing:2px}
-.hx-r{position:relative;height:clamp(420px,46vw,540px)}
-.hx-card{position:absolute;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);-webkit-backdrop-filter:blur(16px) saturate(1.4);backdrop-filter:blur(16px) saturate(1.4);border-radius:22px;padding:18px 20px;box-shadow:0 30px 60px rgba(0,0,0,.35);animation:hxf 7s ease-in-out infinite}
-@keyframes hxf{50%{transform:translateY(-10px)}}
-.hx-run{left:0;top:4%;width:min(330px,70%);z-index:3}
-.hx-shot{right:0;top:20%;width:58%;height:64%;padding:0;overflow:hidden;animation-delay:-2.5s;z-index:1}
-.hx-shot img{width:100%;height:100%;object-fit:cover;display:block}
-.hx-scan{position:absolute;left:0;right:0;height:3px;background:#ff8a00;box-shadow:0 0 18px 4px rgba(255,138,0,.7);top:0;animation:hxscan 3.4s ease-in-out infinite}
-@keyframes hxscan{0%{top:2%}50%{top:96%}100%{top:2%}}
-.hx-mark{position:absolute;left:34%;top:46%;width:90px;height:90px;border:3px solid #ff4d4f;border-radius:50%;animation:hxm 2.4s ease-in-out infinite}
-@keyframes hxm{0%,100%{transform:scale(.9);opacity:.6}50%{transform:scale(1.08);opacity:1}}
-.hx-bug{left:6%;bottom:2%;width:min(320px,72%);animation-delay:-4.5s;z-index:3}
-.hx-row{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.hx-k{font:700 12px var(--mono);text-transform:uppercase;letter-spacing:.06em;color:rgba(255,255,255,.75)}
-.hx-live{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:#3ddc84}.hx-live i{width:7px;height:7px;border-radius:50%;background:#3ddc84;animation:hxp 2s infinite}
-.hx-nums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0 12px}.hx-nums b{display:block;font-size:30px;font-weight:800;line-height:1}.hx-nums b.red{color:#ff6b6b}.hx-nums span{font-size:12px;color:rgba(255,255,255,.7)}
-.hx-bar{height:6px;border-radius:6px;background:rgba(255,255,255,.15);overflow:hidden}.hx-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#3ddc84 0 96%,#ff6b6b 96%);border-radius:6px;animation:hxbar 2.2s .4s cubic-bezier(.2,.8,.2,1) forwards}
-@keyframes hxbar{to{width:100%}}
-.hx-devs{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.hx-devs span,.hx-tags span{font-size:11.5px;font-weight:600;background:rgba(255,255,255,.12);border-radius:999px;padding:4px 9px}
-.hx-bug b{font:700 13px var(--mono)}.sev{background:#ff4d4f;color:#fff;font-size:11px;font-weight:800;border-radius:6px;padding:3px 8px;text-transform:uppercase}
-.hx-bug p{margin:10px 0 10px;font-weight:700;font-size:15.5px}
-.hx-tags{display:flex;flex-wrap:wrap;gap:6px}
-.hx-trust{width:min(1240px,92vw);margin:0 auto 34px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 26px;color:rgba(255,255,255,.55);font-size:14px}.hx-trust b{font-size:18px;color:rgba(255,255,255,.75);font-weight:700}
-@media(max-width:900px){.hx-in{grid-template-columns:minmax(0,1fr);padding-top:120px}.hx-r{height:420px}.hx-shot{width:70%}}
-@media(max-width:520px){.hx-r{height:380px}.hx-run{width:82%}.hx-bug{width:84%;left:0}.hx-shot{width:80%;top:24%;height:56%}}
-@media(prefers-reduced-motion:reduce){.hx-bg,.hx-card,.hx-scan,.hx-mark,.hx-pill i,.hx-live i{animation:none}.hx-bar i{animation:none;width:100%}}
+.hh{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;background-color:var(--bg);background-image:linear-gradient(rgba(31,58,122,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(31,58,122,.06) 1px,transparent 1px);background-size:32px 32px}
+[data-theme=dark] .hh{background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px)}
+.hh::before{content:"";position:absolute;left:clamp(30px,6vw,90px);top:0;bottom:0;border-left:2px solid rgba(229,72,77,.25)}
+.hand{font-family:Caveat,cursive;font-weight:700}
+.hh-in{width:min(1240px,92vw);margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(20px,4vw,60px);align-items:center;padding:130px 0 70px}
+.hh-hi{font-size:clamp(28px,3vw,38px);color:var(--orange);display:flex;align-items:center;gap:10px;margin:0 0 6px;transform:rotate(-2deg);transform-origin:left}
+.hh-wave{width:60px;height:20px;fill:none;stroke:var(--orange);stroke-width:3;stroke-linecap:round}
+.hh-h1{font-size:clamp(46px,6.6vw,96px);line-height:.98;letter-spacing:-.04em;font-weight:800;margin:0;color:var(--ink)}
+.hh-bugw,.hh-uw{position:relative;display:inline-block;white-space:nowrap}
+.hh-bugw svg{position:absolute;left:-12%;top:-18%;width:124%;height:136%;overflow:visible;pointer-events:none}
+.hh-bugw path{fill:none;stroke:#e5484d;stroke-width:4;stroke-linecap:round;stroke-dasharray:620;stroke-dashoffset:620;animation:hhdraw 1.1s .9s cubic-bezier(.6,0,.3,1) forwards}
+.hh-uw svg{position:absolute;left:0;bottom:-6px;width:100%;height:18px;overflow:visible}
+.hh-uw path{fill:none;stroke:var(--orange);stroke-width:5;stroke-linecap:round;stroke-dasharray:240;stroke-dashoffset:240;animation:hhdraw .8s 1.8s ease forwards}
+@keyframes hhdraw{to{stroke-dashoffset:0}}
+.hh-sub{font-size:clamp(17px,1.5vw,20px);color:var(--soft);max-width:560px;margin:30px 0 28px;line-height:1.6}
+.hh-typo{position:relative;display:inline-block}
+.hh-typo::after{content:"";position:absolute;left:-2px;right:-2px;top:55%;height:2.5px;background:#e5484d;transform:scaleX(0);transform-origin:left;animation:hhstrike .4s 2.8s ease forwards}
+@keyframes hhstrike{to{transform:scaleX(1)}}
+.hh-fix{position:absolute;left:4px;top:-1.15em;font-size:1.35em;color:#e5484d;transform:rotate(-4deg);opacity:0;animation:hhin .5s 3.3s ease forwards;white-space:nowrap}
+@keyframes hhin{to{opacity:1}}
+.hh-btns{display:flex;gap:12px;flex-wrap:wrap}.hh-btns .btn{margin:0}
+.hh-proof{margin-top:24px;font-size:14.5px;color:var(--soft)}.hh-proof .st{color:var(--orange);letter-spacing:2px;margin-right:6px}
+.hh-r{position:relative;height:clamp(440px,44vw,560px)}
+.hh-pol{position:absolute;left:12%;top:4%;width:min(300px,60%);background:#fff;padding:14px 14px 0;box-shadow:0 18px 40px rgba(60,40,20,.22),0 2px 6px rgba(60,40,20,.12);transform:rotate(-4deg);transition:transform .5s cubic-bezier(.2,.8,.2,1);margin:0;z-index:2}
+.hh-pol:hover{transform:rotate(0) scale(1.03)}
+.hh-pol img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;display:block;filter:saturate(1.05) contrast(1.02)}
+.hh-pol figcaption{font-size:22px;color:#3d3530;text-align:center;padding:10px 4px 14px;line-height:1.1}
+.tape{position:absolute;top:-14px;left:50%;width:110px;height:30px;transform:translateX(-50%) rotate(3deg);background:rgba(255,214,140,.75);box-shadow:0 2px 4px rgba(0,0,0,.08)}
+.hh-note{position:absolute;right:0;bottom:8%;width:min(230px,50%);background:#ffe58a;color:#3d3530;padding:24px 20px 18px;transform:rotate(5deg);box-shadow:0 14px 30px rgba(60,40,20,.2);display:grid;gap:2px;font-size:23px;line-height:1.15;z-index:3;transition:transform .4s}
+.hh-note:hover{transform:rotate(1deg) translateY(-4px)}
+.hh-note b{font-size:27px}.hh-note .sm{font-size:19px;color:#7a6a40;margin-top:4px}
+.pin{position:absolute;top:8px;left:50%;width:14px;height:14px;border-radius:50%;background:#e5484d;box-shadow:inset -2px -2px 0 rgba(0,0,0,.2),0 3px 4px rgba(0,0,0,.2)}
+.tick{width:26px;height:20px;vertical-align:-2px;fill:none;stroke:#1d9e5a;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:40;stroke-dashoffset:40;animation:hhdraw .5s 2.4s ease forwards}
+.hh-arrow{position:absolute;right:4%;top:6%;width:150px;height:104px;fill:none;stroke:var(--ink);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;opacity:.8}
+.hh-arrow path{stroke-dasharray:220;stroke-dashoffset:220;animation:hhdraw 1s 2s ease forwards}
+.hh-arrowtxt{position:absolute;right:0;top:-3%;font-size:24px;line-height:1;color:var(--ink);transform:rotate(6deg);opacity:0;animation:hhin .6s 2.6s forwards;text-align:center}
+.hh-doodle{position:absolute;fill:none;stroke:var(--orange);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.hh-doodle path{stroke-dasharray:160;stroke-dashoffset:160;animation:hhdraw 1s 3s forwards}
+.d1{left:2%;bottom:20%;width:38px}.d2{left:20%;bottom:4%;width:80px;stroke:#1f3a7a}
+.hh-chip{position:absolute;left:0;bottom:30%;display:flex;align-items:center;gap:8px;background:var(--card);border-radius:999px;padding:8px 14px;font-size:13.5px;font-weight:600;box-shadow:0 10px 24px rgba(60,40,20,.12);transform:rotate(-3deg);z-index:3}
+.hh-chip svg{width:18px;height:18px;fill:none;stroke:var(--orange);stroke-width:2}
+[data-d]{will-change:transform}
+.hh-crawl{position:absolute;z-index:6;width:44px;height:44px;border:0;background:none;cursor:pointer;padding:0;left:-60px;top:70%;offset-path:path("M -60 520 C 200 420, 380 640, 620 500 S 980 380, 1240 560 S 1500 460, 1700 520");offset-rotate:auto 90deg;animation:hhcrawl 22s linear infinite}
+.hh-crawl svg{width:100%;height:100%;fill:#3d2a1e;stroke:#3d2a1e;stroke-width:2;stroke-linecap:round}
+.hh-crawl .legs{fill:none;animation:hhlegs .25s steps(2) infinite}
+@keyframes hhlegs{50%{transform:scaleX(.85)}}
+@keyframes hhcrawl{from{offset-distance:0%}to{offset-distance:100%}}
+@supports not (offset-path:path("M0 0")){.hh-crawl{animation:none;left:60%;top:80%}}
+.hh-crawl.dead{animation-play-state:paused;pointer-events:none}
+.hh-crawl.dead svg{transform:scale(1.3,.35);opacity:0;transition:transform .2s,opacity .6s .4s}
+.hh-toast{position:absolute;z-index:7;font-size:26px;color:#e5484d;background:var(--card);padding:8px 16px;border-radius:14px;box-shadow:0 10px 24px rgba(0,0,0,.12);transform:translate(-50%,-120%) rotate(-3deg);opacity:0;transition:opacity .3s;pointer-events:none;white-space:nowrap}
+.hh-toast.on{opacity:1}
+.hh-hint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%) rotate(-1deg);font-size:21px;color:var(--soft);margin:0;opacity:0;animation:hhin .8s 5s forwards}
+@media(max-width:900px){.hh-in{grid-template-columns:minmax(0,1fr);padding-top:120px}.hh-r{height:460px}.hh-arrow,.hh-arrowtxt{display:none}}
+@media(max-width:520px){.hh-pol{left:2%;width:64%}.hh-note{width:56%;font-size:20px}.hh-chip{bottom:2%}.hh-r{height:420px}.d1,.d2{display:none}}
+@media(prefers-reduced-motion:reduce){.hh *{animation:none!important}.hh-bugw path,.hh-uw path,.tick,.hh-arrow path,.hh-doodle path{stroke-dashoffset:0}.hh-typo::after{transform:none}.hh-fix,.hh-arrowtxt,.hh-hint{opacity:1}.hh-crawl{left:62%;top:84%}}
 </style>
 </head>
 <body>
@@ -668,37 +684,28 @@ body.menu-open{overflow:hidden}body.menu-open .top{z-index:1000}
 <div class="prog" aria-hidden="true"></div><a class="totop" href="#top" aria-label="Back to top"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" class="trk"/><circle cx="24" cy="24" r="21" class="bar"/></svg><span>↑</span></a><div class="cur-dot" aria-hidden="true"></div><div class="cur-ring" aria-hidden="true"></div>
 
 <main id="top">
-<section class="hx">
-  <img class="hx-bg" src="https://images.pexels.com/photos/34803990/pexels-photo-34803990.jpeg?auto=compress&cs=tinysrgb&w=1920" srcset="https://images.pexels.com/photos/34803990/pexels-photo-34803990.jpeg?auto=compress&cs=tinysrgb&w=1000 1000w, https://images.pexels.com/photos/34803990/pexels-photo-34803990.jpeg?auto=compress&cs=tinysrgb&w=1920 1920w" sizes="100vw" alt="" fetchpriority="high">
-  <div class="hx-shade"></div>
-  <div class="hx-in">
-    <div class="hx-l">
-      <span class="hx-pill"><i></i> Available for new projects</span>
-      <p class="hx-name">Farhan Ahmed Khoso · Senior QA Engineer</p>
-      <h1>I find the bugs<br><em>before your users do.</em></h1>
-      <p class="hx-sub">Website, mobile app and Shopify testing on real devices, with bug reports your developers can fix the same day.</p>
-      <div class="hx-btns"><a class="btn o" href="/pricing/">Get a test plan</a><a class="btn hx-ghost" href="/work/">See my work</a></div>
-      <div class="hx-proof"><img src="https://avatars.githubusercontent.com/QAFarhan?s=120" alt="Farhan Ahmed Khoso" width="52" height="52"><div><b>11+ years · 300+ projects</b><span><span class="st">★★★★★</span> 5.0 on Upwork, Freelancer.com &amp; Fiverr</span></div></div>
+<section class="hh" id="hh">
+  <div class="hh-in">
+    <div class="hh-l">
+      <p class="hh-hi hand" data-d="6">Hi, I'm Farhan <svg class="hh-wave" viewBox="0 0 60 20"><path d="M2 12c6-8 10 8 16 0s10 8 16 0 10 8 16 0" /></svg></p>
+      <h1 class="hh-h1">I find the <span class="hh-bugw">bugs<svg viewBox="0 0 220 110" preserveAspectRatio="none"><path d="M18 62C10 30 70 8 120 10s95 22 88 52-70 42-120 38S14 82 22 50" /></svg></span><br>before your <span class="hh-uw">users<svg viewBox="0 0 200 20" preserveAspectRatio="none"><path d="M4 14c40-8 80-10 120-6s50 4 72-2"/></svg></span> do.</h1>
+      <p class="hh-sub">11 years of breaking <span class="hh-typo">webistes<span class="hh-fix hand">websites</span></span> and apps on purpose, so your customers never have to. Real devices, real people, honest reports.</p>
+      <div class="hh-btns"><a class="btn o" href="/pricing/">Get a test plan</a><a class="btn g" href="/work/">See my work</a></div>
+      <p class="hh-proof"><span class="st">★★★★★</span> 5.0 from clients on Upwork, Freelancer.com &amp; Fiverr · 300+ projects</p>
     </div>
-    <div class="hx-r" aria-hidden="true">
-      <div class="hx-card hx-run">
-        <div class="hx-row"><span class="hx-k">Test run · Release 2.4</span><span class="hx-live"><i></i>Live</span></div>
-        <div class="hx-nums"><div><b class="hx-c" data-to="142">0</b><span>passed</span></div><div><b class="hx-c red" data-to="6">0</b><span>failed</span></div><div><b class="hx-c" data-to="4">0</b><span>devices</span></div></div>
-        <div class="hx-bar"><i></i></div>
-        <div class="hx-devs"><span>iPhone 15</span><span>Pixel 8</span><span>Chrome</span><span>Safari</span></div>
-      </div>
-      <div class="hx-card hx-shot">
-        <img src="https://images.pexels.com/photos/36680543/pexels-photo-36680543.jpeg?auto=compress&cs=tinysrgb&w=700" alt="" loading="eager">
-        <i class="hx-scan"></i><i class="hx-mark"></i>
-      </div>
-      <div class="hx-card hx-bug">
-        <div class="hx-row"><b>BUG-214</b><span class="sev">Critical</span></div>
-        <p>Pay button hidden behind chat widget</p>
-        <div class="hx-tags"><span>iOS 18 · Safari</span><span>Checkout</span><span>Video attached</span></div>
-      </div>
+    <div class="hh-r" aria-hidden="true">
+      <figure class="hh-pol" data-d="14"><i class="tape"></i><img src="https://avatars.githubusercontent.com/QAFarhan?s=460" alt="" width="460" height="460"><figcaption class="hand">me, probably testing your checkout</figcaption></figure>
+      <div class="hh-note hand" data-d="26"><i class="pin"></i><b>Release 2.4</b><span>142 passed <svg class="tick" viewBox="0 0 30 24"><path d="M3 13l8 7L27 3"/></svg></span><span>6 bugs found!</span><span class="sm">all reported by Friday</span></div>
+      <svg class="hh-arrow" viewBox="0 0 160 110" data-d="10"><path d="M150 12C110 8 60 20 40 60s-6 40-18 34"/><path d="M14 80l8 16 14-10"/></svg>
+      <p class="hh-arrowtxt hand" data-d="10">real devices,<br>not emulators</p>
+      <svg class="hh-doodle d1" viewBox="0 0 40 40" data-d="20"><path d="M20 3l4 12h13l-10 8 4 13-11-8-11 8 4-13L3 15h13z"/></svg>
+      <svg class="hh-doodle d2" viewBox="0 0 80 30" data-d="18"><path d="M3 20c8-14 14 14 22 0s14 14 22 0 14 14 22 0"/></svg>
+      <div class="hh-chip" data-d="30"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>iPhone 15 · Pixel 8 · Galaxy S23</div>
     </div>
   </div>
-  <div class="hx-trust"><span>Trusted by teams on</span><b>Upwork</b><b>Freelancer.com</b><b>Fiverr</b><b>LinkedIn</b></div>
+  <button class="hh-crawl" type="button" aria-label="A bug is crawling across the page. Click to squash it"><svg viewBox="0 0 40 40"><ellipse cx="20" cy="22" rx="8" ry="11"/><circle cx="20" cy="9" r="5"/><path class="legs" d="M12 17l-8-5M12 23H3M12 29l-8 5M28 17l8-5M28 23h9M28 29l8 5M17 5l-4-4M23 5l4-4"/></svg></button>
+  <p class="hh-toast hand" role="status" aria-live="polite"></p>
+  <p class="hh-hint hand">psst, there's a bug on this page. Can you catch it?</p>
 </section>
 <div class="mq" aria-hidden="true"><div class="mq-t"><span>Website testing</span><i>✦</i><span>Mobile app testing</span><i>✦</i><span>User acceptance testing</span><i>✦</i><span>AI chatbot testing</span><i>✦</i><span>Regression testing</span><i>✦</i><span>Cross-browser testing</span><i>✦</i><span>Playwright</span><i>✦</i><span>Cypress</span><i>✦</i><span>Shopify QA</span><i>✦</i><span>Exploratory testing</span><i>✦</i><span>Accessibility</span><i>✦</i><span>Bug reporting</span><i>✦</i><span>Website testing</span><i>✦</i><span>Mobile app testing</span><i>✦</i><span>User acceptance testing</span><i>✦</i><span>AI chatbot testing</span><i>✦</i><span>Regression testing</span><i>✦</i><span>Cross-browser testing</span><i>✦</i><span>Playwright</span><i>✦</i><span>Cypress</span><i>✦</i><span>Shopify QA</span><i>✦</i><span>Exploratory testing</span><i>✦</i><span>Accessibility</span><i>✦</i><span>Bug reporting</span><i>✦</i></div></div>
 
@@ -1164,6 +1171,15 @@ b.onclick=function(){set(m.hidden)};inn.addEventListener('click',function(e){if(
 <script>
 (function(){var p=location.pathname.replace(/index\.html$/,'');if(p==='/')return;var best=null,bl=0;document.querySelectorAll('.pill a').forEach(function(a){var h=a.getAttribute('href');if(!h||h[0]!=='/')return;var hasHash=h.indexOf('#')>-1;h=h.split('#')[0];var sc=h.length-(hasHash?0.5:0);if(h!=='/'&&p.indexOf(h)===0&&sc>bl){best=a;bl=sc}});if(best){best.classList.add('cur');var d=best.closest('.dd');if(d)d.querySelector('.dd-t').classList.add('cur','on')}document.querySelectorAll('.mnav-in a').forEach(function(a){var h=(a.getAttribute('href')||'').split('#')[0];if(h&&h!=='/'&&p.indexOf(h)===0)a.classList.add('on')})})();
 </script>
-<script>(function(){var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;document.querySelectorAll('.hx-c').forEach(function(el){var to=+el.dataset.to;if(rm){el.textContent=to;return}var t0=null;function f(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/1800);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)}setTimeout(function(){requestAnimationFrame(f)},400)})})();</script>
+<script>
+(function(){var hh=document.getElementById('hh');if(!hh)return;var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var els=[].slice.call(hh.querySelectorAll('[data-d]'));
+if(!rm&&matchMedia('(hover:hover)').matches){var tx=0,ty=0,cx=0,cy=0;hh.addEventListener('mousemove',function(e){var r=hh.getBoundingClientRect();tx=(e.clientX-r.left)/r.width-.5;ty=(e.clientY-r.top)/r.height-.5});(function loop(){cx+=(tx-cx)*.08;cy+=(ty-cy)*.08;els.forEach(function(el){var d=+el.dataset.d;el.style.translate=(cx*d)+'px '+(cy*d)+'px'});requestAnimationFrame(loop)})()}
+var bug=hh.querySelector('.hh-crawl'),toast=hh.querySelector('.hh-toast'),hint=hh.querySelector('.hh-hint'),n=0;
+var lines=['Squashed! That\'s my whole job.','Another one! Want me on your app?','You\'re good at this. Hire us both?'];
+bug.addEventListener('click',function(e){var r=hh.getBoundingClientRect(),b=bug.getBoundingClientRect();toast.style.left=(b.left-r.left+22)+'px';toast.style.top=(b.top-r.top)+'px';toast.textContent=lines[n%lines.length];n++;toast.classList.add('on');bug.classList.add('dead');hint.style.display='none';if(window.qaBurst)qaBurst(bug);if(window.gtag)gtag('event','hero_bug_squash');
+setTimeout(function(){toast.classList.remove('on')},2600);setTimeout(function(){bug.classList.remove('dead');bug.style.animation='none';void bug.offsetWidth;bug.style.animation=''},7000)});
+})();
+</script>
 </body>
 </html>
