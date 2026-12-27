@@ -697,6 +697,17 @@ body::after{content:"";position:fixed;left:clamp(30px,6vw,90px);top:0;bottom:0;b
 .contact::before{content:"";position:absolute;top:-14px;left:50%;width:150px;height:32px;translate:-50% 0;rotate:2deg;background:rgba(255,214,140,.85);box-shadow:0 2px 4px rgba(0,0,0,.08);z-index:2}
 .contact h2::after{content:"I usually reply within a few hours";display:block;font-family:Caveat,cursive;font-weight:700;font-size:clamp(22px,2vw,28px);letter-spacing:0;color:var(--orange);rotate:-2deg;margin-top:10px;line-height:1}
 .av{display:block;overflow:hidden;line-height:0}.av img{object-position:50% 20%}
+
+/* mobile fixes */
+html,body{max-width:100%}
+@supports (overflow:clip){html,body{overflow-x:clip}}
+@supports not (overflow:clip){body{overflow-x:hidden}}
+@media(max-width:700px){.sc.rv:not(.in):nth-child(3n+1),.smp.rv:not(.in):nth-child(3n+1),.bp.rv:not(.in):nth-child(3n+1),.cs.rv:not(.in):nth-child(3n+1){transform:translate(-16px,24px)}.sc.rv:not(.in):nth-child(3n),.smp.rv:not(.in):nth-child(3n),.bp.rv:not(.in):nth-child(3n),.cs.rv:not(.in):nth-child(3n){transform:translate(16px,24px)}}
+@media(max-width:520px){.hh-r{height:520px!important}.hh-note{bottom:3%;right:0;width:50%}.hh-chip{display:none}.hh{padding-bottom:96px!important}.hh-hint{bottom:14px;width:88%;text-align:center;font-size:19px;line-height:1.1}}
+@media(max-width:430px){.top .wa{display:none}}
+@media(max-width:380px){.hr .cta{padding-left:12px!important;padding-right:12px!important;font-size:12px!important}}
+.page-hero+#services .sh,.page-hero+#ways .sh,.page-hero+#work .sh{display:none}
+.page-hero+#services,.page-hero+#ways,.page-hero+#work{padding-top:10px}
 /* about notebook */
 .ab-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(26px,5vw,70px);align-items:center;margin-top:16px}
 .ab-card{position:relative;background:#fffdf8;padding:34px 30px 30px;rotate:-1.2deg;box-shadow:0 18px 38px rgba(60,40,20,.16);background-image:repeating-linear-gradient(transparent 0 33px,rgba(31,58,122,.12) 33px 34px);background-position:0 18px}
@@ -936,12 +947,8 @@ body::after{content:"";position:fixed;left:clamp(30px,6vw,90px);top:0;bottom:0;b
 <section class="s" id="blog">
   <div class="wrap">
     <div class="sh rv"><span class="label">Blog</span><h2>From the QA Blog</h2></div>
-    <div class="bps">
-      <a class="bp rv" href="/blog/woocommerce-store-testing/"><img src="https://images.pexels.com/photos/6289025/pexels-photo-6289025.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" width="1200" height="630" loading="lazy" style="object-fit:cover;aspect-ratio:1200/630;height:auto"><span class="tag">E-commerce</span><h3>WooCommerce Store Testing Checklist Before You Go Live</h3></a>
-      <a class="bp rv" href="/blog/ai-in-software-testing/"><img src="https://images.pexels.com/photos/8386437/pexels-photo-8386437.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" width="1200" height="630" loading="lazy" style="object-fit:cover;aspect-ratio:1200/630;height:auto"><span class="tag">AI testing</span><h3>How I Use AI in Software Testing (and Where I Don&#x27;t Trust It)</h3></a>
-      <a class="bp rv" href="/blog/responsive-design-testing/"><img src="https://images.pexels.com/photos/326518/pexels-photo-326518.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" width="1200" height="630" loading="lazy" style="object-fit:cover;aspect-ratio:1200/630;height:auto"><span class="tag">Web testing</span><h3>Responsive Design Testing: Breakpoints, Real Devices and Common Bugs</h3></a>
-    </div>
-    <a class="btn g rv" style="margin-top:22px" href="/blog/">Read all 26 articles →</a>
+    <div class="bps"> <a class="bp rv" href="/blog/bug-life-cycle/"><img src="https://images.pexels.com/photos/5386483/pexels-photo-5386483.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" width="1200" height="630" loading="lazy" style="object-fit:cover;aspect-ratio:1200/630;height:auto"><span class="tag">Bug reporting</span><h3>The Bug Life Cycle Explained (With the Statuses I Actually Use)</h3></a> <a class="bp rv" href="/blog/testing-search-and-filters/"><img src="https://images.pexels.com/photos/6214472/pexels-photo-6214472.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" width="1200" height="630" loading="lazy" style="object-fit:cover;aspect-ratio:1200/630;height:auto"><span class="tag">E-commerce</span><h3>How to Test Website Search and Filters (E-commerce Test Cases)</h3></a> <a class="bp rv" href="/blog/end-to-end-testing/"><img src="https://images.pexels.com/photos/8938663/pexels-photo-8938663.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" width="1200" height="630" loading="lazy" style="object-fit:cover;aspect-ratio:1200/630;height:auto"><span class="tag">Test design</span><h3>End-to-End Testing: What It Is and How to Plan It for a Small Team</h3></a> </div>
+    <a class="btn g rv" style="margin-top:22px" href="/blog/">Read all 29 articles →</a>
   </div>
 </section>
 
