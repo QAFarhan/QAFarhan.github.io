@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Web CRM Manual QA</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Outfit,sans-serif;color:#2a2420;background:#f4ede3 linear-gradient(rgba(31,58,122,.06) 1px,transparent 1px) 0 0/32px 32px,linear-gradient(90deg,rgba(31,58,122,.06) 1px,transparent 1px) 0 0/32px 32px;overflow:hidden}
+.s{width:100vw;height:100vh;padding:5vh 6vw;display:grid;grid-template-columns:1.05fr .95fr;gap:4vw;align-items:center;position:relative}
+.s::before{content:"";position:absolute;left:3vw;top:0;bottom:0;border-left:2px solid rgba(229,72,77,.25)}
+.hand{font-family:Caveat,cursive;font-weight:700}
+.tape{display:inline-block;background:rgba(255,214,140,.9);padding:2px 16px 4px;rotate:-2deg;font:700 26px Caveat,cursive}
+h1{font-size:62px;line-height:1;letter-spacing:-.03em;margin:14px 0 18px}
+h1 span{position:relative}
+h1 span::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:8px;border-radius:8px;background:#ff8a00;rotate:-1deg}
+p.l{font-size:20px;color:#6f655c;max-width:520px}
+.stars{margin-top:22px;font-size:20px;font-weight:600}.stars b{color:#ff8a00;letter-spacing:2px}
+.who{display:flex;gap:14px;align-items:center;margin-top:26px}
+.who img{width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:3px solid #fff;box-shadow:0 4px 12px rgba(0,0,0,.15)}
+.who b{display:block;font:700 28px Caveat,cursive}.who small{color:#6f655c}
+.pad{background:#fffdf8;padding:34px 30px;rotate:1.5deg;box-shadow:0 24px 50px rgba(60,40,20,.18);background-image:repeating-linear-gradient(transparent 0 37px,rgba(31,58,122,.12) 37px 38px);position:relative}
+.pad::before{content:"";position:absolute;top:-14px;left:40%;width:120px;height:30px;background:rgba(255,214,140,.85);rotate:-3deg}
+.pad h3{font:700 36px Caveat,cursive;margin-bottom:6px}
+.pad li{list-style:none;font:700 28px/38px Caveat,cursive;display:flex;gap:10px;align-items:center}
+.pad li::before{content:"✓";color:#1d9e5a;font-family:Outfit;font-weight:800;font-size:22px}
+.note{position:absolute;right:5vw;bottom:7vh;width:220px;background:#fff3a8;padding:16px;font:700 24px/1.15 Caveat,cursive;rotate:-5deg;box-shadow:0 14px 28px rgba(60,40,20,.18)}
+.bug{background:#fffdf8;border-radius:10px;box-shadow:0 24px 50px rgba(60,40,20,.16);padding:26px 28px;rotate:-1deg;font-size:16px}
+.bug .row{display:grid;grid-template-columns:110px 1fr;gap:12px;padding:9px 0;border-bottom:1px dashed rgba(61,53,48,.15)}
+.bug .row b{color:#6f655c;font-size:13px;text-transform:uppercase;letter-spacing:.08em;padding-top:2px}
+.sev{display:inline-block;background:#fbe4e5;color:#c4363b;font-weight:700;font-size:12px;padding:3px 10px;border-radius:999px;margin-left:8px}
+.shot{height:90px;border-radius:6px;background:linear-gradient(135deg,#e8eef8,#d4def0);display:grid;place-items:center;color:#5a6b94;font:700 22px Caveat,cursive;position:relative}
+.shot::after{content:"";position:absolute;left:58%;top:28%;width:90px;height:34px;border:3px solid #e5484d;border-radius:50%}
+</style></head><body>
+<section class="s" id="a">
+ <div>
+  <span class="tape">Freelancer.com project</span>
+  <h1>Web CRM<br><span>Manual QA</span> testing</h1>
+  <p class="l">End-to-end manual testing of a web CRM: workflows, forms and data handling, checked across browsers before release, with clear bug reports the developers could fix fast.</p>
+  <div class="stars"><b>★★★★★</b> 5.0 client rating</div>
+  <div class="who"><img src="/img/farhan-headshot.jpg" alt=""><div><b>Farhan Ahmed Khoso</b><small>Senior QA Engineer · qafarhan.github.io</small></div></div>
+ </div>
+ <div class="pad"><h3>What I tested</h3><ul><li>Lead &amp; contact workflows</li><li>Forms &amp; field validation</li><li>Data saving, editing &amp; search</li><li>Roles &amp; permissions</li><li>Chrome, Firefox, Safari, Edge</li><li>Clear bug reports for devs</li></ul></div>
+ <div class="note">every bug: steps, screenshot &amp; video</div>
+</section>
+<section class="s" id="b" style="display:none">
+ <div>
+  <span class="tape">How I report bugs</span>
+  <h1>Bug reports<br>developers <span>love</span></h1>
+  <p class="l">Every issue logged with a clear title, exact steps, actual vs expected result, the browser it fails on and an annotated screenshot, so it can be fixed without back-and-forth.</p>
+  <div class="who"><img src="/img/farhan-headshot.jpg" alt=""><div><b>Farhan Ahmed Khoso</b><small>11+ years in QA · 300+ projects</small></div></div>
+ </div>
+ <div class="bug">
+  <div class="row"><b>Title</b><span>Contact form saves without required email <span class="sev">High</span></span></div>
+  <div class="row"><b>Steps</b><span>1. Open Contacts › New<br>2. Fill name, leave email empty<br>3. Click Save</span></div>
+  <div class="row"><b>Actual</b><span>Contact saved with no email; no error shown</span></div>
+  <div class="row"><b>Expected</b><span>"Email is required" message, record not saved</span></div>
+  <div class="row"><b>Browsers</b><span>Chrome 120, Safari 17, Edge</span></div>
+  <div class="row" style="border:0"><b>Screenshot</b><div class="shot">annotated screenshot</div></div>
+  <p class="hand" style="font-size:20px;color:#6f655c;margin-top:6px">sample report format</p>
+ </div>
+</section>
+<script>if(location.hash=='#b'){a.style.display='none';b.style.display='grid'}</script>
+</body></html>
