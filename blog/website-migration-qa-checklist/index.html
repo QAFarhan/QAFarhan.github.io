@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RBTZXSMECD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-RBTZXSMECD');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Website Migration QA Checklist: What to Test When You Move or Redesign a Site | Farhan Ahmed Khoso</title>
+<meta name="description" content="Moving to Shopify, WordPress or a new design? A QA checklist for site migrations: redirects, content, forms, payments, SEO basics, speed and what to watch after launch.">
+<meta name="author" content="Farhan Ahmed Khoso">
+<link rel="canonical" href="https://qafarhan.github.io/blog/website-migration-qa-checklist/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article"><meta property="og:title" content="Website Migration QA Checklist: What to Test When You Move or Redesign a Site | Farhan Ahmed Khoso"><meta property="og:description" content="Moving to Shopify, WordPress or a new design? A QA checklist for site migrations: redirects, content, forms, payments, SEO basics, speed and what to watch after launch."><meta property="og:url" content="https://qafarhan.github.io/blog/website-migration-qa-checklist/"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://images.pexels.com/photos/285814/pexels-photo-285814.jpeg?auto=compress&cs=tinysrgb&w=1200">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Website Migration QA Checklist: What to Test When You Move or Redesign a Site", "description": "Moving to Shopify, WordPress or a new design? A QA checklist for site migrations: redirects, content, forms, payments, SEO basics, speed and what to watch after launch.", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "author": {"@type": "Person", "name": "Farhan Ahmed Khoso", "url": "https://qafarhan.github.io/", "jobTitle": "Senior QA Engineer"}, "publisher": {"@type": "Person", "name": "Farhan Ahmed Khoso", "url": "https://qafarhan.github.io/", "jobTitle": "Senior QA Engineer"}, "mainEntityOfPage": "https://qafarhan.github.io/blog/website-migration-qa-checklist/", "image": "https://images.pexels.com/photos/285814/pexels-photo-285814.jpeg?auto=compress&cs=tinysrgb&w=1200", "keywords": "website migration testing, redesign QA, Shopify migration, WordPress migration, redirects testing"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6efe6;--card:#fffaf3;--ink:#2a2420;--soft:#6f655c;--line:rgba(42,36,32,.1);--orange:#ff8a00;--navy:#1f3a7a}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Outfit,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:var(--navy)}header{display:flex;justify-content:space-between;align-items:center;max-width:860px;margin:0 auto;padding:22px 20px}
+.logo{background:var(--ink);color:var(--orange);font-weight:800;border-radius:12px;padding:8px 11px;text-decoration:none}
+.cta{background:var(--orange);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:999px}
+main{max-width:760px;margin:0 auto;padding:20px 20px 80px}.label{display:inline-block;background:var(--navy);color:#fff;font:700 .72rem "Space Mono",monospace;text-transform:uppercase;padding:4px 10px;border-radius:6px}
+h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:14px 0 10px;font-weight:800}h2{font-size:1.5rem;margin:34px 0 10px}h3{margin:22px 0 6px}
+p,li{font-size:1.08rem}p{margin:12px 0}ul,ol{margin:10px 0 10px 24px}li{margin:6px 0}.meta{color:var(--soft)}
+.box{background:var(--card);border-radius:18px;padding:20px 24px;margin:20px 0}pre{background:#1b1e2b;color:#f1efe9;border-radius:14px;padding:18px;overflow-x:auto;font:.92rem/1.6 "Space Mono",monospace;white-space:pre-wrap}
+table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--card);border-radius:14px;overflow:hidden}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#ece1d4}
+.post{background:var(--card);border-radius:20px;padding:24px;margin:18px 0;display:block;text-decoration:none;color:inherit}.post h2{margin:8px 0 6px}.post p{color:var(--soft)}
+.hire{background:var(--ink);color:#fff;border-radius:22px;padding:28px;margin-top:40px}.hire a{color:var(--orange);font-weight:700}
+footer{text-align:center;color:var(--soft);padding:30px}
+.hero{width:100%;height:auto;border-radius:20px;margin:18px 0 6px;display:block}.post{display:grid;grid-template-columns:220px 1fr;gap:20px;align-items:center}.post img{width:100%;border-radius:14px}@media(max-width:640px){.post{grid-template-columns:1fr}}
+.cmts{margin-top:48px;padding-top:28px;border-top:1px solid #e6e1d8}.cmts.in-gh .cm-intro{display:none}.ph{margin:0}.ph figcaption{font-size:12px;color:#8a8178;margin-top:6px;text-align:right}.ph figcaption a{color:inherit}</style>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/blog/notebook.css"></head>
+<body><div class="prog" id="prog"></div><script>addEventListener("scroll",function(){var h=document.documentElement,p=h.scrollTop/(h.scrollHeight-h.clientHeight);document.getElementById("prog").style.width=(p*100)+"%"},{passive:true})</script>
+<header><a class="logo" href="/">Farhan</a><nav class="bnav" aria-label="Main"><a href="/about/">About</a><a href="/services/">Services</a><a href="/work/">Work</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a></nav><a class="cta" href="https://wa.me/923052820035" target="_blank" rel="noopener">Hire me</a></header>
+<main>
+<a class="crumb" href="/blog/">&larr; all articles</a><br>
+<span class="label">Website testing</span>
+<h1>Website Migration QA Checklist: What to Test When You Move or Redesign a Site</h1>
+<div class="author"><img src="/img/farhan-headshot.jpg" alt="Farhan Ahmed Khoso" width="56" height="56"><div><b>Farhan Ahmed Khoso</b><span>Senior QA Engineer · 29 December 2026 · 6 min read</span></div></div>
+<figure class="ph"><img class="hero" src="https://images.pexels.com/photos/285814/pexels-photo-285814.jpeg?auto=compress&cs=tinysrgb&w=1200" srcset="https://images.pexels.com/photos/285814/pexels-photo-285814.jpeg?auto=compress&cs=tinysrgb&w=700 700w, https://images.pexels.com/photos/285814/pexels-photo-285814.jpeg?auto=compress&cs=tinysrgb&w=1200 1200w" sizes="(max-width:760px) 100vw, 760px" alt="Website Migration QA Checklist: What to Test When You Move or Redesign a Site" width="1200" height="630" style="object-fit:cover;aspect-ratio:1200/630;height:auto"><figcaption>Photo from <a href="https://www.pexels.com/photo/macbook-pro-displaying-website-version-2-on-table-285814/" target="_blank" rel="noopener">Pexels</a></figcaption></figure>
+<p>A new design or a move to a new platform is exciting, until old links start showing "page not found", the contact form quietly stops sending, or Google traffic drops a week after launch. Most migration problems are predictable, which means a checklist catches them.</p>
+<h2>Before you start: take a snapshot of the old site</h2>
+<ul>
+<li>Export a list of every URL on the old site (your sitemap is a good start).</li>
+<li>Note your most visited pages and top search queries from Google Analytics and Search Console.</li>
+<li>Take screenshots of key pages, and write down every form, integration and email the site uses.</li>
+</ul>
+<p>This snapshot becomes your test list. Without it, you won't notice what's missing.</p>
+<h2>Redirects: the most important test</h2>
+<p>Every old URL that changes needs a permanent (301) redirect to the closest new page. Test the list, not a sample:</p>
+<ul>
+<li>Old product, blog and category URLs land on the right new page, not the homepage.</li>
+<li>No redirect chains (old → older → new) and no loops.</li>
+<li>Links in old emails, social posts and ads still work.</li>
+</ul>
+<h2>Content</h2>
+<ul>
+<li>Every page from the old site exists, or has a deliberate replacement.</li>
+<li>Product prices, variants, descriptions and images moved correctly.</li>
+<li>Page titles and meta descriptions came across, not replaced with defaults.</li>
+<li>Images load, and none link back to the old server that's about to be switched off.</li>
+</ul>
+<h2>Forms, payments and integrations</h2>
+<p>These are the things that break silently. Submit every form and confirm the message arrives. Run a test order in the payment provider's test mode. Check that analytics, chat widgets, newsletter sign-ups and booking tools are connected to the new site, not the old one.</p>
+<h2>Responsive and cross-browser</h2>
+<p>A new theme means new layouts. Check the key pages on real phones and in Safari, Chrome and Firefox, using a <a href="/blog/cross-browser-testing-checklist/">cross-browser checklist</a> and <a href="/blog/responsive-design-testing/">responsive testing</a>.</p>
+<h2>Speed and SEO basics</h2>
+<ul>
+<li>Compare page speed before and after; a heavy new theme can undo the benefits of a redesign.</li>
+<li>The new sitemap is submitted in Google Search Console.</li>
+<li>Pages that should be indexed are not accidentally set to "noindex", a common leftover from the staging site.</li>
+</ul>
+<h2>After launch: watch for two weeks</h2>
+<p>Check Search Console for new "not found" errors, watch analytics for pages that suddenly lost traffic, and keep an eye on form and order notifications. Most migration bugs show up in the first few days, while they're still cheap to fix.</p>
+
+<div class="hire"><h2 style="margin-top:0">Need a QA engineer for your website or app?</h2><p>I'm Farhan Ahmed Khoso, a senior QA engineer and software tester with 11+ years and 300+ projects. Send me your link and launch date on <a href="https://wa.me/923052820035" target="_blank" rel="noopener">WhatsApp</a> or <a href="mailto:farhanahmedkhoso85@gmail.com?subject=QA%20testing%20enquiry">email</a>, and I'll reply with a short test plan.</p><p><a href="/">← Back to my portfolio</a> · <a href="/blog/">All articles</a></p></div>
+<section class="cmts" id="comments">
+<h2 class="cm-intro">Was this helpful?</h2>
+<p class="cm-intro" style="color:#5b6478;margin-top:-6px">Tap 👍 or 👎 to rate this article, or leave a comment or question below. Sign in with GitHub to take part.</p>
+<script src="https://giscus.app/client.js" data-repo="QAFarhan/QAFarhan.github.io" data-repo-id="R_kgDOWH4GVA" data-category="Announcements" data-category-id="DIC_kwDOWH4GVM4DOSVy" data-mapping="pathname" data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="en" data-loading="lazy" crossorigin="anonymous" async></script>
+<script>(function(){function u(){var s=document.querySelector('.cmts');if(!s)return;var on=false;try{on=!!localStorage.getItem('giscus-session')||/[?&]giscus=/.test(location.search)}catch(e){}s.classList.toggle('in-gh',on)}u();window.addEventListener('message',function(e){if(e.origin==='https://giscus.app'&&e.data&&e.data.giscus)setTimeout(u,300)})})();</script>
+</section>
+</main>
+<footer>© 2026 Farhan Ahmed Khoso · <a href="/">qafarhan.github.io</a> · <a href="/blog/">Blog</a> · <a href="/#ways">Pricing</a> · <a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms of Service</a></footer>
+</body>
+</html>
