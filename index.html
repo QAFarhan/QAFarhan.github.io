@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-RBTZXSMECD"></script>
+<script>addEventListener("load",function(){setTimeout(function(){var g=document.createElement("script");g.async=1;g.src="https://www.googletagmanager.com/gtag/js?id=G-RBTZXSMECD";document.head.appendChild(g)},1500)})</script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -43,7 +43,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://avatars.githubusercontent.com">
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&family=Caveat:wght@700&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&family=Caveat:wght@700&display=swap"></noscript>
 <script>document.documentElement.classList.add('js')</script>
 <style>
 :root{
@@ -768,7 +768,7 @@ html,body{max-width:100%}
       <p class="hh-proof"><span class="st">★★★★★</span> 5.0 from clients on Upwork, Freelancer.com &amp; Fiverr · 300+ projects</p>
     </div>
     <div class="hh-r" aria-hidden="true">
-      <figure class="hh-pol" data-d="14"><i class="tape"></i><span class="av"><img src="/img/farhan-headshot.jpg" alt="" width="640" height="640"></span><figcaption class="hand">me, probably testing your checkout</figcaption></figure>
+      <figure class="hh-pol" data-d="14"><i class="tape"></i><span class="av"><img src="/img/farhan-headshot-360.jpg" srcset="/img/farhan-headshot-360.jpg 360w, /img/farhan-headshot.jpg 640w" sizes="(max-width:520px) 64vw, 300px" alt="Farhan Ahmed Khoso" width="640" height="640" fetchpriority="high" decoding="async"></span><figcaption class="hand">me, probably testing your checkout</figcaption></figure>
       <div class="hh-note hand" data-d="26"><i class="pin"></i><b>Release 2.4</b><span>142 passed <svg class="tick" viewBox="0 0 30 24"><path d="M3 13l8 7L27 3"/></svg></span><span>6 bugs found!</span><span class="sm">all reported by Friday</span></div>
       <svg class="hh-arrow" viewBox="0 0 160 110" data-d="10"><path d="M150 12C110 8 60 20 40 60s-6 40-18 34"/><path d="M14 80l8 16 14-10"/></svg>
       <p class="hh-arrowtxt hand" data-d="10">real devices,<br>not emulators</p>
@@ -790,7 +790,7 @@ html,body{max-width:100%}
     <div class="ab-grid">
       <div class="ab-card rv">
         <i class="tape"></i>
-        <figure class="ab-pol"><span class="av"><img src="/img/farhan-headshot.jpg" alt="Farhan Ahmed Khoso, Senior QA Engineer" width="460" height="460" loading="lazy"></span><figcaption class="hand">that's me</figcaption></figure>
+        <figure class="ab-pol"><span class="av"><img src="/img/farhan-headshot-360.jpg" alt="Farhan Ahmed Khoso, Senior QA Engineer" width="360" height="360" loading="lazy" decoding="async"></span><figcaption class="hand">that's me</figcaption></figure>
         <p class="ab-name hand">Farhan Ahmed Khoso</p>
         <p class="ab-role">Senior QA Engineer · Sukkur, Pakistan · remote, worldwide</p>
         <ul class="ab-list hand">
@@ -1009,7 +1009,7 @@ html,body{max-width:100%}
 <div class="q-win" hidden role="dialog" aria-modal="true" aria-labelledby="qwt"><div class="q-card"><div class="q-big">🏆</div><h3 id="qwt">All 5 bugs fixed!</h3><p>You'd make a great tester. Now imagine what I'd find in <b>your</b> website or app.</p><div class="q-btns"><a class="btn o" href="/contact/#book">Book a free call</a><a class="btn g" href="#ways">See packages</a></div><button class="q-close" type="button" aria-label="Close">✕</button></div></div>
 <nav class="mnav" id="mnav" aria-label="Mobile navigation" hidden><div class="mnav-in"></div></nav>
 <div class="cart-ov" hidden></div>
-<aside class="cart" id="cart" aria-label="Your order" aria-hidden="true">
+<aside class="cart" id="cart" aria-label="Your order" aria-hidden="true" inert>
   <div class="cart-h"><h2>Your order</h2><button class="cart-x" type="button" aria-label="Close cart">✕</button></div>
   <div class="cart-body">
     <ul class="cart-items"></ul>
@@ -1159,8 +1159,8 @@ function save(){try{sessionStorage.setItem('qa-cart',JSON.stringify(items))}catc
 function money(n){return '$'+n.toLocaleString('en-US')}
 function render(){ul.innerHTML='';var t=0;items.forEach(function(it,i){t+=it.price;var li=document.createElement('li');li.innerHTML='<div><strong></strong><small></small></div><div style="text-align:right"><b></b><br><button class="cart-rm" type="button">Remove</button></div>';li.querySelector('strong').textContent=it.tier+' · '+it.name;li.querySelector('small').textContent=it.group;li.querySelector('b').textContent=money(it.price);li.querySelector('.cart-rm').onclick=function(){items.splice(i,1);save();render();sync()};ul.appendChild(li)});
 cart.querySelector('.cart-total b').textContent=money(t);var e=!items.length;cart.querySelector('.cart-empty').hidden=!e||!ok.hidden;cart.querySelector('.cart-total').hidden=e;f.hidden=e||!ok.hidden;cb.hidden=e&&ok.hidden;cb.querySelector('.cartn').textContent=items.length}
-function open(){cart.classList.add('on');cart.setAttribute('aria-hidden','false');ov.hidden=false;requestAnimationFrame(function(){ov.classList.add('on')});document.body.classList.add('cart-open');setTimeout(function(){cart.querySelector('.cart-x').focus()},300)}
-function close(){cart.classList.remove('on');cart.setAttribute('aria-hidden','true');ov.classList.remove('on');setTimeout(function(){ov.hidden=true},300);document.body.classList.remove('cart-open')}
+function open(){cart.classList.add('on');cart.setAttribute('aria-hidden','false');cart.inert=false;ov.hidden=false;requestAnimationFrame(function(){ov.classList.add('on')});document.body.classList.add('cart-open');setTimeout(function(){cart.querySelector('.cart-x').focus()},300)}
+function close(){cart.classList.remove('on');cart.setAttribute('aria-hidden','true');cart.inert=true;ov.classList.remove('on');setTimeout(function(){ov.hidden=true},300);document.body.classList.remove('cart-open')}
 cb.onclick=open;ov.onclick=close;cart.querySelector('.cart-x').onclick=close;addEventListener('keydown',function(e){if(e.key==='Escape'&&cart.classList.contains('on'))close()});
 document.querySelectorAll('.pk').forEach(function(card){var panel=card.closest('.pk-panel');var it={group:G[panel.id]||'QA package',tier:card.querySelector('.pk-tier').textContent.trim(),name:card.querySelector('h3').textContent.trim(),price:parseInt(card.querySelector('.pk-price b').textContent.replace(/[^0-9]/g,''),10)};it.id=panel.id+'-'+it.tier;
 var wa=card.querySelector('.pk-wa');var box=document.createElement('div');box.className='pk-actions';var b=document.createElement('button');b.type='button';b.className='btn o pk-add';b.textContent='Add to cart';box.appendChild(b);wa.parentNode.insertBefore(box,wa);box.appendChild(wa);
