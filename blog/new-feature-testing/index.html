@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RBTZXSMECD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-RBTZXSMECD');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How I Test a New Feature in a Day | Farhan Ahmed Khoso</title>
+<meta name="description" content="A practical routine for testing a brand-new feature: understand the goal, list risks, test the main flow, explore edge cases, check the rest of the product, and report clearly.">
+<meta name="author" content="Farhan Ahmed Khoso">
+<link rel="canonical" href="https://qafarhan.github.io/blog/new-feature-testing/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article"><meta property="og:title" content="How I Test a New Feature in a Day | Farhan Ahmed Khoso"><meta property="og:description" content="A practical routine for testing a brand-new feature: understand the goal, list risks, test the main flow, explore edge cases, check the rest of the product, and report clearly."><meta property="og:url" content="https://qafarhan.github.io/blog/new-feature-testing/"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://images.pexels.com/photos/5253002/pexels-photo-5253002.jpeg?auto=compress&cs=tinysrgb&w=1200">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How I Test a New Feature in a Day", "description": "A practical routine for testing a brand-new feature: understand the goal, list risks, test the main flow, explore edge cases, check the rest of the product, and report clearly.", "datePublished": "2027-01-01", "dateModified": "2027-01-01", "author": {"@type": "Person", "name": "Farhan Ahmed Khoso", "url": "https://qafarhan.github.io/", "jobTitle": "Senior QA Engineer"}, "publisher": {"@type": "Person", "name": "Farhan Ahmed Khoso", "url": "https://qafarhan.github.io/", "jobTitle": "Senior QA Engineer"}, "mainEntityOfPage": "https://qafarhan.github.io/blog/new-feature-testing/", "image": "https://images.pexels.com/photos/5253002/pexels-photo-5253002.jpeg?auto=compress&cs=tinysrgb&w=1200", "keywords": "feature testing, QA process, exploratory testing, test approach, startup QA"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6efe6;--card:#fffaf3;--ink:#2a2420;--soft:#6f655c;--line:rgba(42,36,32,.1);--orange:#ff8a00;--navy:#1f3a7a}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Outfit,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:var(--navy)}header{display:flex;justify-content:space-between;align-items:center;max-width:860px;margin:0 auto;padding:22px 20px}
+.logo{background:var(--ink);color:var(--orange);font-weight:800;border-radius:12px;padding:8px 11px;text-decoration:none}
+.cta{background:var(--orange);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:999px}
+main{max-width:760px;margin:0 auto;padding:20px 20px 80px}.label{display:inline-block;background:var(--navy);color:#fff;font:700 .72rem "Space Mono",monospace;text-transform:uppercase;padding:4px 10px;border-radius:6px}
+h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:14px 0 10px;font-weight:800}h2{font-size:1.5rem;margin:34px 0 10px}h3{margin:22px 0 6px}
+p,li{font-size:1.08rem}p{margin:12px 0}ul,ol{margin:10px 0 10px 24px}li{margin:6px 0}.meta{color:var(--soft)}
+.box{background:var(--card);border-radius:18px;padding:20px 24px;margin:20px 0}pre{background:#1b1e2b;color:#f1efe9;border-radius:14px;padding:18px;overflow-x:auto;font:.92rem/1.6 "Space Mono",monospace;white-space:pre-wrap}
+table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--card);border-radius:14px;overflow:hidden}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#ece1d4}
+.post{background:var(--card);border-radius:20px;padding:24px;margin:18px 0;display:block;text-decoration:none;color:inherit}.post h2{margin:8px 0 6px}.post p{color:var(--soft)}
+.hire{background:var(--ink);color:#fff;border-radius:22px;padding:28px;margin-top:40px}.hire a{color:var(--orange);font-weight:700}
+footer{text-align:center;color:var(--soft);padding:30px}
+.hero{width:100%;height:auto;border-radius:20px;margin:18px 0 6px;display:block}.post{display:grid;grid-template-columns:220px 1fr;gap:20px;align-items:center}.post img{width:100%;border-radius:14px}@media(max-width:640px){.post{grid-template-columns:1fr}}
+.cmts{margin-top:48px;padding-top:28px;border-top:1px solid #e6e1d8}.cmts.in-gh .cm-intro{display:none}.ph{margin:0}.ph figcaption{font-size:12px;color:#8a8178;margin-top:6px;text-align:right}.ph figcaption a{color:inherit}</style>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/blog/notebook.css"></head>
+<body><div class="prog" id="prog"></div><script>addEventListener("scroll",function(){var h=document.documentElement,p=h.scrollTop/(h.scrollHeight-h.clientHeight);document.getElementById("prog").style.width=(p*100)+"%"},{passive:true})</script>
+<header><a class="logo" href="/">Farhan</a><nav class="bnav" aria-label="Main"><a href="/about/">About</a><a href="/services/">Services</a><a href="/work/">Work</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a></nav><a class="cta" href="https://wa.me/923052820035" target="_blank" rel="noopener">Hire me</a></header>
+<main>
+<a class="crumb" href="/blog/">&larr; all articles</a><br>
+<span class="label">Test design</span>
+<h1>How I Test a New Feature in a Day</h1>
+<div class="author"><img src="/img/farhan-headshot.jpg" alt="Farhan Ahmed Khoso" width="56" height="56"><div><b>Farhan Ahmed Khoso</b><span>Senior QA Engineer · 1 January 2027 · 5 min read</span></div></div>
+<figure class="ph"><img class="hero" src="https://images.pexels.com/photos/5253002/pexels-photo-5253002.jpeg?auto=compress&cs=tinysrgb&w=1200" srcset="https://images.pexels.com/photos/5253002/pexels-photo-5253002.jpeg?auto=compress&cs=tinysrgb&w=700 700w, https://images.pexels.com/photos/5253002/pexels-photo-5253002.jpeg?auto=compress&cs=tinysrgb&w=1200 1200w" sizes="(max-width:760px) 100vw, 760px" alt="How I Test a New Feature in a Day" width="1200" height="630" style="object-fit:cover;aspect-ratio:1200/630;height:auto"><figcaption>Photo from <a href="https://www.pexels.com/photo/a-phone-s-user-interface-with-applications-5253002/" target="_blank" rel="noopener">Pexels</a></figcaption></figure>
+<p>When a team finishes a new feature, there's usually pressure to ship it quickly. This is the routine I follow to test a feature properly in about a day, without writing a huge test plan first.</p>
+<h2>1. Understand what it's for</h2>
+<p>Before clicking anything, I read the ticket or design and ask: who is this for, and what problem does it solve? Knowing the goal tells me what "working" really means, beyond "no errors".</p>
+<h2>2. List the risks</h2>
+<p>I write down what would hurt most if it went wrong: money, data, the main customer journey, or a part of the product this feature touches. These get tested first and hardest.</p>
+<h2>3. Test the main flow</h2>
+<p>I walk through the feature the way a typical user would, on desktop and on a real phone, and check the result everywhere it shows up: the screen, the database or admin panel, and any emails.</p>
+<h2>4. Explore the edges</h2>
+<p>Then I try to break it: wrong input, double clicks, going back, slow connections, empty states and different user types. This is where <a href="/blog/exploratory-testing/">exploratory testing</a> and <a href="/blog/negative-testing/">negative testing</a> find the surprises.</p>
+<h2>5. Check what's around it</h2>
+<p>New features often break old ones. I do a quick check of the areas the feature touches, such as the checkout if the change is in the cart, following my <a href="/blog/regression-testing-checklist/">regression checklist</a>.</p>
+<h2>6. Report clearly</h2>
+<p>At the end, the team gets a short summary: is it ready, what's broken, how serious each issue is, and what wasn't tested. Each bug has steps, expected and actual results, and a screenshot or video.</p>
+<h2>7. Retest the fixes</h2>
+<p>When fixes come back, I retest each one on the device where it failed, and check nothing nearby broke. Then the feature is ready to ship.</p>
+
+<div class="hire"><h2 style="margin-top:0">Need a QA engineer for your website or app?</h2><p>I'm Farhan Ahmed Khoso, a senior QA engineer and software tester with 11+ years and 300+ projects. Send me your link and launch date on <a href="https://wa.me/923052820035" target="_blank" rel="noopener">WhatsApp</a> or <a href="mailto:farhanahmedkhoso85@gmail.com?subject=QA%20testing%20enquiry">email</a>, and I'll reply with a short test plan.</p><p><a href="/">← Back to my portfolio</a> · <a href="/blog/">All articles</a></p></div>
+<section class="cmts" id="comments">
+<h2 class="cm-intro">Was this helpful?</h2>
+<p class="cm-intro" style="color:#5b6478;margin-top:-6px">Tap 👍 or 👎 to rate this article, or leave a comment or question below. Sign in with GitHub to take part.</p>
+<script src="https://giscus.app/client.js" data-repo="QAFarhan/QAFarhan.github.io" data-repo-id="R_kgDOWH4GVA" data-category="Announcements" data-category-id="DIC_kwDOWH4GVM4DOSVy" data-mapping="pathname" data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="en" data-loading="lazy" crossorigin="anonymous" async></script>
+<script>(function(){function u(){var s=document.querySelector('.cmts');if(!s)return;var on=false;try{on=!!localStorage.getItem('giscus-session')||/[?&]giscus=/.test(location.search)}catch(e){}s.classList.toggle('in-gh',on)}u();window.addEventListener('message',function(e){if(e.origin==='https://giscus.app'&&e.data&&e.data.giscus)setTimeout(u,300)})})();</script>
+</section>
+</main>
+<footer>© 2026 Farhan Ahmed Khoso · <a href="/">qafarhan.github.io</a> · <a href="/blog/">Blog</a> · <a href="/#ways">Pricing</a> · <a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms of Service</a></footer>
+</body>
+</html>
