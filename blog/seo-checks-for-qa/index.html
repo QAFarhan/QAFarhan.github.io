@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RBTZXSMECD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-RBTZXSMECD');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Technical SEO Checks Every Tester Can Do Before Launch | Farhan Ahmed Khoso</title>
+<meta name="description" content="A detailed pre-launch checklist of technical SEO basics a QA tester can verify: titles and descriptions, headings, indexing settings, sitemaps, redirects, broken links, images, mobile and speed.">
+<meta name="author" content="Farhan Ahmed Khoso">
+<link rel="canonical" href="https://qafarhan.github.io/blog/seo-checks-for-qa/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article"><meta property="og:title" content="Technical SEO Checks Every Tester Can Do Before Launch | Farhan Ahmed Khoso"><meta property="og:description" content="A detailed pre-launch checklist of technical SEO basics a QA tester can verify: titles and descriptions, headings, indexing settings, sitemaps, redirects, broken links, images, mobile and speed."><meta property="og:url" content="https://qafarhan.github.io/blog/seo-checks-for-qa/"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://images.pexels.com/photos/577210/pexels-photo-577210.jpeg?auto=compress&cs=tinysrgb&w=1200">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Technical SEO Checks Every Tester Can Do Before Launch", "description": "A detailed pre-launch checklist of technical SEO basics a QA tester can verify: titles and descriptions, headings, indexing settings, sitemaps, redirects, broken links, images, mobile and speed.", "datePublished": "2027-01-02", "dateModified": "2027-01-02", "author": {"@type": "Person", "name": "Farhan Ahmed Khoso", "url": "https://qafarhan.github.io/", "jobTitle": "Senior QA Engineer"}, "publisher": {"@type": "Person", "name": "Farhan Ahmed Khoso", "url": "https://qafarhan.github.io/", "jobTitle": "Senior QA Engineer"}, "mainEntityOfPage": "https://qafarhan.github.io/blog/seo-checks-for-qa/", "image": "https://images.pexels.com/photos/577210/pexels-photo-577210.jpeg?auto=compress&cs=tinysrgb&w=1200", "keywords": "technical SEO checklist, SEO testing, pre-launch SEO, QA for SEO, website launch checklist"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6efe6;--card:#fffaf3;--ink:#2a2420;--soft:#6f655c;--line:rgba(42,36,32,.1);--orange:#ff8a00;--navy:#1f3a7a}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Outfit,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:var(--navy)}header{display:flex;justify-content:space-between;align-items:center;max-width:860px;margin:0 auto;padding:22px 20px}
+.logo{background:var(--ink);color:var(--orange);font-weight:800;border-radius:12px;padding:8px 11px;text-decoration:none}
+.cta{background:var(--orange);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:999px}
+main{max-width:760px;margin:0 auto;padding:20px 20px 80px}.label{display:inline-block;background:var(--navy);color:#fff;font:700 .72rem "Space Mono",monospace;text-transform:uppercase;padding:4px 10px;border-radius:6px}
+h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:14px 0 10px;font-weight:800}h2{font-size:1.5rem;margin:34px 0 10px}h3{margin:22px 0 6px}
+p,li{font-size:1.08rem}p{margin:12px 0}ul,ol{margin:10px 0 10px 24px}li{margin:6px 0}.meta{color:var(--soft)}
+.box{background:var(--card);border-radius:18px;padding:20px 24px;margin:20px 0}pre{background:#1b1e2b;color:#f1efe9;border-radius:14px;padding:18px;overflow-x:auto;font:.92rem/1.6 "Space Mono",monospace;white-space:pre-wrap}
+table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--card);border-radius:14px;overflow:hidden}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#ece1d4}
+.post{background:var(--card);border-radius:20px;padding:24px;margin:18px 0;display:block;text-decoration:none;color:inherit}.post h2{margin:8px 0 6px}.post p{color:var(--soft)}
+.hire{background:var(--ink);color:#fff;border-radius:22px;padding:28px;margin-top:40px}.hire a{color:var(--orange);font-weight:700}
+footer{text-align:center;color:var(--soft);padding:30px}
+.hero{width:100%;height:auto;border-radius:20px;margin:18px 0 6px;display:block}.post{display:grid;grid-template-columns:220px 1fr;gap:20px;align-items:center}.post img{width:100%;border-radius:14px}@media(max-width:640px){.post{grid-template-columns:1fr}}
+.cmts{margin-top:48px;padding-top:28px;border-top:1px solid #e6e1d8}.cmts.in-gh .cm-intro{display:none}.ph{margin:0}.ph figcaption{font-size:12px;color:#8a8178;margin-top:6px;text-align:right}.ph figcaption a{color:inherit}</style>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/blog/notebook.css"></head>
+<body><div class="prog" id="prog"></div><script>addEventListener("scroll",function(){var h=document.documentElement,p=h.scrollTop/(h.scrollHeight-h.clientHeight);document.getElementById("prog").style.width=(p*100)+"%"},{passive:true})</script>
+<header><a class="logo" href="/">Farhan</a><nav class="bnav" aria-label="Main"><a href="/about/">About</a><a href="/services/">Services</a><a href="/work/">Work</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a></nav><a class="cta" href="https://wa.me/923052820035" target="_blank" rel="noopener">Hire me</a></header>
+<main>
+<a class="crumb" href="/blog/">&larr; all articles</a><br>
+<span class="label">Website testing</span>
+<h1>Technical SEO Checks Every Tester Can Do Before Launch</h1>
+<div class="author"><img src="/img/farhan-headshot.jpg" alt="Farhan Ahmed Khoso" width="56" height="56"><div><b>Farhan Ahmed Khoso</b><span>Senior QA Engineer · 2 January 2027 · 5 min read</span></div></div>
+<figure class="ph"><img class="hero" src="https://images.pexels.com/photos/577210/pexels-photo-577210.jpeg?auto=compress&cs=tinysrgb&w=1200" srcset="https://images.pexels.com/photos/577210/pexels-photo-577210.jpeg?auto=compress&cs=tinysrgb&w=700 700w, https://images.pexels.com/photos/577210/pexels-photo-577210.jpeg?auto=compress&cs=tinysrgb&w=1200 1200w" sizes="(max-width:760px) 100vw, 760px" alt="Technical SEO Checks Every Tester Can Do Before Launch" width="1200" height="630" style="object-fit:cover;aspect-ratio:1200/630;height:auto"><figcaption>Photo from <a href="https://www.pexels.com/photo/close-up-photo-of-gray-laptop-577210/" target="_blank" rel="noopener">Pexels</a></figcaption></figure>
+<p>Search engine optimisation is often treated as a marketing job that happens after launch. But many of the biggest SEO problems are plain technical bugs: a whole site hidden from Google by a leftover setting, pages with no titles, broken redirects after a redesign. A tester can catch these in an hour, and catching them before launch is far cheaper than recovering lost traffic later. This is the checklist I use.</p>
+
+<h2>1. Can search engines see the site at all?</h2>
+<p>This is the most expensive mistake and the easiest to check. Staging sites are usually hidden from search engines on purpose, and that setting sometimes survives the move to the live site.</p>
+<ul>
+<li>Check the site's <i>robots.txt</i> file (add <i>/robots.txt</i> to the domain). It shouldn't block the whole site.</li>
+<li>Look at the page source of key pages for a "noindex" instruction in the robots meta tag. Important pages shouldn't have it.</li>
+<li>In WordPress, check that "Discourage search engines from indexing this site" is not ticked.</li>
+<li>Password protection used during development has been removed.</li>
+</ul>
+
+<h2>2. Page titles and descriptions</h2>
+<p>Open the key pages and check the title shown in the browser tab, and the meta description in the page source:</p>
+<ul>
+<li>Every important page has its own unique title, not the same site name everywhere.</li>
+<li>Titles describe the page and include what people would search for.</li>
+<li>Titles aren't cut off badly; keep them reasonably short.</li>
+<li>Descriptions are written for humans and unique per page, not empty or duplicated.</li>
+<li>No placeholder text such as "Home" or "Untitled" on important pages.</li>
+</ul>
+
+<h2>3. Headings</h2>
+<p>Each page should have one main heading (H1) that describes it, with subheadings in a logical order. Visual styling sometimes hides the real structure, so check the source or use a browser extension that lists headings. Headings also help screen-reader users, so this overlaps with <a href="/blog/website-accessibility-testing/">accessibility testing</a>.</p>
+
+<h2>4. Web addresses</h2>
+<ul>
+<li>Addresses are readable, such as <i>/services/shopify-testing/</i>, not long strings of numbers.</li>
+<li>Each page is reachable at one address. Versions with and without "www", and with and without a trailing slash, should redirect to one preferred version.</li>
+<li>Pages declare their preferred address with a canonical tag, especially where filters or tracking parameters create many versions of the same page.</li>
+<li>The site uses https everywhere, and http redirects to it.</li>
+</ul>
+
+<h2>5. Sitemap</h2>
+<p>Open <i>/sitemap.xml</i>. It should exist, load without errors, list the pages you want found, and not list pages you don't want found, such as thank-you pages, test pages or admin areas. After launch, submit it in Google Search Console and check it's read successfully.</p>
+
+<h2>6. Redirects</h2>
+<p>If the site replaces an older one, redirects matter more than almost anything else. Every old address that changed should redirect permanently to the closest new page, not to the homepage, and not through a chain of several redirects. My <a href="/blog/website-migration-qa-checklist/">website migration checklist</a> covers this step by step.</p>
+
+<h2>7. Broken links and 404 pages</h2>
+<p>Crawl the site with a link checker and fix any broken internal links and images. Then visit a made-up address and check the 404 page is helpful and returns a real "not found" status. See <a href="/blog/broken-links-404-testing/">broken links and 404 pages</a>.</p>
+
+<h2>8. Images</h2>
+<ul>
+<li>Meaningful images have descriptive alternative text.</li>
+<li>Image file names are descriptive rather than "IMG_4821.jpg" where practical.</li>
+<li>Images are compressed and sized for the web, so pages load quickly.</li>
+</ul>
+
+<h2>9. Mobile and speed</h2>
+<p>Search engines care about how pages work on phones. Check key pages on a real phone for readable text, tappable buttons and no sideways scrolling. Then run a speed test such as Google's PageSpeed Insights on the main templates: homepage, a category, a product or service page and a blog post. My <a href="/blog/website-performance-testing/">performance testing guide</a> explains what the results mean.</p>
+
+<h2>10. Social sharing previews</h2>
+<p>Paste a few page links into a messaging app or social network preview tool. Each should show the right title, description and image, not a random logo or the wrong page's text. This is controlled by Open Graph tags in the page source.</p>
+
+<h2>11. Structured data</h2>
+<p>If the site uses structured data for things like products, reviews, articles or FAQs, test it with Google's Rich Results Test and fix any errors. Don't mark up content that isn't visible on the page.</p>
+
+<h2>12. Analytics and Search Console</h2>
+<p>Check that analytics tracking is on every page, fires once per page view, and respects cookie choices where required. Make sure the site is verified in Google Search Console, so the owner can see indexing problems and search performance after launch.</p>
+
+<h2>After launch</h2>
+<p>For the first few weeks, check Search Console for crawl errors, pages excluded from the index, and pages that lost traffic. Most technical SEO problems show up early, while they're still easy to fix.</p>
+
+<h2>Where QA ends and SEO begins</h2>
+<p>These checks make sure nothing technical stops a site from being found. Choosing keywords, writing content and building authority are separate skills. But no amount of great content helps if the site is accidentally hidden, so the technical checks come first.</p>
+
+<div class="hire"><h2 style="margin-top:0">Need a QA engineer for your website or app?</h2><p>I'm Farhan Ahmed Khoso, a senior QA engineer and software tester with 11+ years and 300+ projects. Send me your link and launch date on <a href="https://wa.me/923052820035" target="_blank" rel="noopener">WhatsApp</a> or <a href="mailto:farhanahmedkhoso85@gmail.com?subject=QA%20testing%20enquiry">email</a>, and I'll reply with a short test plan.</p><p><a href="/">← Back to my portfolio</a> · <a href="/blog/">All articles</a></p></div>
+<section class="cmts" id="comments">
+<h2 class="cm-intro">Was this helpful?</h2>
+<p class="cm-intro" style="color:#5b6478;margin-top:-6px">Tap 👍 or 👎 to rate this article, or leave a comment or question below. Sign in with GitHub to take part.</p>
+<script src="https://giscus.app/client.js" data-repo="QAFarhan/QAFarhan.github.io" data-repo-id="R_kgDOWH4GVA" data-category="Announcements" data-category-id="DIC_kwDOWH4GVM4DOSVy" data-mapping="pathname" data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="en" data-loading="lazy" crossorigin="anonymous" async></script>
+<script>(function(){function u(){var s=document.querySelector('.cmts');if(!s)return;var on=false;try{on=!!localStorage.getItem('giscus-session')||/[?&]giscus=/.test(location.search)}catch(e){}s.classList.toggle('in-gh',on)}u();window.addEventListener('message',function(e){if(e.origin==='https://giscus.app'&&e.data&&e.data.giscus)setTimeout(u,300)})})();</script>
+</section>
+</main>
+<footer>© 2026 Farhan Ahmed Khoso · <a href="/">qafarhan.github.io</a> · <a href="/blog/">Blog</a> · <a href="/#ways">Pricing</a> · <a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms of Service</a></footer>
+</body>
+</html>

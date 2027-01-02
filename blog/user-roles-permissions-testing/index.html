@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RBTZXSMECD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-RBTZXSMECD');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>User Roles and Permissions Testing: A Complete Guide | Farhan Ahmed Khoso</title>
+<meta name="description" content="How to test user roles and permissions in web apps and SaaS: building a role matrix, testing what each role can see and do, URL and API access, changing roles, teams and common permission bugs.">
+<meta name="author" content="Farhan Ahmed Khoso">
+<link rel="canonical" href="https://qafarhan.github.io/blog/user-roles-permissions-testing/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article"><meta property="og:title" content="User Roles and Permissions Testing: A Complete Guide | Farhan Ahmed Khoso"><meta property="og:description" content="How to test user roles and permissions in web apps and SaaS: building a role matrix, testing what each role can see and do, URL and API access, changing roles, teams and common permission bugs."><meta property="og:url" content="https://qafarhan.github.io/blog/user-roles-permissions-testing/"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://images.pexels.com/photos/3205504/pexels-photo-3205504.jpeg?auto=compress&cs=tinysrgb&w=1200">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "User Roles and Permissions Testing: A Complete Guide", "description": "How to test user roles and permissions in web apps and SaaS: building a role matrix, testing what each role can see and do, URL and API access, changing roles, teams and common permission bugs.", "datePublished": "2027-01-02", "dateModified": "2027-01-02", "author": {"@type": "Person", "name": "Farhan Ahmed Khoso", "url": "https://qafarhan.github.io/", "jobTitle": "Senior QA Engineer"}, "publisher": {"@type": "Person", "name": "Farhan Ahmed Khoso", "url": "https://qafarhan.github.io/", "jobTitle": "Senior QA Engineer"}, "mainEntityOfPage": "https://qafarhan.github.io/blog/user-roles-permissions-testing/", "image": "https://images.pexels.com/photos/3205504/pexels-photo-3205504.jpeg?auto=compress&cs=tinysrgb&w=1200", "keywords": "user roles testing, permissions testing, access control testing, SaaS QA, role based access"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6efe6;--card:#fffaf3;--ink:#2a2420;--soft:#6f655c;--line:rgba(42,36,32,.1);--orange:#ff8a00;--navy:#1f3a7a}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Outfit,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:var(--navy)}header{display:flex;justify-content:space-between;align-items:center;max-width:860px;margin:0 auto;padding:22px 20px}
+.logo{background:var(--ink);color:var(--orange);font-weight:800;border-radius:12px;padding:8px 11px;text-decoration:none}
+.cta{background:var(--orange);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:999px}
+main{max-width:760px;margin:0 auto;padding:20px 20px 80px}.label{display:inline-block;background:var(--navy);color:#fff;font:700 .72rem "Space Mono",monospace;text-transform:uppercase;padding:4px 10px;border-radius:6px}
+h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:14px 0 10px;font-weight:800}h2{font-size:1.5rem;margin:34px 0 10px}h3{margin:22px 0 6px}
+p,li{font-size:1.08rem}p{margin:12px 0}ul,ol{margin:10px 0 10px 24px}li{margin:6px 0}.meta{color:var(--soft)}
+.box{background:var(--card);border-radius:18px;padding:20px 24px;margin:20px 0}pre{background:#1b1e2b;color:#f1efe9;border-radius:14px;padding:18px;overflow-x:auto;font:.92rem/1.6 "Space Mono",monospace;white-space:pre-wrap}
+table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--card);border-radius:14px;overflow:hidden}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#ece1d4}
+.post{background:var(--card);border-radius:20px;padding:24px;margin:18px 0;display:block;text-decoration:none;color:inherit}.post h2{margin:8px 0 6px}.post p{color:var(--soft)}
+.hire{background:var(--ink);color:#fff;border-radius:22px;padding:28px;margin-top:40px}.hire a{color:var(--orange);font-weight:700}
+footer{text-align:center;color:var(--soft);padding:30px}
+.hero{width:100%;height:auto;border-radius:20px;margin:18px 0 6px;display:block}.post{display:grid;grid-template-columns:220px 1fr;gap:20px;align-items:center}.post img{width:100%;border-radius:14px}@media(max-width:640px){.post{grid-template-columns:1fr}}
+.cmts{margin-top:48px;padding-top:28px;border-top:1px solid #e6e1d8}.cmts.in-gh .cm-intro{display:none}.ph{margin:0}.ph figcaption{font-size:12px;color:#8a8178;margin-top:6px;text-align:right}.ph figcaption a{color:inherit}</style>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/blog/notebook.css"></head>
+<body><div class="prog" id="prog"></div><script>addEventListener("scroll",function(){var h=document.documentElement,p=h.scrollTop/(h.scrollHeight-h.clientHeight);document.getElementById("prog").style.width=(p*100)+"%"},{passive:true})</script>
+<header><a class="logo" href="/">Farhan</a><nav class="bnav" aria-label="Main"><a href="/about/">About</a><a href="/services/">Services</a><a href="/work/">Work</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a></nav><a class="cta" href="https://wa.me/923052820035" target="_blank" rel="noopener">Hire me</a></header>
+<main>
+<a class="crumb" href="/blog/">&larr; all articles</a><br>
+<span class="label">Test design</span>
+<h1>User Roles and Permissions Testing: A Complete Guide</h1>
+<div class="author"><img src="/img/farhan-headshot.jpg" alt="Farhan Ahmed Khoso" width="56" height="56"><div><b>Farhan Ahmed Khoso</b><span>Senior QA Engineer · 2 January 2027 · 6 min read</span></div></div>
+<figure class="ph"><img class="hero" src="https://images.pexels.com/photos/3205504/pexels-photo-3205504.jpeg?auto=compress&cs=tinysrgb&w=1200" srcset="https://images.pexels.com/photos/3205504/pexels-photo-3205504.jpeg?auto=compress&cs=tinysrgb&w=700 700w, https://images.pexels.com/photos/3205504/pexels-photo-3205504.jpeg?auto=compress&cs=tinysrgb&w=1200 1200w" sizes="(max-width:760px) 100vw, 760px" alt="User Roles and Permissions Testing: A Complete Guide" width="1200" height="630" style="object-fit:cover;aspect-ratio:1200/630;height:auto"><figcaption>Photo from <a href="https://www.pexels.com/photo/person-using-ipad-3205504/" target="_blank" rel="noopener">Pexels</a></figcaption></figure>
+<p>Almost every business app has more than one kind of user: customers and admins, owners and staff, managers and viewers. Each role should see and do different things. When permissions go wrong, the results range from embarrassing (a viewer sees a "Delete" button that doesn't work) to serious (a staff member sees every customer's payment history). This guide is the approach I use to test roles and permissions thoroughly without getting lost.</p>
+
+<h2>Why permission bugs are so common</h2>
+<p>Permissions are usually checked in several places at once: the menu that hides a page, the button that hides an action, the page itself, and the server that finally saves or returns data. Developers often build the visible part first and forget one of the hidden checks. So a feature can look locked down while the door is actually open, if you know where to knock. That's why permission testing has to go beyond "I logged in as a viewer and didn't see the button".</p>
+
+<h2>Step 1: Build a role matrix</h2>
+<p>Before testing anything, write down what each role is supposed to be allowed to do. A simple table works best: roles across the top, actions down the side, and "yes", "no" or "own only" in each cell. For example:</p>
+<ul>
+<li><b>View orders:</b> Admin yes, Manager yes, Staff own only, Customer own only.</li>
+<li><b>Refund an order:</b> Admin yes, Manager yes, Staff no, Customer no.</li>
+<li><b>Invite users:</b> Admin yes, Manager staff only, Staff no.</li>
+<li><b>Change billing plan:</b> Owner only.</li>
+</ul>
+<p>Building this table often finds bugs before any testing starts, because the team discovers they don't agree on the rules. Ask the product owner to confirm it, and keep it as the reference for every test that follows.</p>
+
+<h2>Step 2: Create one test account per role</h2>
+<p>Use clearly named accounts such as <i>qa-admin</i>, <i>qa-manager</i> and <i>qa-staff</i>, each with a little realistic data of its own: a few orders, a file, a comment. Accounts with no data hide bugs, because there's nothing to leak. If your app has teams or companies, create at least two separate teams so you can check that one team never sees the other's data. My guide to <a href="/blog/test-data-tips/">good test data</a> has more ideas.</p>
+
+<h2>Step 3: Test what each role can see</h2>
+<p>Log in as each role and go through the matrix row by row:</p>
+<ul>
+<li>Menu items and pages that should be hidden are hidden.</li>
+<li>Buttons for actions the role can't perform are hidden or clearly disabled, not just broken.</li>
+<li>Lists show only the records the role should see: "own only" really means own only.</li>
+<li>Sensitive fields such as prices, salaries, phone numbers or payment details are hidden where the rules say so, including in exports and printed views.</li>
+<li>Dashboards and totals are calculated only from data the role is allowed to see.</li>
+</ul>
+
+<h2>Step 4: Test what each role can do, not just see</h2>
+<p>Hiding a button is not the same as blocking the action. For each "no" in the matrix, try to reach the action another way:</p>
+<h3>Direct links</h3>
+<p>Log in as an admin, open a restricted page such as <i>/settings/billing</i> or an edit screen, and copy the address. Log in as a lower role and paste it. You should get a clear "no access" message, never the page itself.</p>
+<h3>Other users' records</h3>
+<p>Open one of your own records as a staff user and note the ID in the address, for example <i>/orders/1042</i>. Change it to an ID that belongs to someone else. This simple check finds some of the most serious bugs in web apps, and it's also one of the checks in my <a href="/blog/basic-security-checks-for-qa/">basic security checks</a>.</p>
+<h3>Old tabs and cached pages</h3>
+<p>Open an edit page as an admin, then remove that user's admin rights in another browser. Go back to the first tab and try to save. The save should be refused.</p>
+<h3>Bulk actions and exports</h3>
+<p>Bulk delete, bulk edit, CSV export and "select all" often skip the checks that single actions have. Test them separately for every role that can see them.</p>
+
+<h2>Step 5: Test changing roles</h2>
+<p>People get promoted, move teams and leave. Each change is a chance for a bug:</p>
+<ul>
+<li>Upgrade a staff user to manager: new permissions should work straight away, or after a clear re-login.</li>
+<li>Downgrade a manager to staff: old permissions must stop immediately, including in already-open sessions.</li>
+<li>Remove a user completely: they're logged out everywhere, invitations they sent still make sense, and records they created don't disappear unless that's intended.</li>
+<li>Try to remove the last admin or owner. The app should prevent it, or you'll lock the whole company out.</li>
+</ul>
+
+<h2>Step 6: Invitations and sign-up</h2>
+<p>Invite a user as "viewer" and check they really join as a viewer. Then try to accept an invitation twice, accept an expired invitation, or use an invitation meant for another email address. Check whether a manager can invite someone with a higher role than their own; usually they shouldn't.</p>
+
+<h2>Step 7: Notifications and emails</h2>
+<p>Permission rules should apply to emails and notifications too. A staff member shouldn't receive a daily report showing company-wide revenue, and a removed user shouldn't keep getting updates.</p>
+
+<h2>Common permission bugs I find</h2>
+<ul>
+<li>A hidden button whose action still works from a direct link.</li>
+<li>"Own only" lists that show everything when you search or filter.</li>
+<li>Exports that include all records regardless of role.</li>
+<li>Downgraded users keeping access until they log out.</li>
+<li>Error pages that show the restricted data for a second before redirecting.</li>
+<li>Team A able to open Team B's records by changing an ID.</li>
+</ul>
+
+<h2>How to report permission bugs</h2>
+<p>Always name the role in the title, for example "Staff user can refund orders from a direct link". Include both accounts in the steps, what the matrix says should happen, and what actually happened. Mark data leaks between users or teams as critical; they're exactly what the <a href="/blog/bug-severity-vs-priority/">severity scale</a> is for.</p>
+
+<h2>Keep the matrix alive</h2>
+<p>Every new feature adds rows to the matrix. Update it with each release and rerun the riskiest checks as part of your <a href="/blog/regression-testing-checklist/">regression testing</a>. Permission bugs rarely appear in new code alone; they appear when new code meets old rules.</p>
+
+<div class="hire"><h2 style="margin-top:0">Need a QA engineer for your website or app?</h2><p>I'm Farhan Ahmed Khoso, a senior QA engineer and software tester with 11+ years and 300+ projects. Send me your link and launch date on <a href="https://wa.me/923052820035" target="_blank" rel="noopener">WhatsApp</a> or <a href="mailto:farhanahmedkhoso85@gmail.com?subject=QA%20testing%20enquiry">email</a>, and I'll reply with a short test plan.</p><p><a href="/">← Back to my portfolio</a> · <a href="/blog/">All articles</a></p></div>
+<section class="cmts" id="comments">
+<h2 class="cm-intro">Was this helpful?</h2>
+<p class="cm-intro" style="color:#5b6478;margin-top:-6px">Tap 👍 or 👎 to rate this article, or leave a comment or question below. Sign in with GitHub to take part.</p>
+<script src="https://giscus.app/client.js" data-repo="QAFarhan/QAFarhan.github.io" data-repo-id="R_kgDOWH4GVA" data-category="Announcements" data-category-id="DIC_kwDOWH4GVM4DOSVy" data-mapping="pathname" data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="en" data-loading="lazy" crossorigin="anonymous" async></script>
+<script>(function(){function u(){var s=document.querySelector('.cmts');if(!s)return;var on=false;try{on=!!localStorage.getItem('giscus-session')||/[?&]giscus=/.test(location.search)}catch(e){}s.classList.toggle('in-gh',on)}u();window.addEventListener('message',function(e){if(e.origin==='https://giscus.app'&&e.data&&e.data.giscus)setTimeout(u,300)})})();</script>
+</section>
+</main>
+<footer>© 2026 Farhan Ahmed Khoso · <a href="/">qafarhan.github.io</a> · <a href="/blog/">Blog</a> · <a href="/#ways">Pricing</a> · <a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms of Service</a></footer>
+</body>
+</html>

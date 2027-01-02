@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RBTZXSMECD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-RBTZXSMECD');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Test Product Imports in Shopify and WooCommerce | Farhan Ahmed Khoso</title>
+<meta name="description" content="A detailed guide to testing CSV and supplier product imports: field mapping, variants and images, prices and markups, stock, categories and tags, duplicates, re-imports and automated syncs.">
+<meta name="author" content="Farhan Ahmed Khoso">
+<link rel="canonical" href="https://qafarhan.github.io/blog/product-import-testing/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article"><meta property="og:title" content="How to Test Product Imports in Shopify and WooCommerce | Farhan Ahmed Khoso"><meta property="og:description" content="A detailed guide to testing CSV and supplier product imports: field mapping, variants and images, prices and markups, stock, categories and tags, duplicates, re-imports and automated syncs."><meta property="og:url" content="https://qafarhan.github.io/blog/product-import-testing/"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://images.pexels.com/photos/4487383/pexels-photo-4487383.jpeg?auto=compress&cs=tinysrgb&w=1200">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How to Test Product Imports in Shopify and WooCommerce", "description": "A detailed guide to testing CSV and supplier product imports: field mapping, variants and images, prices and markups, stock, categories and tags, duplicates, re-imports and automated syncs.", "datePublished": "2027-01-02", "dateModified": "2027-01-02", "author": {"@type": "Person", "name": "Farhan Ahmed Khoso", "url": "https://qafarhan.github.io/", "jobTitle": "Senior QA Engineer"}, "publisher": {"@type": "Person", "name": "Farhan Ahmed Khoso", "url": "https://qafarhan.github.io/", "jobTitle": "Senior QA Engineer"}, "mainEntityOfPage": "https://qafarhan.github.io/blog/product-import-testing/", "image": "https://images.pexels.com/photos/4487383/pexels-photo-4487383.jpeg?auto=compress&cs=tinysrgb&w=1200", "keywords": "product import testing, Shopify CSV import, WooCommerce import, supplier sync, ecommerce data QA"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6efe6;--card:#fffaf3;--ink:#2a2420;--soft:#6f655c;--line:rgba(42,36,32,.1);--orange:#ff8a00;--navy:#1f3a7a}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Outfit,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:var(--navy)}header{display:flex;justify-content:space-between;align-items:center;max-width:860px;margin:0 auto;padding:22px 20px}
+.logo{background:var(--ink);color:var(--orange);font-weight:800;border-radius:12px;padding:8px 11px;text-decoration:none}
+.cta{background:var(--orange);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:999px}
+main{max-width:760px;margin:0 auto;padding:20px 20px 80px}.label{display:inline-block;background:var(--navy);color:#fff;font:700 .72rem "Space Mono",monospace;text-transform:uppercase;padding:4px 10px;border-radius:6px}
+h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:14px 0 10px;font-weight:800}h2{font-size:1.5rem;margin:34px 0 10px}h3{margin:22px 0 6px}
+p,li{font-size:1.08rem}p{margin:12px 0}ul,ol{margin:10px 0 10px 24px}li{margin:6px 0}.meta{color:var(--soft)}
+.box{background:var(--card);border-radius:18px;padding:20px 24px;margin:20px 0}pre{background:#1b1e2b;color:#f1efe9;border-radius:14px;padding:18px;overflow-x:auto;font:.92rem/1.6 "Space Mono",monospace;white-space:pre-wrap}
+table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--card);border-radius:14px;overflow:hidden}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#ece1d4}
+.post{background:var(--card);border-radius:20px;padding:24px;margin:18px 0;display:block;text-decoration:none;color:inherit}.post h2{margin:8px 0 6px}.post p{color:var(--soft)}
+.hire{background:var(--ink);color:#fff;border-radius:22px;padding:28px;margin-top:40px}.hire a{color:var(--orange);font-weight:700}
+footer{text-align:center;color:var(--soft);padding:30px}
+.hero{width:100%;height:auto;border-radius:20px;margin:18px 0 6px;display:block}.post{display:grid;grid-template-columns:220px 1fr;gap:20px;align-items:center}.post img{width:100%;border-radius:14px}@media(max-width:640px){.post{grid-template-columns:1fr}}
+.cmts{margin-top:48px;padding-top:28px;border-top:1px solid #e6e1d8}.cmts.in-gh .cm-intro{display:none}.ph{margin:0}.ph figcaption{font-size:12px;color:#8a8178;margin-top:6px;text-align:right}.ph figcaption a{color:inherit}</style>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/blog/notebook.css"></head>
+<body><div class="prog" id="prog"></div><script>addEventListener("scroll",function(){var h=document.documentElement,p=h.scrollTop/(h.scrollHeight-h.clientHeight);document.getElementById("prog").style.width=(p*100)+"%"},{passive:true})</script>
+<header><a class="logo" href="/">Farhan</a><nav class="bnav" aria-label="Main"><a href="/about/">About</a><a href="/services/">Services</a><a href="/work/">Work</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a></nav><a class="cta" href="https://wa.me/923052820035" target="_blank" rel="noopener">Hire me</a></header>
+<main>
+<a class="crumb" href="/blog/">&larr; all articles</a><br>
+<span class="label">E-commerce</span>
+<h1>How to Test Product Imports in Shopify and WooCommerce</h1>
+<div class="author"><img src="/img/farhan-headshot.jpg" alt="Farhan Ahmed Khoso" width="56" height="56"><div><b>Farhan Ahmed Khoso</b><span>Senior QA Engineer · 2 January 2027 · 5 min read</span></div></div>
+<figure class="ph"><img class="hero" src="https://images.pexels.com/photos/4487383/pexels-photo-4487383.jpeg?auto=compress&cs=tinysrgb&w=1200" srcset="https://images.pexels.com/photos/4487383/pexels-photo-4487383.jpeg?auto=compress&cs=tinysrgb&w=700 700w, https://images.pexels.com/photos/4487383/pexels-photo-4487383.jpeg?auto=compress&cs=tinysrgb&w=1200 1200w" sizes="(max-width:760px) 100vw, 760px" alt="How to Test Product Imports in Shopify and WooCommerce" width="1200" height="630" style="object-fit:cover;aspect-ratio:1200/630;height:auto"><figcaption>Photo from <a href="https://www.pexels.com/photo/workers-walking-along-aisle-in-warehouse-4487383/" target="_blank" rel="noopener">Pexels</a></figcaption></figure>
+<p>Many online stores don't add products one by one. They import hundreds or thousands at once from a spreadsheet, a supplier's catalogue or an automatic sync. When an import goes wrong, it goes wrong at scale: wrong prices on every product, missing sizes, broken images, or duplicates everywhere. I've tested stores with automated supplier imports, and these are the checks that catch problems before customers do.</p>
+
+<h2>Why imports need their own testing</h2>
+<p>An import touches nearly everything a shopper sees: titles, descriptions, prices, images, sizes, stock and categories. It also often runs automatically, on a schedule, without anyone watching. A single wrong column mapping can quietly put the wrong price on every product until someone notices. Testing imports is about checking the data, not just whether the import "finished".</p>
+
+<h2>Step 1: Start small</h2>
+<p>Never test with the full catalogue first. Create a small test file of around ten products that deliberately covers the difficult cases:</p>
+<ul>
+<li>A simple product with no variants.</li>
+<li>A product with several sizes and colours.</li>
+<li>A product with many images, and one with none.</li>
+<li>Titles and descriptions with special characters, quotes, line breaks and non-English text.</li>
+<li>A product that's out of stock.</li>
+<li>A product on sale with a compare-at or regular price.</li>
+</ul>
+<p>Import it into a test or draft area if possible, not straight into the live store.</p>
+
+<h2>Step 2: Check field mapping</h2>
+<p>Open each imported product and compare it field by field with the source:</p>
+<ul>
+<li>Title, description and formatting (bold, lists and line breaks survive).</li>
+<li>Price, sale price and cost are in the right fields, not swapped.</li>
+<li>SKU and barcode are correct and unique.</li>
+<li>Weight and dimensions, which affect shipping costs.</li>
+<li>SEO title, description and the product's web address.</li>
+</ul>
+<p>Swapped price columns are one of the most common and most costly import bugs.</p>
+
+<h2>Step 3: Variants</h2>
+<p>Variants cause the most trouble. Check that each size and colour combination exists, has its own price, stock and SKU, and that the right image shows when a shopper selects a colour. Try a product with more variants than usual. Check how the storefront shows variant options on a phone, where long lists of sizes can become hard to use.</p>
+
+<h2>Step 4: Images</h2>
+<ul>
+<li>All images imported, in the right order, with the main image first.</li>
+<li>Images are copied into the store, not just linked to the supplier's site, which may change or block them later.</li>
+<li>Images are a sensible size and don't slow pages down.</li>
+<li>Products without images show a clean placeholder rather than a broken icon.</li>
+</ul>
+
+<h2>Step 5: Prices and markups</h2>
+<p>If prices are calculated, for example supplier price plus a percentage with rounding, test the calculation with several real examples and edge cases:</p>
+<ul>
+<li>A cheap product and an expensive one.</li>
+<li>Prices that fall exactly on a rounding boundary.</li>
+<li>Sale prices: is the markup applied to both the regular and sale price?</li>
+<li>Currency: is the supplier's currency converted correctly?</li>
+</ul>
+<p>Work out the expected prices yourself in a spreadsheet before the import, then compare. Don't just check that the numbers "look reasonable".</p>
+
+<h2>Step 6: Stock</h2>
+<p>Check stock levels match the source, out-of-stock products can't be bought (or can be backordered if that's the rule), and stock changes in the supplier feed update the store on the next sync.</p>
+
+<h2>Step 7: Categories, collections and tags</h2>
+<p>Check each product lands in the right categories or collections, that new categories are created correctly if the import does that, and that tags are applied consistently. Tags are often used for filters, automations or reporting, for example tagging products by supplier, so a missing or misspelled tag can break more than it seems. Then check the storefront: category pages, filters and search should show the new products, as described in my <a href="/blog/testing-search-and-filters/">search and filters guide</a>.</p>
+
+<h2>Step 8: Duplicates and re-imports</h2>
+<p>Run the same import twice. The second run should update the existing products, not create duplicates. Then change a few values in the source, such as a price, a description or a new variant, and import again. Only those products should change. Also decide and test what happens when a product is removed from the source: is it hidden, drafted, deleted, or left alone?</p>
+
+<h2>Step 9: Automated syncs</h2>
+<p>For scheduled imports from a supplier or marketplace:</p>
+<ul>
+<li>The sync runs at the expected times.</li>
+<li>A failed sync is reported to someone, not silently ignored.</li>
+<li>A partial failure doesn't leave half-updated products.</li>
+<li>Products the store owner edited by hand aren't overwritten unexpectedly.</li>
+<li>Large syncs don't slow down the live store.</li>
+</ul>
+
+<h2>Step 10: Test the full catalogue, then shop</h2>
+<p>Once the small file passes, import the full catalogue into a test area and spot-check a random sample of products from different categories. Then act like a customer: browse, search, filter, add products with variants to the cart and go through checkout in test mode. My <a href="/blog/shopify-store-qa-checklist/">Shopify checklist</a> and <a href="/blog/woocommerce-store-testing/">WooCommerce checklist</a> cover the rest of the store.</p>
+
+<h2>Keep a rollback plan</h2>
+<p>Before any large import into a live store, export a backup of the current products. If something goes wrong, you can restore quickly instead of fixing thousands of products by hand.</p>
+
+<div class="hire"><h2 style="margin-top:0">Need a QA engineer for your website or app?</h2><p>I'm Farhan Ahmed Khoso, a senior QA engineer and software tester with 11+ years and 300+ projects. Send me your link and launch date on <a href="https://wa.me/923052820035" target="_blank" rel="noopener">WhatsApp</a> or <a href="mailto:farhanahmedkhoso85@gmail.com?subject=QA%20testing%20enquiry">email</a>, and I'll reply with a short test plan.</p><p><a href="/">← Back to my portfolio</a> · <a href="/blog/">All articles</a></p></div>
+<section class="cmts" id="comments">
+<h2 class="cm-intro">Was this helpful?</h2>
+<p class="cm-intro" style="color:#5b6478;margin-top:-6px">Tap 👍 or 👎 to rate this article, or leave a comment or question below. Sign in with GitHub to take part.</p>
+<script src="https://giscus.app/client.js" data-repo="QAFarhan/QAFarhan.github.io" data-repo-id="R_kgDOWH4GVA" data-category="Announcements" data-category-id="DIC_kwDOWH4GVM4DOSVy" data-mapping="pathname" data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="en" data-loading="lazy" crossorigin="anonymous" async></script>
+<script>(function(){function u(){var s=document.querySelector('.cmts');if(!s)return;var on=false;try{on=!!localStorage.getItem('giscus-session')||/[?&]giscus=/.test(location.search)}catch(e){}s.classList.toggle('in-gh',on)}u();window.addEventListener('message',function(e){if(e.origin==='https://giscus.app'&&e.data&&e.data.giscus)setTimeout(u,300)})})();</script>
+</section>
+</main>
+<footer>© 2026 Farhan Ahmed Khoso · <a href="/">qafarhan.github.io</a> · <a href="/blog/">Blog</a> · <a href="/#ways">Pricing</a> · <a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms of Service</a></footer>
+</body>
+</html>

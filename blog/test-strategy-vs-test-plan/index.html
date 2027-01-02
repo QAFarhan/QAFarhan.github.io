@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RBTZXSMECD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-RBTZXSMECD');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Test Strategy vs Test Plan: What's the Difference and Do You Need Both? | Farhan Ahmed Khoso</title>
+<meta name="description" content="A clear explanation of test strategies and test plans: what each contains, who writes them, examples for startups and agencies, and a simple template you can adapt.">
+<meta name="author" content="Farhan Ahmed Khoso">
+<link rel="canonical" href="https://qafarhan.github.io/blog/test-strategy-vs-test-plan/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article"><meta property="og:title" content="Test Strategy vs Test Plan: What's the Difference and Do You Need Both? | Farhan Ahmed Khoso"><meta property="og:description" content="A clear explanation of test strategies and test plans: what each contains, who writes them, examples for startups and agencies, and a simple template you can adapt."><meta property="og:url" content="https://qafarhan.github.io/blog/test-strategy-vs-test-plan/"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://images.pexels.com/photos/7693706/pexels-photo-7693706.jpeg?auto=compress&cs=tinysrgb&w=1200">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Test Strategy vs Test Plan: What's the Difference and Do You Need Both?", "description": "A clear explanation of test strategies and test plans: what each contains, who writes them, examples for startups and agencies, and a simple template you can adapt.", "datePublished": "2027-01-02", "dateModified": "2027-01-02", "author": {"@type": "Person", "name": "Farhan Ahmed Khoso", "url": "https://qafarhan.github.io/", "jobTitle": "Senior QA Engineer"}, "publisher": {"@type": "Person", "name": "Farhan Ahmed Khoso", "url": "https://qafarhan.github.io/", "jobTitle": "Senior QA Engineer"}, "mainEntityOfPage": "https://qafarhan.github.io/blog/test-strategy-vs-test-plan/", "image": "https://images.pexels.com/photos/7693706/pexels-photo-7693706.jpeg?auto=compress&cs=tinysrgb&w=1200", "keywords": "test strategy, test plan, QA documentation, testing approach, software testing process"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6efe6;--card:#fffaf3;--ink:#2a2420;--soft:#6f655c;--line:rgba(42,36,32,.1);--orange:#ff8a00;--navy:#1f3a7a}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Outfit,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:var(--navy)}header{display:flex;justify-content:space-between;align-items:center;max-width:860px;margin:0 auto;padding:22px 20px}
+.logo{background:var(--ink);color:var(--orange);font-weight:800;border-radius:12px;padding:8px 11px;text-decoration:none}
+.cta{background:var(--orange);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:999px}
+main{max-width:760px;margin:0 auto;padding:20px 20px 80px}.label{display:inline-block;background:var(--navy);color:#fff;font:700 .72rem "Space Mono",monospace;text-transform:uppercase;padding:4px 10px;border-radius:6px}
+h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:14px 0 10px;font-weight:800}h2{font-size:1.5rem;margin:34px 0 10px}h3{margin:22px 0 6px}
+p,li{font-size:1.08rem}p{margin:12px 0}ul,ol{margin:10px 0 10px 24px}li{margin:6px 0}.meta{color:var(--soft)}
+.box{background:var(--card);border-radius:18px;padding:20px 24px;margin:20px 0}pre{background:#1b1e2b;color:#f1efe9;border-radius:14px;padding:18px;overflow-x:auto;font:.92rem/1.6 "Space Mono",monospace;white-space:pre-wrap}
+table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--card);border-radius:14px;overflow:hidden}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#ece1d4}
+.post{background:var(--card);border-radius:20px;padding:24px;margin:18px 0;display:block;text-decoration:none;color:inherit}.post h2{margin:8px 0 6px}.post p{color:var(--soft)}
+.hire{background:var(--ink);color:#fff;border-radius:22px;padding:28px;margin-top:40px}.hire a{color:var(--orange);font-weight:700}
+footer{text-align:center;color:var(--soft);padding:30px}
+.hero{width:100%;height:auto;border-radius:20px;margin:18px 0 6px;display:block}.post{display:grid;grid-template-columns:220px 1fr;gap:20px;align-items:center}.post img{width:100%;border-radius:14px}@media(max-width:640px){.post{grid-template-columns:1fr}}
+.cmts{margin-top:48px;padding-top:28px;border-top:1px solid #e6e1d8}.cmts.in-gh .cm-intro{display:none}.ph{margin:0}.ph figcaption{font-size:12px;color:#8a8178;margin-top:6px;text-align:right}.ph figcaption a{color:inherit}</style>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/blog/notebook.css"></head>
+<body><div class="prog" id="prog"></div><script>addEventListener("scroll",function(){var h=document.documentElement,p=h.scrollTop/(h.scrollHeight-h.clientHeight);document.getElementById("prog").style.width=(p*100)+"%"},{passive:true})</script>
+<header><a class="logo" href="/">Farhan</a><nav class="bnav" aria-label="Main"><a href="/about/">About</a><a href="/services/">Services</a><a href="/work/">Work</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a></nav><a class="cta" href="https://wa.me/923052820035" target="_blank" rel="noopener">Hire me</a></header>
+<main>
+<a class="crumb" href="/blog/">&larr; all articles</a><br>
+<span class="label">Test design</span>
+<h1>Test Strategy vs Test Plan: What's the Difference and Do You Need Both?</h1>
+<div class="author"><img src="/img/farhan-headshot.jpg" alt="Farhan Ahmed Khoso" width="56" height="56"><div><b>Farhan Ahmed Khoso</b><span>Senior QA Engineer · 2 January 2027 · 4 min read</span></div></div>
+<figure class="ph"><img class="hero" src="https://images.pexels.com/photos/7693706/pexels-photo-7693706.jpeg?auto=compress&cs=tinysrgb&w=1200" srcset="https://images.pexels.com/photos/7693706/pexels-photo-7693706.jpeg?auto=compress&cs=tinysrgb&w=700 700w, https://images.pexels.com/photos/7693706/pexels-photo-7693706.jpeg?auto=compress&cs=tinysrgb&w=1200 1200w" sizes="(max-width:760px) 100vw, 760px" alt="Test Strategy vs Test Plan: What's the Difference and Do You Need Both?" width="1200" height="630" style="object-fit:cover;aspect-ratio:1200/630;height:auto"><figcaption>Photo from <a href="https://www.pexels.com/photo/a-businesswoman-looking-at-data-on-an-ipad-screen-7693706/" target="_blank" rel="noopener">Pexels</a></figcaption></figure>
+<p>Clients and job descriptions often use "test strategy" and "test plan" as if they mean the same thing. They're related, but they answer different questions. Understanding the difference helps you write the right document, at the right length, without drowning a small team in paperwork.</p>
+
+<h2>The short answer</h2>
+<ul>
+<li>A <b>test strategy</b> explains <i>how</i> a company or product approaches testing in general. It changes rarely.</li>
+<li>A <b>test plan</b> explains <i>what</i> will be tested for a specific release, project or feature, by whom and when. Each project gets its own.</li>
+</ul>
+<p>One way to think about it: the strategy is the company's recipe book; the test plan is tonight's menu.</p>
+
+<h2>What goes in a test strategy</h2>
+<p>A test strategy sets the rules and approach that every project follows. It usually covers:</p>
+<ul>
+<li><b>Goals:</b> what quality means for this product, for example "no critical bugs in checkout, ever".</li>
+<li><b>Types of testing:</b> which kinds are used, such as functional, regression, exploratory, accessibility, performance and user acceptance testing, and when.</li>
+<li><b>Manual and automated testing:</b> what is automated, with which tools, and what stays manual. My <a href="/blog/manual-vs-automation-testing/">manual vs automation guide</a> helps with this decision.</li>
+<li><b>Environments:</b> where testing happens, such as local, staging and production checks.</li>
+<li><b>Devices and browsers:</b> the standard list every release is tested on.</li>
+<li><b>Bug process:</b> how bugs are reported, how severity is decided, and the <a href="/blog/bug-life-cycle/">life cycle</a> they follow.</li>
+<li><b>Entry and exit rules:</b> when testing can start, and what must be true before a release.</li>
+<li><b>Roles:</b> who is responsible for what: developers, testers, product owners, clients.</li>
+</ul>
+<p>It's written once, usually by a QA lead or senior tester, and updated when the company's way of working changes.</p>
+
+<h2>What goes in a test plan</h2>
+<p>A test plan applies the strategy to one piece of work. It usually covers:</p>
+<ul>
+<li><b>Scope:</b> the features, pages or user journeys being tested this time.</li>
+<li><b>Out of scope:</b> what isn't being tested, and why.</li>
+<li><b>Approach:</b> which types of testing from the strategy apply here.</li>
+<li><b>Devices and browsers:</b> the specific combinations for this release.</li>
+<li><b>Test data and accounts:</b> what's needed and who provides it.</li>
+<li><b>Schedule:</b> testing dates, fix time and retest time.</li>
+<li><b>Risks:</b> what could go wrong and how it's handled.</li>
+<li><b>Deliverables:</b> bug reports, a summary report and a go or no-go recommendation.</li>
+</ul>
+<p>I explain how to write one step by step in <a href="/blog/how-to-write-a-test-plan/">how to write a test plan</a>.</p>
+
+<h2>An example</h2>
+<p>Imagine an online store that releases new features every two weeks.</p>
+<p>Its <b>test strategy</b> might say: every release gets functional testing of new features, a regression check of checkout on iPhone Safari, Android Chrome and desktop Chrome, automated tests for login and checkout, and no release with an open critical bug.</p>
+<p>A <b>test plan</b> for the next release might say: this release adds gift cards and a new product filter. We'll test gift card purchase, redemption and balance, and the filter on all category pages, on the standard devices, from Monday to Wednesday, with fixes on Thursday and a regression check on Friday. Gift card refunds are out of scope until the next release.</p>
+<p>The strategy stays the same every release. The plan changes every time.</p>
+
+<h2>Do small teams need both?</h2>
+<p>Not always as separate formal documents. For a startup or a small agency, I usually recommend:</p>
+<ul>
+<li>A one-page strategy covering devices, bug process and release rules. It stops every project from reinventing the basics.</li>
+<li>A short test plan per project, sometimes just a page or a shared checklist.</li>
+</ul>
+<p>For a freelance tester working with a new client, a single short document that combines both often works best: the general approach in a few lines, then the specific scope and schedule.</p>
+
+<h2>Where test cases fit in</h2>
+<p>Below the plan come <a href="/blog/how-to-write-test-cases/">test cases</a>: the specific checks, steps and expected results. So the hierarchy is: strategy (how we test), plan (what we test this time), test cases (exactly what to check), and bug reports and a <a href="/blog/qa-test-report-for-clients/">test report</a> (what we found).</p>
+
+<h2>A simple template to start</h2>
+<h3>One-page test strategy</h3>
+<ul>
+<li>Quality goals</li>
+<li>Testing types and when they happen</li>
+<li>Standard devices and browsers</li>
+<li>Tools for test management, bug tracking and automation</li>
+<li>Bug severity rules and process</li>
+<li>Release rules</li>
+</ul>
+<h3>Per-project test plan</h3>
+<ul>
+<li>Scope and out of scope</li>
+<li>Devices and browsers for this project</li>
+<li>Test data and accounts</li>
+<li>Schedule, including fix and retest time</li>
+<li>Risks</li>
+<li>Deliverables</li>
+</ul>
+
+<h2>The real point</h2>
+<p>Neither document is valuable on its own. They're valuable because they make the team agree, before testing starts, on what matters, what's covered and what "done" means. Keep them short enough that people actually read them.</p>
+
+<div class="hire"><h2 style="margin-top:0">Need a QA engineer for your website or app?</h2><p>I'm Farhan Ahmed Khoso, a senior QA engineer and software tester with 11+ years and 300+ projects. Send me your link and launch date on <a href="https://wa.me/923052820035" target="_blank" rel="noopener">WhatsApp</a> or <a href="mailto:farhanahmedkhoso85@gmail.com?subject=QA%20testing%20enquiry">email</a>, and I'll reply with a short test plan.</p><p><a href="/">← Back to my portfolio</a> · <a href="/blog/">All articles</a></p></div>
+<section class="cmts" id="comments">
+<h2 class="cm-intro">Was this helpful?</h2>
+<p class="cm-intro" style="color:#5b6478;margin-top:-6px">Tap 👍 or 👎 to rate this article, or leave a comment or question below. Sign in with GitHub to take part.</p>
+<script src="https://giscus.app/client.js" data-repo="QAFarhan/QAFarhan.github.io" data-repo-id="R_kgDOWH4GVA" data-category="Announcements" data-category-id="DIC_kwDOWH4GVM4DOSVy" data-mapping="pathname" data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="en" data-loading="lazy" crossorigin="anonymous" async></script>
+<script>(function(){function u(){var s=document.querySelector('.cmts');if(!s)return;var on=false;try{on=!!localStorage.getItem('giscus-session')||/[?&]giscus=/.test(location.search)}catch(e){}s.classList.toggle('in-gh',on)}u();window.addEventListener('message',function(e){if(e.origin==='https://giscus.app'&&e.data&&e.data.giscus)setTimeout(u,300)})})();</script>
+</section>
+</main>
+<footer>© 2026 Farhan Ahmed Khoso · <a href="/">qafarhan.github.io</a> · <a href="/blog/">Blog</a> · <a href="/#ways">Pricing</a> · <a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms of Service</a></footer>
+</body>
+</html>

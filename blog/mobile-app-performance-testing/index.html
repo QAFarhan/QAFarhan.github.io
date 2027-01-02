@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RBTZXSMECD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-RBTZXSMECD');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mobile App Performance Testing: Speed, Battery, Memory and Slow Networks | Farhan Ahmed Khoso</title>
+<meta name="description" content="A practical guide to testing mobile app performance by hand: start-up time, scrolling, slow and unstable networks, battery drain, memory on older phones, app size and what to report.">
+<meta name="author" content="Farhan Ahmed Khoso">
+<link rel="canonical" href="https://qafarhan.github.io/blog/mobile-app-performance-testing/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article"><meta property="og:title" content="Mobile App Performance Testing: Speed, Battery, Memory and Slow Networks | Farhan Ahmed Khoso"><meta property="og:description" content="A practical guide to testing mobile app performance by hand: start-up time, scrolling, slow and unstable networks, battery drain, memory on older phones, app size and what to report."><meta property="og:url" content="https://qafarhan.github.io/blog/mobile-app-performance-testing/"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://images.pexels.com/photos/12359130/pexels-photo-12359130.jpeg?auto=compress&cs=tinysrgb&w=1200">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Mobile App Performance Testing: Speed, Battery, Memory and Slow Networks", "description": "A practical guide to testing mobile app performance by hand: start-up time, scrolling, slow and unstable networks, battery drain, memory on older phones, app size and what to report.", "datePublished": "2027-01-02", "dateModified": "2027-01-02", "author": {"@type": "Person", "name": "Farhan Ahmed Khoso", "url": "https://qafarhan.github.io/", "jobTitle": "Senior QA Engineer"}, "publisher": {"@type": "Person", "name": "Farhan Ahmed Khoso", "url": "https://qafarhan.github.io/", "jobTitle": "Senior QA Engineer"}, "mainEntityOfPage": "https://qafarhan.github.io/blog/mobile-app-performance-testing/", "image": "https://images.pexels.com/photos/12359130/pexels-photo-12359130.jpeg?auto=compress&cs=tinysrgb&w=1200", "keywords": "mobile app performance testing, app speed testing, battery testing, slow network testing, Android iOS QA"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6efe6;--card:#fffaf3;--ink:#2a2420;--soft:#6f655c;--line:rgba(42,36,32,.1);--orange:#ff8a00;--navy:#1f3a7a}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Outfit,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:var(--navy)}header{display:flex;justify-content:space-between;align-items:center;max-width:860px;margin:0 auto;padding:22px 20px}
+.logo{background:var(--ink);color:var(--orange);font-weight:800;border-radius:12px;padding:8px 11px;text-decoration:none}
+.cta{background:var(--orange);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:999px}
+main{max-width:760px;margin:0 auto;padding:20px 20px 80px}.label{display:inline-block;background:var(--navy);color:#fff;font:700 .72rem "Space Mono",monospace;text-transform:uppercase;padding:4px 10px;border-radius:6px}
+h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:14px 0 10px;font-weight:800}h2{font-size:1.5rem;margin:34px 0 10px}h3{margin:22px 0 6px}
+p,li{font-size:1.08rem}p{margin:12px 0}ul,ol{margin:10px 0 10px 24px}li{margin:6px 0}.meta{color:var(--soft)}
+.box{background:var(--card);border-radius:18px;padding:20px 24px;margin:20px 0}pre{background:#1b1e2b;color:#f1efe9;border-radius:14px;padding:18px;overflow-x:auto;font:.92rem/1.6 "Space Mono",monospace;white-space:pre-wrap}
+table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--card);border-radius:14px;overflow:hidden}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#ece1d4}
+.post{background:var(--card);border-radius:20px;padding:24px;margin:18px 0;display:block;text-decoration:none;color:inherit}.post h2{margin:8px 0 6px}.post p{color:var(--soft)}
+.hire{background:var(--ink);color:#fff;border-radius:22px;padding:28px;margin-top:40px}.hire a{color:var(--orange);font-weight:700}
+footer{text-align:center;color:var(--soft);padding:30px}
+.hero{width:100%;height:auto;border-radius:20px;margin:18px 0 6px;display:block}.post{display:grid;grid-template-columns:220px 1fr;gap:20px;align-items:center}.post img{width:100%;border-radius:14px}@media(max-width:640px){.post{grid-template-columns:1fr}}
+.cmts{margin-top:48px;padding-top:28px;border-top:1px solid #e6e1d8}.cmts.in-gh .cm-intro{display:none}.ph{margin:0}.ph figcaption{font-size:12px;color:#8a8178;margin-top:6px;text-align:right}.ph figcaption a{color:inherit}</style>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/blog/notebook.css"></head>
+<body><div class="prog" id="prog"></div><script>addEventListener("scroll",function(){var h=document.documentElement,p=h.scrollTop/(h.scrollHeight-h.clientHeight);document.getElementById("prog").style.width=(p*100)+"%"},{passive:true})</script>
+<header><a class="logo" href="/">Farhan</a><nav class="bnav" aria-label="Main"><a href="/about/">About</a><a href="/services/">Services</a><a href="/work/">Work</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a></nav><a class="cta" href="https://wa.me/923052820035" target="_blank" rel="noopener">Hire me</a></header>
+<main>
+<a class="crumb" href="/blog/">&larr; all articles</a><br>
+<span class="label">Mobile testing</span>
+<h1>Mobile App Performance Testing: Speed, Battery, Memory and Slow Networks</h1>
+<div class="author"><img src="/img/farhan-headshot.jpg" alt="Farhan Ahmed Khoso" width="56" height="56"><div><b>Farhan Ahmed Khoso</b><span>Senior QA Engineer · 2 January 2027 · 5 min read</span></div></div>
+<figure class="ph"><img class="hero" src="https://images.pexels.com/photos/12359130/pexels-photo-12359130.jpeg?auto=compress&cs=tinysrgb&w=1200" srcset="https://images.pexels.com/photos/12359130/pexels-photo-12359130.jpeg?auto=compress&cs=tinysrgb&w=700 700w, https://images.pexels.com/photos/12359130/pexels-photo-12359130.jpeg?auto=compress&cs=tinysrgb&w=1200 1200w" sizes="(max-width:760px) 100vw, 760px" alt="Mobile App Performance Testing: Speed, Battery, Memory and Slow Networks" width="1200" height="630" style="object-fit:cover;aspect-ratio:1200/630;height:auto"><figcaption>Photo from <a href="https://www.pexels.com/photo/two-phones-in-cases-12359130/" target="_blank" rel="noopener">Pexels</a></figcaption></figure>
+<p>Users rarely write "your app has poor performance" in a review. They write "slow", "laggy", "drains my battery" or "keeps crashing", and then they uninstall. Performance problems on mobile are especially painful because phones vary so much: a smooth experience on the developer's new flagship can be miserable on a three-year-old budget phone on a weak mobile signal. This guide covers the performance checks I run by hand before an app release, without needing a dedicated performance lab.</p>
+
+<h2>Start with the right phones</h2>
+<p>Performance testing on a top-end phone alone proves very little. Include at least:</p>
+<ul>
+<li>One budget or older Android phone with limited memory.</li>
+<li>One mid-range phone that represents a typical customer.</li>
+<li>One recent iPhone and one older iPhone still on a supported iOS version.</li>
+</ul>
+<p>If you know your audience, for example shoppers in a market where budget phones are common, weight your testing towards those devices. I explain why real devices matter in <a href="/blog/mobile-app-testing-on-real-devices/">testing on real devices</a>.</p>
+
+<h2>1. Start-up time</h2>
+<p>Measure how long the app takes to become usable, not just to show a logo. Test three situations:</p>
+<ul>
+<li><b>Cold start:</b> the app was fully closed or the phone was restarted.</li>
+<li><b>Warm start:</b> the app was in the background for a few minutes.</li>
+<li><b>First launch after install or update:</b> often the slowest, because data is being prepared.</li>
+</ul>
+<p>Use a stopwatch or a screen recording and note the time until the user can actually tap something useful. Compare against the previous version. A start-up that gets a second slower with each release is a trend worth reporting early.</p>
+
+<h2>2. Scrolling and animations</h2>
+<p>Scroll quickly through long lists: products, messages, feeds. Watch for stuttering, blank rows that fill in late, images jumping as they load, and the list jumping back to the top. Open and close screens repeatedly and watch the animations. On older phones, heavy animations are a common cause of lag.</p>
+
+<h2>3. Slow and unstable networks</h2>
+<p>Most performance complaints are really network complaints. Test the main journeys on:</p>
+<ul>
+<li>A slow mobile connection. Both iPhone developer settings and Android developer options offer ways to simulate weaker networks, or simply test in a place with poor signal.</li>
+<li>Switching from Wi-Fi to mobile data in the middle of a task.</li>
+<li>Airplane mode on and off during loading, saving and payment.</li>
+</ul>
+<p>Check that the app shows loading states instead of freezing, that timeouts end with a clear message and a retry option, and that nothing is sent twice when the connection returns. Payments and orders deserve extra care here.</p>
+
+<h2>4. Battery drain</h2>
+<p>Charge a test phone fully, use the app normally for 30 to 60 minutes, and check how much battery it used in the phone's battery settings. Then leave the app in the background for a few hours and check again. Apps that keep using GPS, the camera, or the network in the background are the usual culprits. If your app uses location, test that it stops tracking when it should.</p>
+
+<h2>5. Memory and long sessions</h2>
+<p>Use the app for a long session without closing it: open many screens, load many images, go back and forth. On low-memory phones, watch for the app getting slower over time, reloading screens you just left, or crashing. Switch to a heavy app such as the camera and come back. The app should return to where you were rather than restarting.</p>
+
+<h2>6. Heavy content</h2>
+<ul>
+<li>Accounts with lots of data: hundreds of orders, long chat histories, big photo galleries.</li>
+<li>Uploading large photos and videos, especially on mobile data.</li>
+<li>Search across large amounts of content.</li>
+</ul>
+<p>Performance problems that don't exist in a fresh test account often appear in a real customer's account after a year of use.</p>
+
+<h2>7. App size and storage</h2>
+<p>Check the download size and how much storage the app uses after a week of normal use. Caches that grow without limit eventually fill phones and get apps uninstalled. Check whether clearing the cache in settings works and doesn't log the user out unexpectedly.</p>
+
+<h2>8. Heat</h2>
+<p>It sounds simple, but notice whether the phone gets warm during normal use. A hot phone usually means the app is working far harder than it should, often because of video, animations or background tasks.</p>
+
+<h2>How to report performance problems</h2>
+<p>Performance bugs need more detail than functional bugs, because they depend on conditions. Always include:</p>
+<ul>
+<li>The exact phone model, operating system version and app version.</li>
+<li>The network type and strength.</li>
+<li>Measured numbers, such as "cold start 7.5 seconds, previous version 4 seconds".</li>
+<li>A screen recording showing the lag or delay.</li>
+<li>How often it happens: every time, or only after long use.</li>
+</ul>
+<p>I follow the same structure as in <a href="/blog/how-to-write-a-bug-report/">how to write a bug report</a>, with the measurements added.</p>
+
+<h2>When to bring in tools</h2>
+<p>Manual checks find the problems users notice. For deeper analysis, developers can use the profiling tools in Android Studio and Xcode to find exactly which code is slow or using memory. Manual testing tells you where to look; profiling tells you why.</p>
+
+<h2>A quick performance checklist</h2>
+<ul>
+<li>Cold, warm and first-launch start times measured on budget and flagship phones.</li>
+<li>Smooth scrolling through long lists.</li>
+<li>Main journeys tested on slow and unstable networks.</li>
+<li>Battery use checked in active use and in the background.</li>
+<li>Long sessions on low-memory phones without crashes or slowdowns.</li>
+<li>Large accounts and large uploads tested.</li>
+</ul>
+<p>Pair this with the functional checks in my <a href="/blog/android-app-testing-checklist/">Android release checklist</a> and the <a href="/blog/ios-app-testing-with-testflight/">TestFlight guide</a> for a complete pre-release pass.</p>
+
+<div class="hire"><h2 style="margin-top:0">Need a QA engineer for your website or app?</h2><p>I'm Farhan Ahmed Khoso, a senior QA engineer and software tester with 11+ years and 300+ projects. Send me your link and launch date on <a href="https://wa.me/923052820035" target="_blank" rel="noopener">WhatsApp</a> or <a href="mailto:farhanahmedkhoso85@gmail.com?subject=QA%20testing%20enquiry">email</a>, and I'll reply with a short test plan.</p><p><a href="/">← Back to my portfolio</a> · <a href="/blog/">All articles</a></p></div>
+<section class="cmts" id="comments">
+<h2 class="cm-intro">Was this helpful?</h2>
+<p class="cm-intro" style="color:#5b6478;margin-top:-6px">Tap 👍 or 👎 to rate this article, or leave a comment or question below. Sign in with GitHub to take part.</p>
+<script src="https://giscus.app/client.js" data-repo="QAFarhan/QAFarhan.github.io" data-repo-id="R_kgDOWH4GVA" data-category="Announcements" data-category-id="DIC_kwDOWH4GVM4DOSVy" data-mapping="pathname" data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="en" data-loading="lazy" crossorigin="anonymous" async></script>
+<script>(function(){function u(){var s=document.querySelector('.cmts');if(!s)return;var on=false;try{on=!!localStorage.getItem('giscus-session')||/[?&]giscus=/.test(location.search)}catch(e){}s.classList.toggle('in-gh',on)}u();window.addEventListener('message',function(e){if(e.origin==='https://giscus.app'&&e.data&&e.data.giscus)setTimeout(u,300)})})();</script>
+</section>
+</main>
+<footer>© 2026 Farhan Ahmed Khoso · <a href="/">qafarhan.github.io</a> · <a href="/blog/">Blog</a> · <a href="/#ways">Pricing</a> · <a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms of Service</a></footer>
+</body>
+</html>
